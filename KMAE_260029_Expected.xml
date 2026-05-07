@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//EDP//DTD EDP Publishing JATS v1.0 20130606//EN" "JATS-edppublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" article-type="research-article" dtd-version="1.0" xml:lang="en">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">kmae</journal-id>
+<journal-title-group>
+<journal-title>XX</journal-title>
+<abbrev-journal-title abbrev-type="publisher">XX</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="ppub">XXXX-XXXX</issn>
+<issn pub-type="epub">XXXX-XXXX</issn>
+<publisher><publisher-name>EDP Sciences</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1051/kmae/260029</article-id>
+<article-id pub-id-type="publisher-id">kmae260029</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Original Article</subject>
+</subj-group></article-categories>
+<title-group>
+<article-title xml:lang="en">Fishing groundbaits as an under-recognised source of nutrients and heavy metals in freshwater ecosystems</article-title>
+</title-group>
+<contrib-group content-type="authors">
+<contrib contrib-type="author">
+<name><surname>Czarkowski</surname><given-names>Tomasz K.</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Nowosad</surname><given-names>Joanna</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+<xref rid="AFF2" ref-type="aff">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Stawecki</surname><given-names>Konrad</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Kupren</surname><given-names>Krzysztof</given-names></name>
+<xref rid="AFF3" ref-type="aff">3</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Haku&#x0107;-B&#x0142;a&#x017C;owska</surname><given-names>Anna</given-names></name>
+<xref rid="AFF3" ref-type="aff">3</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Bryszewski</surname><given-names>Kamil</given-names></name>
+<xref rid="AFF4" ref-type="aff">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Maria&#x0144;ska</surname><given-names>Natalia</given-names></name>
+<xref rid="AFF2" ref-type="aff">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Chmieli&#x0144;ski</surname><given-names>Piotr</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author" corresp="yes">
+<name><surname>Kapusta</surname><given-names>Andrzej</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+<xref rid="FN1" ref-type="corresp">&#x002A;</xref>
+</contrib>
+</contrib-group>
+<aff id="AFF1"><label>1</label>
+<addr-line><institution>Department of Ichthyology, Hydrobiology and Aquatic Ecology, National Inland Fisheries Research Institute</institution>, <named-content content-type="street">Oczapowskiego 10</named-content>, <named-content content-type="postcode">10-719</named-content> <named-content content-type="city">Olsztyn</named-content>, <country>Poland</country></addr-line>
+</aff>
+<aff id="AFF2"><label>2</label>
+<addr-line><institution>Department of Research and Development</institution>, <named-content content-type="street">Chemprof, Gutkowo 54B</named-content>, <named-content content-type="postcode">11-041</named-content> <named-content content-type="city">Olsztyn</named-content>, <country>Poland</country></addr-line>
+</aff>
+<aff id="AFF3"><label>3</label>
+<addr-line><institution>Department of Tourism, Recreation and Ecology, Institute of Engineering and Environmental Protection, Faculty of Geoengineering, University of Warmia and Mazury in Olsztyn</institution>, <named-content content-type="postcode">10-719</named-content> <named-content content-type="city">Olsztyn</named-content>, <country>Poland</country></addr-line>
+</aff>
+<aff id="AFF4"><label>4</label>
+<addr-line><institution>Hanna Instruments Sp. z o.o.</institution>, <named-content content-type="street">Al. J. Pi&#x0142;sudskiego 73</named-content>, <named-content content-type="postcode">10-449</named-content> <named-content content-type="city">Olsztyn</named-content>, <country>Poland</country></addr-line>
+</aff>
+<author-notes>
+<corresp id="FN1">
+<label>&#x002A;</label>Corresponding author: <email>a.kapusta@infish.com.pl</email></corresp>
+</author-notes>
+<pub-date date-type="pub" publication-format="print"><year>2026</year></pub-date><volume>0</volume><issue>0</issue>
+<history>
+<date date-type="received">
+<day></day>
+<month></month>
+<year></year>
+</date>
+<date date-type="accepted">
+<day></day>
+<month></month>
+<year></year>
+</date>
+</history>
+<permissions><copyright-statement>&#x00A9; EDP Sciences, 2026</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>EDP Sciences</copyright-holder></permissions>
+<abstract xml:lang="en">
+<p>Fish baiting is an important pathway for the introduction of biogenic elements, particularly nitrogen and phosphorus, into freshwater ecosystems, and groundbaits may also contain heavy metals that intensify environmental degradation. This study assessed the extent of groundbait use in Poland and its potential ecological impacts, addressing a globally under-recognised source of anthropogenic pressure on inland waters. This study combined a survey of 1,574 anglers with chemical analyses of 12 commercially available groundbait mixtures, quantifying the nutrient content and concentrations of Hg, Cd, Pb, and As. Aquarium experiments were conducted to examine the nutrient release dynamics and associated changes in selected physicochemical water parameters. More than 60% of the respondents reported the regular use of groundbaits, predominantly ready-made commercial products. Chemical analyses revealed pronounced variability among the mixtures, with carp-oriented groundbaits exhibiting the highest concentrations of nutrients and heavy metals. All analysed baits contained detectable levels of heavy metals, raising concerns regarding food safety and human health. Experimental results demonstrated rapid nutrient release, leading to measurable changes in dissolved oxygen, pH and conductivity. Overall, groundbait use was identified as a significant yet often overlooked source of eutrophication and toxicological pressure on freshwater ecosystems, highlighting the need for responsible use guidelines and further field-based research.</p>
+</abstract>
+<kwd-group xml:lang="en">
+<title>Keywords</title>
+<kwd>angling</kwd>
+<kwd>anthropogenic pressure</kwd>
+<kwd>eutrophication</kwd>
+<kwd>recreational fisheries</kwd>
+</kwd-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="3"/>
+<equation-count count="0"/>
+<ref-count count="68"/>
+<page-count count="0"/>
+</counts>
+<custom-meta-group>
+<custom-meta>
+<meta-name>idline</meta-name>
+<meta-value>Metall. Res. Technol. <bold>0</bold>, 0 (2026)</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>cover_date</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>first_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>last_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+
+<body>
+<sec id="S1" sec-type="intro">
+<label>1</label><title>Introduction</title>
+<p>Angling is one of the principal forms of recreational fisheries and currently represents the predominant method of fish exploitation in inland waters (<xref ref-type="bibr" rid="R24">Cowx <italic>et al.</italic>, 2010</xref>; <xref ref-type="bibr" rid="R7">Arlinghaus <italic>et al.</italic>, 2021</xref>). Although recreational fishing is motivated by factors that differ from those driving commercial or subsistence fisheries (<xref ref-type="bibr" rid="R22">Cooke and Cowx, 2006</xref>; <xref ref-type="bibr" rid="R9">Arlinghaus and Cooke, 2009</xref>), catch efficiency remains an important consideration in recreational angling (<xref ref-type="bibr" rid="R3">Al&#x00F3;s <italic>et al.</italic>, 2009</xref>; <xref ref-type="bibr" rid="R49">Kapusta and Czarkowski, 2022</xref>). To enhance fishing success, anglers commonly employ baiting practices by deliberately introducing attractants into the water to draw fish into the fishing area (<xref ref-type="bibr" rid="R11">Arlinghaus and Niesar, 2005</xref>; <xref ref-type="bibr" rid="R28">Czarkowski and Kapusta, 2019</xref>; <xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>; <xref ref-type="bibr" rid="R34">Fazekas <italic>et al.</italic>, 2023</xref>).</p>
+<p>Two general angling strategies can be distinguished. The first involves actively searching for fish, whereas the second relies on a more passive approach that focuses on attracting fish to the hook rather than directly locating them (<xref ref-type="bibr" rid="R4">Al&#x00F3;s, 2009</xref>; <xref ref-type="bibr" rid="R64">Sullivan <italic>et al.</italic>, 2013</xref>; <xref ref-type="bibr" rid="R18">Bower <italic>et al.</italic>, 2017</xref>). Relatively passive methods include bottom fishing (<italic>e.g.</italic>, feeder and method feeder techniques) and float fishing. These approaches are widely used to target cyprinid species (Cypriniformes), which respond well to various baiting materials, largely irrespective of the hook bait used (<xref ref-type="bibr" rid="R28">Czarkowski and Kapusta, 2019</xref>; <xref ref-type="bibr" rid="R19">Britton <italic>et al.</italic>, 2022</xref>; <xref ref-type="bibr" rid="R49">Kapusta and Czarkowski, 2022</xref>). Baiting is deeply embedded in angling traditions across European inland waters (<xref ref-type="bibr" rid="R67">Wo&#x0142;os <italic>et al.</italic>, 1992</xref>; <xref ref-type="bibr" rid="R11">Arlinghaus and Niesar, 2005</xref>; <xref ref-type="bibr" rid="R5">Amaral <italic>et al.</italic>, 2013</xref>; <xref ref-type="bibr" rid="R42">Imbert <italic>et al.</italic>, 2024</xref>). Proper baiting is not intended to feed fish but rather to attract them, stimulate interest in the hook bait, and retain them within the fishing area for extended periods, ultimately increasing the catch efficiency and catch per unit effort (<xref ref-type="bibr" rid="R6">Amaral <italic>et al.</italic>, 2015</xref>).</p>
+<p>Despite its recreational nature, angling can negatively impact fish populations and aquatic environments (<xref ref-type="bibr" rid="R23">Cooke and Cowx, 2004</xref>; <xref ref-type="bibr" rid="R22">Cooke and Cowx, 2006</xref>; <xref ref-type="bibr" rid="R9">Arlinghaus and Cooke, 2009</xref>). Three major anthropogenic pressures are commonly identified as key drivers of ecological change in freshwater systems: direct exploitation of fish stocks, introduction and unintentional spread of non-native or invasive species, and eutrophication and pollution (<xref ref-type="bibr" rid="R21">Christie, 1972</xref>). Eutrophication is a primary factor contributing to the degradation of freshwater ecosystems and fish communities (<xref ref-type="bibr" rid="R59">Rosi&#x0144;ska and Go&#x0142;dyn, 2018</xref>; <xref ref-type="bibr" rid="R15">Bergstr&#x00F6;m <italic>et al.</italic>, 2019</xref>; <xref ref-type="bibr" rid="R1">Akinnawo, 2023</xref>). Nutrients may enter aquatic ecosystems through multiple pathways, one of which is frequently overlooked: the deliberate introduction of nutrients through angling groundbaits during baiting activities (<xref ref-type="bibr" rid="R54">Mehner <italic>et al.</italic>, 2019</xref>; <xref ref-type="bibr" rid="R43">Imbert <italic>et al.</italic>, 2025</xref>).</p>
+<p>Groundbaits introduce nutrients, primarily nitrogen- and phosphorus-based compounds, which may pose a serious threat to aquatic environments (<xref ref-type="bibr" rid="R26">Cryer and Edwards, 1987</xref>; <xref ref-type="bibr" rid="R34">Fazekas <italic>et al.</italic>, 2023</xref>). Simultaneously, baiting can increase the biomass harvested by anglers, and the removal of fish from a water body may contribute to the export of biogenic substances from the ecosystem (<xref ref-type="bibr" rid="R67">Wo&#x0142;os <italic>et al.</italic>, 1992</xref>; <xref ref-type="bibr" rid="R11">Arlinghaus and Niesar, 2005</xref>; <xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>). However, the balance between nutrient inputs and outputs must remain negative to avoid environmental degradation. Consequently, it is essential to assess both the quantity and quality of bait introduced into aquatic systems, as well as the biomass removed through fishing, to maintain the ecological balance in inland waters (<xref ref-type="bibr" rid="R10">Arlinghaus and Mehner, 2003</xref>; <xref ref-type="bibr" rid="R57">Niesar <italic>et al.</italic>, 2004</xref>; <xref ref-type="bibr" rid="R5">Amaral <italic>et al.</italic>, 2013</xref>; <xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>). This issue is further complicated by the increasing popularity of catch-and-release angling, as released fish do not contribute to nutrient removal (<xref ref-type="bibr" rid="R10">Arlinghaus and Mehner, 2003</xref>; <xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>; <xref ref-type="bibr" rid="R27">Czarkowski <italic>et al.</italic>, 2025</xref>). Across Europe, eutrophication remains one of the most severe threats to freshwater ecosystems, with at least 20% of European lakes estimated to be affected by excessive nutrient enrichment, a problem that also affects major river systems (<xref ref-type="bibr" rid="R38">Hardenbicker <italic>et al.</italic>, 2014</xref>; <xref ref-type="bibr" rid="R41">Ibisch <italic>et al.</italic>, 2016</xref>). In this context, investigating the role of angling groundbaits as potential sources of nutrient inputs is particularly relevant.</p>
+<p>In addition to nutrient loading, recreational angling and the use of groundbait pose additional environmental risks. As shown by <xref ref-type="bibr" rid="R30">de Carvalho <italic>et al.</italic> (2021)</xref>, baits and groundbaits can also be a source of microplastics. Moreover, angling equipment and bait ingredients can act as sources of heavy metals, such as lead (Pb), cadmium (Cd), and mercury (Hg) (<xref ref-type="bibr" rid="R14">Bell <italic>et al.</italic>, 1985</xref>; <xref ref-type="bibr" rid="R25">Cryer <italic>et al.</italic>, 1987</xref>). <xref ref-type="bibr" rid="R25">Cryer <italic>et al.</italic> (1987)</xref> recorded up to 300 lead fishing weights per square meter of fishery bottom. <xref ref-type="bibr" rid="R14">Bell <italic>et al.</italic> (1985)</xref> estimated that over 15,000 lead shot, weighing approximately 5 kilograms (11 pounds) in total, are deposited per year in a 1-hectare (10,000-square-meter) fishing ground. Both heavy metals and microplastics can bioaccumulate in aquatic organisms, including fish targeted by anglers, thereby posing potential risks to human consumers (<xref ref-type="bibr" rid="R36">Garc&#x00ED;a-Lest&#x00F3;n <italic>et al.</italic>, 2010</xref>; <xref ref-type="bibr" rid="R47">Jia <italic>et al.</italic>, 2017</xref>; <xref ref-type="bibr" rid="R51">&#x0141;uczy&#x0144;ska <italic>et al.</italic>, 2023</xref>). These findings raise concerns regarding food safety and public health, particularly in regions where fish is an important dietary component.</p>
+<p><xref ref-type="bibr" rid="R19">Britton <italic>et al.</italic> (2022)</xref> and <xref ref-type="bibr" rid="R42">Imbert <italic>et al.</italic> (2024)</xref> classified angling bait products into four main categories: seeds and grains, boilies, pellets, and groundbaits. Seeds and grains include maize (<italic>Zea mays</italic>), hemp (<italic>Cannabis sativa</italic>), and wheat (<italic>Triticum aestivum</italic>). Boilies are boiled mixtures of animal- or plant-based flours combined with eggs and formed into spherical baits of up to 30 mm in diameter. Pellets are pelleted products composed primarily of animal flour and oil, typically ranging from 1 to 30 mm in diameter (<xref ref-type="bibr" rid="R19">Britton <italic>et al.</italic>, 2022</xref>; <xref ref-type="bibr" rid="R44">Imbert <italic>et al.</italic>, 2022</xref>). Groundbaits consist of ready-to-prepare, fine-grained, loose mixtures, mainly composed of milled grain products, bakery by-products, plant-based meals, and crushed cereals. Some groundbaits, particularly those used in carp (<italic>Cyprinus carpio</italic>) angling, contain animal-derived ingredients such as fishmeal or crushed pellets. While most existing research has focused on coarse pellets and boilies, predominantly used in carp fishing (<xref ref-type="bibr" rid="R11">Arlinghaus and Niesar, 2005</xref>; <xref ref-type="bibr" rid="R13">Ba&#x0161;i&#x0107; <italic>et al.</italic>, 2015</xref>; <xref ref-type="bibr" rid="R34">Fazekas <italic>et al.</italic>, 2023</xref>), relatively little attention has been paid to the widespread use of popular, ready-made, fine-grained groundbaits designed for a broader range of species, including bream (<italic>Abramis brama</italic>), roach (<italic>Rutilus rutilus</italic>). The only more comprehensive studies in this area were conducted by <xref ref-type="bibr" rid="R44">Imbert <italic>et al.</italic> (2022</xref>, <xref ref-type="bibr" rid="R45">2025</xref>) and took grains and fine groundbait mixtures into account. Our study expands the existing knowledge base by addressing issues related to commonly used fine-grained groundbaits, particularly focusing on heavy metal content.</p>
+<p>The environmental risks associated with recreational angling and groundbait use present underestimated challenges for water resource and recreational fishery management. Addressing these challenges requires an understanding of the intensity of groundbait use, the types of groundbaits used, and the methods by which they are introduced into aquatic systems. Equally important is the determination of the chemical composition of groundbaits, particularly their content of biogenic elements and heavy metals, and an assessment of their effects on key physicochemical water parameters. Accordingly, this study aimed to evaluate the scale of groundbait use and its potential environmental impacts in Poland. Specifically, the study analysed the chemical composition of popular ready-to-prepare, fine-grained groundbait mixtures with respect to nitrogen, phosphorus, carbon, and heavy metals (Hg, Cd, Pb, and As), examined groundbait behaviour and nutrient release dynamics under aquatic conditions, and assessed anglers&#x2019; practices and perceptions related to baiting.</p>
+</sec>
+<sec id="S2">
+<label>2</label><title>Methods</title>
+<sec id="S2.1">
+<label>2.1</label><title>Angler survey</title>
+<p>Data were collected using an online questionnaire based on the Computer-Assisted Web Interviewing (CAWI) approach. The survey was developed using Google Forms, a widely recognised platform offering a user-friendly interface, compatibility with both computers and smartphones, and accessibility options for visually impaired users. The platform also allows easy dissemination of questionnaires via hyperlinks, and respondents&#x2019; familiarity with this tool reduces the likelihood of incomplete or abandoned responses. Participants accessed the questionnaire through an online link and completed it at their convenience. The survey remained open for one month to maximise the response rate.</p>
+<p>The survey invitation was disseminated via Polish-language websites and social media platforms, including angling associations and clubs, Facebook groups and fan pages, angling discussion groups, and specialised internet forums. Information about the study was also shared by major Polish institutions and universities involved in fisheries and fishery resource management, including the National Inland Fisheries Research Institute, University of Warmia and Mazury in Olsztyn, and Polish Angling Association. Participation was anonymous and voluntary, and no incentives were provided.</p>
+<p>This study adhered to ethical research standards to ensure respondent privacy and confidentiality. All data were anonymised and analysed in aggregated form. Informed consent, outlining the study objectives and the voluntary nature of participation, was obtained at the beginning of the survey. To increase outreach, a snowball sampling technique (<xref ref-type="bibr" rid="R48">Johnson, 2014</xref>) was employed. Respondents were encouraged to share the survey link with other anglers and were instructed to complete the questionnaire only once, even if they accessed it through multiple sources.</p>
+<p>The questionnaire was available from 3 March to 3 April 2023. In total, 1,574 respondents provided complete and usable responses. The survey consisted of six questions addressing angling baiting practices and covered the following topics: (1) awareness of water eutrophication; (2) anglers&#x2019; perceptions of the environmental effects of baiting; (3) frequency of groundbait use; (4) quantity of groundbait used; (5) types of groundbait used; (6) use of fishmeal-based groundbait products. The survey included basic demographic and social questions about gender, age, education, and place of residence. Respondents were asked to select only one answer from a list of options for each question. However, only one question, regarding the types of groundbaits used, allowed multiple responses. Although this approach enabled broad outreach, the reliance on voluntary participation and snowball sampling may introduce self-selection bias, potentially limiting the direct generalisability of the results to the entire Polish angling population.</p>
+</sec>
+<sec id="S2.2">
+<label>2.2</label><title>Ethical approval</title>
+<p>All procedures involving human participants were conducted in accordance with relevant institutional and national guidelines and regulations. The study protocol was reviewed and approved by the Ethical Review Board of the University of Warmia and Mazury in Olsztyn (approval no. 2/2022). Informed consent was obtained electronically from all participants prior to their inclusion in the study.</p>
+</sec>
+<sec id="S2.3">
+<label>2.3</label><title>Groundbait selection and classification</title>
+<p>Based on field observations and consultations with distributors and retailers, twelve of the most popular branded, ready-to-prepare, fine-grained loose groundbait mixtures available on the Polish market were selected for analysis. The selection of groundbaits was aligned with the dominant bait types and target species identified in the survey. To avoid the use of full commercial product names, each groundbait was assigned an alphanumeric code (Tab. S1 - supplementary data). The groundbaits were classified into three functional groups according to their intended use. Since our previous research shows that Polish anglers mainly catch three species of fish&#x2014;carp, bream, and roach (<xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>)&#x2014;we selected and divided the groundbaits into three types: carp, bream, and roach, as offered and described by the manufacturers. The first group comprised light, fast-acting, very fine-grained mixtures designed primarily for roach, rudd, and other small cyprinids. These mixtures consisted mainly of roasted, finely milled bakery and confectionery by-products and milled grains. The second group included heavy, fine-grained, slow-acting bottom mixtures intended mainly for bream; these were also plant-based. The third group consisted of high-protein fine-grained mixtures supplemented with fishmeal and formulated for common carp baiting (Tab. S1). Seeds and grains were not included due to their heterogeneous composition and the difficulty of standardising their chemical analysis.</p>
+</sec>
+<sec id="S2.4">
+<label>2.4</label><title>Analysis of proteins, biogenic elements, and heavy metals</title>
+<p>Total protein content and concentrations of biogenic elements&#x2014;nitrogen (N), phosphorus (P), and carbon (C)&#x2014;were determined for all twelve groundbait products. In addition, concentrations of mercury (Hg), lead (Pb), cadmium (Cd), and arsenic (As) were analysed. Samples intended for elemental analysis using a Flash 2000 analyzer were dried at 105&#x00B0;C and ground into a fine powder in a mortar. The groundbait was weighed on a microbalance in amounts ranging from 2 to 3 mg. Samples intended for phosphorus and metal analysis were homogenized by grinding and weighed at 300 &#x00B1; 50 mg. Mineralization was performed in a digester (Titan MPS; PerkinElmer, Waltham, MA, USA) using concentrated nitric acid (69&#x2013;70%; Baker Insta-Analyzed Reagent, Phillipsburg, NJ, USA) (<xref ref-type="bibr" rid="R58">Nowosad <italic>et al.</italic>, 2026</xref>). The percentage content of nitrogen and carbon in dried samples was measured using a Flash 2000 elemental analyser (Thermo Fisher Scientific, Waltham, MA, USA). Phosphorus concentrations in mineralised samples were determined by inductively coupled plasma optical emission spectrometry (ICP-OES; Avio 220, PerkinElmer, USA). The protein content was determined using the Kjeldahl method according to PN-75 A-04018 (<xref ref-type="bibr" rid="R53">Marshall, 2005</xref>). As this method estimates crude protein based on nitrogen content, it does not represent an independent measurement from elemental nitrogen analysis, but rather an alternative expression of nitrogen concentration. The Kjeldahl method was included to ensure comparability with previous studies on groundbait composition. Heavy metal concentrations were determined using inductively coupled plasma mass spectrometry (ICP-MS; PerkinElmer, USA). Detection limits were 0.005 ppm for Hg, 0.002 ppm for Cd, 0.010 ppm for Pb, and 0.006 ppm for As. All analyses were performed in triplicate.</p>
+</sec>
+<sec id="S2.5">
+<label>2.5</label><title>Short-term nutrient release by groundbait</title>
+<p>To evaluate nutrient release dynamics and associated changes in selected physicochemical water parameters, three groundbait mixtures (Rch3, Bm3, Cp4) were selected for experimental assessment. One mixture was selected from each functional group: roach, bream, and carp. The experiment lasted 24 h because no major changes in the tested parameters occurred after this time. These mixtures represented the range of groundbait types and nutrient contents identified in the broader chemical analyses. Twelve glass aquaria were filled with 20 L of municipal tap water (hatchery-grade). After water temperature equilibrated with laboratory conditions (21&#x00B0;C), and under a 12:12 h light:dark cycle without aeration, 5 g of groundbait was added to each treatment tank: roach mix (Rch3), bream mix (Bm3), or carp mix (Cp4). Control tanks contained only tap water. Each treatment was conducted in triplicate. The experiments were conducted in 20-liter aquariums to ensure stable physicochemical water parameters and limit the impact of artifacts resulting from insufficient volume, such as rapid changes in pH or conductivity. This volume also allows for uniform diffusion and mixing conditions while being practical for parallel replication and control. The groundbait weight was set at 5 g for each of the three types tested. This weight ensured an appropriate material-to-water volume ratio of 0.25 g/L, enabling measurable yet non-saturating concentrations of nutrients. It also permitted direct comparison of the release kinetics of the tested groundbait types without masking differences due to an excessive or insufficient organic load.</p>
+<p>Physicochemical parameters were measured directly using a ProDSS multiparameter water quality meter (YSI, USA), including temperature, dissolved oxygen concentration, oxygen saturation, pH, and electrical conductivity (EC). Water samples were collected for laboratory analyses of total nitrogen (TN), total phosphorus (TP), total organic carbon (TOC), free CO<sub>2</sub>, five-day biochemical oxygen demand (BOD<sub>5</sub>), and chemical oxygen demand (COD-Cr). Sampling was conducted at nine time points: before bait addition (0 min), 20 min after addition, and subsequently at 80, 140, 200, 260, 320, 380, and 1440 min (24 h). Approximately 100 mL of water was collected at each time point, except for BOD<sub>5</sub> analyses at 0 and 20 min, which required &#x223c;400 mL. To maintain consistent water volume, the withdrawn sample (approximately 100 mL, or 400 mL for BOD<sub>5</sub>) was replaced with an equivalent volume of stored municipal tap water from the same source. This replacement volume constituted 0.5&#x2013;2% of the total aquarium volume. O<sub>2</sub> and saturation measurements allowed us to monitor changes related to oxygen activity and consumption. BOD<sub>5</sub> and COD-Cr provided information about the type of organic matter released from the baits, including both readily and poorly biodegradable (oxidizable) matter. Together, these parameters enabled a thorough evaluation of the oxygen pressure and organic load produced by the tested bait types. Analysis confirmed no statistically significant differences in physicochemical parameters between the replacement water and initial samples, minimizing potential confounding effects on experimental conditions.</p>
+</sec>
+<sec id="S2.6">
+<label>2.6</label><title>Statistical analysis</title>
+<p>Statistical analyses were conducted using Statistica 13.3 (TIBCO Software Inc., Tulsa, OK, USA). Normality and homogeneity of variances were assessed using the Shapiro&#x2013;Wilk and Levene tests, respectively. When necessary, Box&#x2013;Cox transformations were applied. One-way ANOVA was used to evaluate differences in groundbait composition and water quality parameters, followed by Tukey&#x2019;s post hoc test when significant effects were detected (<italic>p</italic> &#x003C; 0.05). Survey data were analysed descriptively and presented as percentages. Differences between categorical variables were tested using the chi-square (&#x03C7;<sup>2</sup>) test. Due to the large sample size, Yates&#x2019; continuity correction was not applied. The significance level was set at <italic>&#x03B1;</italic> = 0.05. Thus, differences in the amounts and types of groundbait used by anglers were analysed. Principal component analysis (PCA) was performed in Statistica 13.3. Differences in chemical composition among groundbait types were assessed using PERMANOVA (PAST 4.09; 9999 permutations). Relationships between protein, C, N, and P content and heavy metal concentrations were analysed using Spearman&#x2019;s rank correlation.</p>
+</sec>
+</sec>
+<sec id="S3">
+<label>3</label><title>Results</title>
+<sec id="S3.1">
+<label>3.1</label><title>Angler survey</title>
+<p>Survey results indicated that 37.2% of respondents reported frequent groundbait use, while 23.9% declared using groundbait on every fishing trip. More than 62% of anglers used complete, branded groundbait mixtures formulated for specific fishing techniques and target species (<xref ref-type="fig" rid="F1">Fig. 1</xref>). Over half of the respondents also reported using seeds and grains, such as maize, hemp, and wheat. In addition, 45% used bait maggots, including blowfly larvae (pinkies and white maggots; <italic>Calliphora vicina</italic> and <italic>Musca domestica</italic>), chironomid larvae (bloodworms), and other dipteran larvae (jockers) (<xref ref-type="fig" rid="F1">Fig. 1</xref>). The use of branded groundbaits was significantly more common than the use of bait maggots (&#x03C7;<sup>2</sup> = 11.24, <italic>p</italic> = 0.0008), and seeds and grains were also used significantly more often than maggots (&#x03C7;<sup>2</sup> = 4.21, <italic>p</italic> = 0.0040). No significant difference was observed between the use of branded groundbaits and seeds or grains. More than half of respondents reported using less than 1 kg of groundbait per day, including 16.3% using less than 0.5 kg and 35.1% using 0.5&#x2013;1 kg (<xref ref-type="fig" rid="F2">Fig. 2</xref>a). Approximately 21.5% reported using 1&#x2013;2 kg per day, while larger quantities were used infrequently (<xref ref-type="fig" rid="F2">Fig. 2</xref>a). Differences in declared quantities were statistically significant (<italic>p</italic> &#x003C; 0.05; chi-square test).</p>
+<fig id="F1" position="float">
+<label>Fig. 1</label>
+<caption><p>Types of groundbaits most commonly used by anglers (% of responses - multiple choice option).</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="kmae260029-fig1.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="kmae260029-fig1.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="kmae260029-fig1_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<fig id="F2" position="float">
+<label>Fig. 2</label>
+<caption><p>Declared groundbaits amounts used per day of fishing (% of responses) &#x2013; a; frequency of using fishmeal-based bait products (% of responses) &#x2013; b; anglers&#x2019; familiarity with the concept of eutrophication (% of responses) &#x2013; c; anglers&#x2019; assessment of the environmental impact of baiting (% of responses) &#x2013; d.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="kmae260029-fig2.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="kmae260029-fig2.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="kmae260029-fig2_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>Over 40% of respondents reported not using fishmeal-based, high-protein groundbaits, whereas fewer than 7% stated that they always used such products (<xref ref-type="fig" rid="F2">Fig. 2</xref>b). More than 40% of respondents reported familiarity with the concept of eutrophication, while nearly 28% were unfamiliar with the term (<xref ref-type="fig" rid="F2">Fig. 2</xref>c). Regarding perceived environmental impacts, over half of respondents believed that groundbaits have a minor environmental effect, whereas more than 36% considered the impact substantial. Only 12% reported no perceived impact (<xref ref-type="fig" rid="F2">Fig. 2</xref>d).</p>
+</sec>
+<sec id="S3.2">
+<label>3.2</label><title>Groundbait composition</title>
+<p>Significant differences were detected among groundbaits in the concentrations of carbon, nitrogen, phosphorus, and total protein (<italic>p</italic> &#x003C; 0.05; <xref ref-type="table" rid="T1">Tab. 1</xref>). Carp-oriented mixtures generally had the highest nitrogen and protein concentrations due to fishmeal-based ingredients. In contrast, roach and bream mixtures had lower nutrient concentrations because they were dominated by plant-derived components. Carbon content ranged from 39.35% to 47.15%, with the highest values observed in Cp4, Cp3, and Bm1. The lowest carbon content was recorded in Bm3. The highest nitrogen (6.82 &#x00B1; 0.49%) and protein (40.47 &#x00B1; 3.06%) concentrations were recorded in Cp4. Elevated nitrogen and phosphorus levels were also observed in Cp2. In contrast, Bm3 exhibited the lowest nitrogen, phosphorus, and protein contents. Overall, carp-oriented groundbaits consistently showed the highest concentrations of biogenic elements. Heavy metal concentrations differed significantly among samples (<italic>p</italic> &#x003C; 0.05; <xref ref-type="table" rid="T2">Tab. 2</xref>). Sample Cp3 contained the highest mercury concentration, while the lowest mercury levels were found in Bm1. Cadmium concentrations were highest in Cp2 and lowest in Bm1, Bm3, and Bm4. The highest lead concentrations were recorded in Bm2 and Rch3, whereas Bm1 showed the lowest Pb content. Arsenic concentrations exhibited the greatest variability, with Cp1 containing substantially higher levels than all other samples.</p>
+<table-wrap id="T1" position="float">
+<label>Table 1</label>
+<caption><p>Mean (&#x00B1; SD) contents (%): carbon (C), nitrogen (N), phosphorus (P), and total protein in the analysed groundbaits. Values within columns followed by different lowercase superscript letters differ significantly at <italic>p</italic> &#x003C; 0.05. Differences among groundbait types within columns are indicated by different uppercase letters (A, B) at <italic>p</italic> &#x003C; 0.05.</p></caption>
+<table frame="hsides" rules="groups">
+<thead>
+<tr>
+<th align="left">Groundbait</th>
+<th align="left">C (%; &#x00B1; SD)</th>
+<th align="left">N (%; &#x00B1; SD)</th>
+<th align="left">P (%; &#x00B1; SD)</th>
+<th align="left">Protein (%; &#x00B1; SD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Bm1</td>
+<td align="left">46.11 &#x00B1; 1.19<sup>a</sup></td>
+<td align="left">2.10 &#x00B1; 0.16<sup>dc</sup></td>
+<td align="left">0.37 &#x00B1; 0.17<sup>cd</sup></td>
+<td align="left">12.14 &#x00B1; 0.49<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">Bm2</td>
+<td align="left">40.56 &#x00B1; 1.49<sup>bc</sup></td>
+<td align="left">2.41 &#x00B1; 0.38<sup>bc</sup></td>
+<td align="left">0.48 &#x00B1; 0.16<sup>b</sup></td>
+<td align="left">14.67 &#x00B1; 2.34<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">Bm3</td>
+<td align="left">39.35 &#x00B1; 4.23<sup>c</sup></td>
+<td align="left">1.37 &#x00B1; 0.24<sup>e</sup></td>
+<td align="left">0.28 &#x00B1; 0.07<sup>fe</sup></td>
+<td align="left">7.80 &#x00B1; 1.40<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">Bm4</td>
+<td align="left">45.23 &#x00B1; 0.23<sup>ab</sup></td>
+<td align="left">1.94 &#x00B1; 0.15<sup>de</sup></td>
+<td align="left">0.25 &#x00B1; 0.12<sup>f</sup></td>
+<td align="left">11.29 &#x00B1; 0.67<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">Mean (%; &#x00B1; SD)</td>
+<td align="left">42.81 &#x00B1; 3.36</td>
+<td align="left">1.96 &#x00B1; 0.44<sup>B</sup></td>
+<td align="left">0.35 &#x00B1; 0.10<sup>B</sup></td>
+<td align="left">11.48 &#x00B1; 2.84<sup>B</sup></td>
+</tr>
+<tr>
+<td align="left">Cp1</td>
+<td align="left">45.39 &#x00B1; 0.85<sup>ab</sup></td>
+<td align="left">2.91 &#x00B1; 0.14<sup>b</sup></td>
+<td align="left">0.38 &#x00B1; 0.12<sup>c</sup></td>
+<td align="left">17.47 &#x00B1; 1.00<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">Cp2</td>
+<td align="left">43.37 &#x00B1; 1.68<sup>abc</sup></td>
+<td align="left">6.18 &#x00B1; 0.24<sup>a</sup></td>
+<td align="left">0.97 &#x00B1; 0.39<sup>a</sup></td>
+<td align="left">36.74 &#x00B1; 1.59<sup>a</sup></td>
+</tr>
+<tr>
+<td align="left">Cp3</td>
+<td align="left">46.20 &#x00B1; 0.23<sup>a</sup></td>
+<td align="left">6.58 &#x00B1; 0.40<sup>a</sup></td>
+<td align="left">0.96 &#x00B1; 0.33<sup>a</sup></td>
+<td align="left">38.39 &#x00B1; 2.65<sup>a</sup></td>
+</tr>
+<tr>
+<td align="left">Cp4</td>
+<td align="left">47.15 &#x00B1; 0.28<sup>a</sup></td>
+<td align="left">6.82 &#x00B1; 0.49<sup>a</sup></td>
+<td align="left">0.89 &#x00B1; 0.29<sup>a</sup></td>
+<td align="left">40.47 &#x00B1; 3.06<sup>a</sup></td>
+</tr>
+<tr>
+<td align="left">Mean (%; &#x00B1; SD)</td>
+<td align="left">45.53 &#x00B1; 1.61</td>
+<td align="left">5.62 &#x00B1; 0.44<sup>A</sup></td>
+<td align="left">0.8 &#x00B1; 0.28<sup>A</sup></td>
+<td align="left">33.27 &#x00B1; 10.64<sup>A</sup></td>
+</tr>
+<tr>
+<td align="left">Rch1</td>
+<td align="left">45.53 &#x00B1; 0.44<sup>ab</sup></td>
+<td align="left">2.36 &#x00B1; 0.29<sup>bcd</sup></td>
+<td align="left">0.34 &#x00B1; 0.17<sup>de</sup></td>
+<td align="left">14.12 &#x00B1; 1.79<sup>bc</sup></td>
+</tr>
+<tr>
+<td align="left">Rch2</td>
+<td align="left">45.26 &#x00B1; 1.38<sup>ab</sup></td>
+<td align="left">2.77 &#x00B1; 0.37<sup>bc</sup></td>
+<td align="left">0.38 &#x00B1; 0.14<sup>cd</sup></td>
+<td align="left">15.75 &#x00B1; 1.63<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">Rch3</td>
+<td align="left">40.78 &#x00B1; 1.55<sup>bc</sup></td>
+<td align="left">2.14 &#x00B1; 0.24<sup>bcd</sup></td>
+<td align="left">0.41 &#x00B1; 0.14<sup>c</sup></td>
+<td align="left">12.56 &#x00B1; 1.43<sup>bc</sup></td>
+</tr>
+<tr>
+<td align="left">Rch4</td>
+<td align="left">42.25 &#x00B1; 2.43<sup>abc</sup></td>
+<td align="left">2.2 &#x00B1; 0.14<sup>cd</sup></td>
+<td align="left">0.30 &#x00B1; 0.13<sup>de</sup></td>
+<td align="left">12.77 &#x00B1; 0.39<sup>bc</sup></td>
+</tr>
+<tr>
+<td align="left">Mean (%; &#x00B1; SD)</td>
+<td align="left">43.46 &#x00B1; 2.32</td>
+<td align="left">2.37 &#x00B1; 1.83<sup>B</sup></td>
+<td align="left">0.36 &#x00B1; 0.05<sup>B</sup></td>
+<td align="left">13.80 &#x00B1; 1.47<sup>B</sup></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+
+<table-wrap id="T2" position="float">
+<label>Table 2</label>
+<caption><p>Mean (&#x00B1; SD) concentrations of heavy metals (Hg, Cd, Pb, As) in the analysed groundbaits (ppm). Mean values (&#x00B1; SD) for groundbait types (carp, bream, and roach) are shown in bold. Values within columns followed by different lowercase superscript letters differ significantly at <italic>p</italic> &#x003C; 0.05. Differences among groundbait types within columns are indicated by different uppercase letters (A, B) at <italic>p</italic> &#x003C; 0.05.</p></caption>
+<table frame="hsides" rules="groups">
+<thead>
+<tr>
+<th align="left">Groundbait</th>
+<th align="left">Hg [ppm]</th>
+<th align="left">Cd [ppm]</th>
+<th align="left">Pb [ppm]</th>
+<th align="left">As [ppm]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Bm1</td>
+<td align="left">0.007 &#x00B1; 0.000<sup>j</sup></td>
+<td align="left">0.019 &#x00B1; 0.000<sup>i</sup></td>
+<td align="left">0.075 &#x00B1; 0.002<sup>j</sup></td>
+<td align="left">0.045 &#x00B1; 0.001<sup>g</sup></td>
+</tr>
+<tr>
+<td align="left">Bm2</td>
+<td align="left">0.015 &#x00B1; 0.000<sup>g</sup></td>
+<td align="left">0.026 &#x00B1; 0.001<sup>g</sup></td>
+<td align="left">1.176 &#x00B1; 0.024<sup>a</sup></td>
+<td align="left">0.501 &#x00B1; 0.010<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">Bm3</td>
+<td align="left">0.030 &#x00B1; 0.001<sup>d</sup></td>
+<td align="left">0.020 &#x00B1; 0.000<sup>i</sup></td>
+<td align="left">0.171 &#x00B1; 0.003<sup>f</sup></td>
+<td align="left">0.117 &#x00B1; 0.002<sup>e</sup></td>
+</tr>
+<tr>
+<td align="left">Bm4</td>
+<td align="left">0.012 &#x00B1; 0.000<sup>h</sup></td>
+<td align="left">0.021 &#x00B1; 0.000<sup>i</sup></td>
+<td align="left">0.156 &#x00B1; 0.003<sup>g</sup></td>
+<td align="left">0.028 &#x00B1; 0.001<sup>h</sup></td>
+</tr>
+<tr>
+<td align="left">Mean (ppm; &#x00B1; SD)</td>
+<td align="left">0.016 &#x00B1; 0.010</td>
+<td align="left">0.022 &#x00B1; 0.003<sup>B</sup></td>
+<td align="left">0.395 &#x00B1; 0.523</td>
+<td align="left">0.173 &#x00B1; 0.222<sup>B</sup></td>
+</tr>
+<tr>
+<td align="left">Cp1</td>
+<td align="left">0.009 &#x00B1; 0.000<sup>i</sup></td>
+<td align="left">0.049 &#x00B1; 0.001<sup>e</sup></td>
+<td align="left">0.229 &#x00B1; 0.005<sup>d</sup></td>
+<td align="left">4.303 &#x00B1; 0.086<sup>a</sup></td>
+</tr>
+<tr>
+<td align="left">Cp2</td>
+<td align="left">0.044 &#x00B1; 0.001<sup>c</sup></td>
+<td align="left">0.257 &#x00B1; 0.005<sup>a</sup></td>
+<td align="left">0.232 &#x00B1; 0.005<sup>d</sup></td>
+<td align="left">1.915 &#x00B1; 0.038<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">Cp3</td>
+<td align="left">0.062 &#x00B1; 0.001<sup>a</sup></td>
+<td align="left">0.061 &#x00B1; 0.001<sup>d</sup></td>
+<td align="left">0.197 &#x00B1; 0.004<sup>e</sup></td>
+<td align="left">1.864 &#x00B1; 0.037<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">Cp4</td>
+<td align="left">0.050 &#x00B1; 0.001<sup>b</sup></td>
+<td align="left">0.126 &#x00B1; 0.003<sup>b</sup></td>
+<td align="left">0.109 &#x00B1; 0.002<sup>h</sup></td>
+<td align="left">1.965 &#x00B1; 0.039<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">Mean (ppm; &#x00B1; SD)</td>
+<td align="left">0.041 &#x00B1; 0.023</td>
+<td align="left">0.123 &#x00B1; 0.095<sup>A</sup></td>
+<td align="left">0.192 &#x00B1; 0.057</td>
+<td align="left">2.512 &#x00B1; 1.195<sup>A</sup></td>
+</tr>
+<tr>
+<td align="left">Rch1</td>
+<td align="left">0.009 &#x00B1; 0.000<sup>i</sup></td>
+<td align="left">0.087 &#x00B1; 0.002<sup>c</sup></td>
+<td align="left">0.186 &#x00B1; 0.004<sup>e</sup></td>
+<td align="left">0.227 &#x00B1; 0.005<sup>d</sup></td>
+</tr>
+<tr>
+<td align="left">Rch2</td>
+<td align="left">0.049 &#x00B1; 0.001<sup>b</sup></td>
+<td align="left">0.027 &#x00B1; 0.001<sup>g</sup></td>
+<td align="left">0.081 &#x00B1; 0.002<sup>i</sup></td>
+<td align="left">0.013 &#x00B1; 0.000<sup>i</sup></td>
+</tr>
+<tr>
+<td align="left">Rch3</td>
+<td align="left">0.024 &#x00B1; 0.000<sup>e</sup></td>
+<td align="left">0.025 &#x00B1; 0.001<sup>gh</sup></td>
+<td align="left">1.068 &#x00B1; 0.021<sup>b</sup></td>
+<td align="left">0.477&#x00B1; 0.010<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">Rch4</td>
+<td align="left">0.022 &#x00B1; 0.000<sup>f</sup></td>
+<td align="left">0.037 &#x00B1; 0.001<sup>f</sup></td>
+<td align="left">0.214 &#x00B1; 0.004<sup>d</sup></td>
+<td align="left">0.092 &#x00B1; 0.002<sup>f</sup></td>
+</tr>
+<tr>
+<td align="left">Mean (ppm; &#x00B1; SD)</td>
+<td align="left">0.026 &#x00B1; 0.017</td>
+<td align="left">0.044 &#x00B1; 0.029<sup>B</sup></td>
+<td align="left">0.387 &#x00B1; 0.457</td>
+<td align="left">0.202 &#x00B1; 0.203<sup>B</sup></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>PERMANOVA analysis revealed significant differences in both the overall chemical composition (pseudo-F = 6.623; R<sup>2</sup> = 0.595; <italic>p</italic> = 0.0099) and heavy metal profiles (pseudo-F = 2.956; R<sup>2</sup> = 0.396; <italic>p</italic> = 0.0071) among groundbait types. Carp-type groundbaits differed significantly from both bream and roach groundbaits, whereas no significant differences were observed between bream and roach groundbaits (<italic>p</italic> &#x003E; 0.05).</p>
+<p>Significant correlations were identified between nutrient content (particularly N and P) and selected heavy metals, especially Cd and As (<xref ref-type="table" rid="T3">Tab. 3</xref>). PCA analysis (<xref ref-type="fig" rid="F3">Fig. 3</xref>) showed that the first two components together explained 76.20% of the total variability of the studied traits. Carp-type groundbaits were grouped mainly on the positive side of the PC1 axis and were associated with higher contents of protein, N, P, and heavy metals, <italic>i.e.</italic>, Hg, Cd, and As. In contrast, groundbaits intended for bream and roach showed greater similarity, although some samples differed in terms of C and Pb content.</p>
+<fig id="F3" position="float">
+<label>Fig. 3</label>
+<caption><p>Principal component analysis (PCA) for the chemical composition of groundbaits intended for bream, carp, and roach, taking into account the content of C, N, P, protein, Hg, Cd, Pb, and As. Red circle: confidence limit (95%) for identification of outlier samples; Red lines: principal component axes (Factor 1 and Factor 2), center of the coordinate system; Blue vectors: variable loadings, showing how strongly and in what direction individual variables influence the main components of PCA.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="kmae260029-fig3.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="kmae260029-fig3.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="kmae260029-fig3_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<table-wrap id="T3" position="float">
+<label>Table 3</label>
+<caption><p>Results of PERMANOVA and Spearman correlations between the basic composition and the concentration of heavy metals in groundbaits (Bm, Cp, Rch) intended for different fish species (bream, carp and roach respectively).</p></caption>
+<table frame="hsides" rules="groups">
+<thead>
+<tr>
+<th align="center">Analysis</th>
+<th align="center">Variable</th>
+<th align="center">Pseudo-F</th>
+<th align="center">R-Value</th>
+<th align="center">p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" rowspan="8">PERMANOVA</td>
+<td align="left">Protein, C, N, P</td>
+<td align="center">6.623</td>
+<td align="center">0.771</td>
+<td align="center">0.0099</td>
+</tr>
+<tr>
+<td align="left">Bm vs Cp</td>
+<td align="center">8.174</td>
+<td align="center">0.760</td>
+<td align="center">0.0286</td>
+</tr>
+<tr>
+<td align="left">Bm vs GB Rch</td>
+<td align="center">1.017</td>
+<td align="center">0.381</td>
+<td align="center">0.4286</td>
+</tr>
+<tr>
+<td align="left">Cp vs Rch</td>
+<td align="center">7.626</td>
+<td align="center">0.748</td>
+<td align="center">0.0286</td>
+</tr>
+<tr>
+<td align="left">Hg, Cd, Pb, As</td>
+<td align="center">2.956</td>
+<td align="center">0.629</td>
+<td align="center">0.0071</td>
+</tr>
+<tr>
+<td align="left">Bm vs Cp</td>
+<td align="center">4.175</td>
+<td align="center">0.640</td>
+<td align="center">0.0286</td>
+</tr>
+<tr>
+<td align="left">Bm vs Rch</td>
+<td align="center">0.739</td>
+<td align="center">0.332</td>
+<td align="center">0.5714</td>
+</tr>
+<tr>
+<td align="left">Cp vs Rch</td>
+<td align="center">2.903</td>
+<td align="center">0.598</td>
+<td align="center">0.0491</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">SpearmanCorelation</td>
+<td align="left">Protein, N vs Cd</td>
+<td align="center">-</td>
+<td align="center">0.846</td>
+<td align="center">0.0005</td>
+</tr>
+<tr>
+<td align="left">Protein, N vs As</td>
+<td align="center">-</td>
+<td align="center">0.685</td>
+<td align="center">0.0139</td>
+</tr>
+<tr>
+<td align="left">P vs As</td>
+<td align="center">-</td>
+<td align="center">0.683</td>
+<td align="center">0.0144</td>
+</tr>
+<tr>
+<td align="left">P vs Cd</td>
+<td align="center">-</td>
+<td align="center">0.609</td>
+<td align="center">0.0354</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="S3.3">
+<label>3.3</label><title>Short-term nutrient release by groundbait</title>
+<p>Dissolved oxygen concentrations declined over time in both control and treatment tanks. However, oxygen depletion was markedly greater in tanks containing groundbait, particularly in the Cp4 treatment, where concentrations decreased to 1.0 mg O<sub>2</sub>/L after 24 h. In contrast, oxygen levels in control tanks remained above 7.7 mg O<sub>2</sub>/L. The addition of groundbait resulted in immediate increases in BOD<sub>5</sub> and COD. BOD<sub>5</sub> increased by approximately 6 mg O<sub>2</sub>/L within 20 min of bait addition, while COD increased from &#x223c;7.4 to &#x223c;33 mg O<sub>2</sub>/L and remained stable thereafter. Initial concentrations of TP, TN, and TOC were low but increased rapidly following bait addition (<xref ref-type="fig" rid="F4">Fig. 4</xref>). Phosphorus concentrations increased 9- to 30-fold, with the highest values observed in the carp groundbait treatment (<xref ref-type="fig" rid="F4">Fig. 4</xref>a). Nitrogen and TOC concentrations increased up to threefold (respectively, <xref ref-type="fig" rid="F4">Figs. 4</xref>b and <xref ref-type="fig" rid="F4">4</xref>c). Water pH remained slightly alkaline throughout the experiment, with minor decreases observed in treatment tanks. Electrical conductivity increased immediately following bait addition and remained elevated relative to controls.</p>
+<fig id="F4" position="float">
+<label>Fig. 4</label>
+<caption><p>Changes in total phosphorus (TP) &#x2013; a, total nitrogen (TN) &#x2013; b, and total organic carbon (TOC) &#x2013; c, in tanks during the experiment following the addition of the groundbait mixtures Rch3 (roach), Bm3 (bream), and Cp4 (carp). C: control group (no groundbait). Bars marked with different lowercase letters (within the same time point) differ significantly at <italic>p</italic> &#x003C; 0.05.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="kmae260029-fig4.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="kmae260029-fig4.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="kmae260029-fig4_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+</sec>
+</sec>
+<sec id="S4">
+<label>4</label><title>Discussion</title>
+<sec id="S4.1">
+<label>4.1</label><title>Main findings</title>
+<p>The present study demonstrates that recreational groundbaiting can be a significant pathway for nutrients and trace metals to enter freshwater ecosystems. Through a combination of angler survey data, chemical analyses of commercially available groundbaits, and a controlled laboratory experiment, this study provides an integrated assessment of baiting practices and their potential environmental implications. Compared to <xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic> (2021)</xref>, this study is based on a larger sample size obtained via an online questionnaire. However, this approach entails limitations, including the overrepresentation of highly active online anglers and the underrepresentation of those less active or not using the internet. Consequently, anglers using passive techniques (<italic>e.g.</italic>, feeder or float fishing), who are more likely to use groundbait, may be overrepresented, while those employing active methods (<italic>e.g.</italic>, lure fishing) may be underrepresented, potentially leading to an overestimation of groundbait use. Obtaining a fully representative sample in hobby-based groups is inherently difficult, which is why similar online methods are commonly used in angling research (<xref ref-type="bibr" rid="R62">Skrzypczak &#x0026; Karpi&#x0144;ski, 2020</xref>; <xref ref-type="bibr" rid="R50">Karpi&#x0144;ski &#x0026; Skrzypczak, 2021</xref>; <xref ref-type="bibr" rid="R39">Hawrylik &#x0026; Kiryluk, 2024</xref>; <xref ref-type="bibr" rid="R27">Czarkowski <italic>et al.</italic>, 2025</xref>). Nevertheless, as the results are based on internet users, caution is needed when generalizing them to all Polish anglers. Earlier studies also faced sampling biases, such as the overrepresentation of Polish Angling Association members (<xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>).</p>
+</sec>
+<sec id="S4.2">
+<label>4.2</label><title>Use of groundbait in recreational fisheries</title>
+<p>The proportion of anglers using groundbaits and the quantities applied may change over time. Previous research on angling in Poland revealed that more than 80% of anglers used branded bait available in tackle shops, while fewer than 50% used homemade bait (<xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>). In the current study, only 62% of anglers reported using ready-made branded baits, which is a decrease compared to the previous study. However, the amount of bait used has decreased compared to previous studies. <xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic> (2021)</xref> estimated that the average angler uses 2.7 kg of bait in a single day.</p>
+<p>In the 1990s, this proportion increased to over 53%, with an average use of about 1 kg per angler per day (<xref ref-type="bibr" rid="R67">Wo&#x0142;os <italic>et al.</italic>, 1992</xref>). During the first decade of the 21st century, both the prevalence and intensity of baiting increased further: approximately 66% of anglers reported using groundbaits, with mean daily quantities reaching 2.2 kg (<xref ref-type="bibr" rid="R66">Wo&#x0142;os and Mioduszewska, 2003</xref>). Reported quantities of groundbait use vary widely across fisheries and countries. For instance, studies from Germany estimated an average of approximately 7.3 kg per angler per year for the entire angling population (<xref ref-type="bibr" rid="R12">Arlinghaus, 2004</xref>; <xref ref-type="bibr" rid="R11">Arlinghaus &#x0026; Niesar, 2005</xref>). However, studies focusing specifically on carp anglers estimated much higher quantities, reaching approximately 215 kg per angler per year (<xref ref-type="bibr" rid="R57">Niesar <italic>et al.</italic>, 2004</xref>). In Hungary, average groundbait use has been estimated at around 1.5 kg per angler per day (<xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>). More recent Polish data indicate further increases, with mean daily bait quantities reaching 2.7 kg and more than 80% of anglers reporting groundbait use (<xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>).</p>
+<p>In comparison with these earlier studies, the present survey yielded lower declared frequencies and quantities of groundbait use. Only 37% of surveyed anglers reported frequent baiting, and more than half declared using no more than 1 kg per day. However, these differences should be interpreted with caution because the studies differ in their sampling strategies, respondent structures, and survey contexts. Notably, the present study used an online questionnaire.</p>
+<p>Comparable patterns were observed by <xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic> (2022)</xref>, who reported that 65% of anglers fishing at Lake Balaton used no more than 2 kg of groundbait per day. Nevertheless, even under these more conservative usage patterns, the cumulative nutrient load introduced via groundbait remains substantial. Assuming that the average Polish angler fishes approximately 50 days per year and that the total angling population is about 1.5 million individuals (<xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>), it can be estimated that several tens of thousands of tonnes of groundbait are introduced annually into Polish inland waters. These values are comparable to estimates reported for Germany and Hungary (<xref ref-type="bibr" rid="R12">Arlinghaus, 2004</xref>; <xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>) and indicate that baiting may represent a potentially significant, yet often overlooked, source of nutrient inputs to freshwater ecosystems.</p>
+<p>Our results demonstrate that most Polish anglers rely primarily on complete, branded, ready-to-prepare fine-grained loose groundbait mixtures purchased from specialised angling retailers. Similar trends have been reported in Portugal, particularly during angling competitions (<xref ref-type="bibr" rid="R5">Amaral <italic>et al.</italic>, 2013</xref>; <xref ref-type="bibr" rid="R6">Amaral <italic>et al.</italic>, 2015</xref>), while in Hungary approximately 38% of anglers use such products (<xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>). The proportion of anglers using complete branded mixtures may vary depending on angling specialisation and site characteristics, as suggested by <xref ref-type="bibr" rid="R43">Imbert <italic>et al.</italic> (2025)</xref>. Their increasing popularity is likely driven by high availability, relatively low cost, perceived effectiveness, and ease of use (<xref ref-type="bibr" rid="R28">Czarkowski and Kapusta, 2019</xref>). Preparation typically involves moistening the dry mixture with water, often adding soil or clay to increase weight, forming balls of approximately 100 mm in diameter, and introducing them into the fishing area, where food particles are gradually released (<xref ref-type="bibr" rid="R49">Kapusta and Czarkowski, 2022</xref>).</p>
+<p>The survey results further indicate that more than 40% of anglers did not use high-protein, fishmeal-based products, while fewer than 7% reported using them consistently. Although fishmeal-enriched bait products are widely used across Europe, they are predominantly associated with anglers targeting carp and other large cyprinids, such as barbel (<xref ref-type="bibr" rid="R13">Ba&#x0161;i&#x0107; <italic>et al.</italic>, 2015</xref>; <xref ref-type="bibr" rid="R37">Gutmann <italic>et al.</italic>, 2017</xref>; <xref ref-type="bibr" rid="R31">De Santis <italic>et al.</italic>, 2019</xref>; <xref ref-type="bibr" rid="R44">Imbert <italic>et al.</italic>, 2022</xref>). In contrast, anglers targeting smaller cyprinids, such as roach, rarely employ such products (<xref ref-type="bibr" rid="R43">Imbert <italic>et al.</italic>, 2025</xref>), likely due to their lower effectiveness for attracting small native species.</p>
+<p>Eutrophication is a widespread global phenomenon and is increasingly recognised as a major threat to water quality, biodiversity, and ecosystem functioning (<xref ref-type="bibr" rid="R63">Smith <italic>et al.</italic>, 1999</xref>; <xref ref-type="bibr" rid="R61">Schindler <italic>et al.</italic>, 2008</xref>; <xref ref-type="bibr" rid="R52">MacDonald <italic>et al.</italic>, 2016</xref>). It also entails substantial socioeconomic consequences (<xref ref-type="bibr" rid="R68">Xue and Landis, 2010</xref>; <xref ref-type="bibr" rid="R40">Huang <italic>et al.</italic>, 2020</xref>). Despite this, anglers&#x2019; awareness of eutrophication varies considerably. In the present study, over 40% of respondents declared familiarity with the concept, whereas nearly 28% reported no knowledge of it. This heterogeneity likely reflects the diverse sociodemographic composition of the angling community (<xref ref-type="bibr" rid="R29">Czarkowski <italic>et al.</italic>, 2021</xref>). Importantly, although most anglers acknowledged that baiting affects water quality and the environment, approximately half perceived its impact as relatively minor. Properly designed angler education and training programmes have the potential to improve environmental awareness, particularly among younger anglers (<xref ref-type="bibr" rid="R32">Delle Palme <italic>et al.</italic>, 2016</xref>; <xref ref-type="bibr" rid="R55">Morales <italic>et al.</italic>, 2020</xref>).</p>
+</sec>
+<sec id="S4.3">
+<label>4.3</label><title>Nutrients and heavy metals in groundbaits</title>
+<p>Laboratory analyses revealed nitrogen concentrations ranging from 1.37% to 6.82% of dry mass, with the highest values recorded in carp-oriented mixtures. Similarly, phosphorus concentrations were highest in carp groundbaits containing fishmeal, reflecting their high protein content. <xref ref-type="bibr" rid="R43">Imbert <italic>et al.</italic> (2025)</xref> found that the nutrient content of fishing bait varies depending on the type of fishery. For example, they found that the nutrient content ranged from 0.5 (&#x00B1;0.2 SD) kg/ha/yr of nitrogen and 0.1 (&#x00B1;0.0) kg/ha/yr of phosphorus in specialized roach fisheries to 10.2 (&#x00B1;9.3) kg/ha/yr of nitrogen and 1.6 (&#x00B1;1.5) kg/ha/yr of phosphorus in specialized carp fisheries. These results suggest that carp-oriented mixtures are the most nutrient-rich category of groundbaits and could contribute disproportionately to nutrient inputs in intensively baited fisheries.</p>
+<p>All analysed groundbaits contained detectable concentrations of heavy metals, including mercury, cadmium, lead, and arsenic, with the highest levels observed in carp-type mixtures. This likely reflects the presence of fishmeal, which is known to contain elevated heavy metal concentrations (<xref ref-type="bibr" rid="R56">Murthy <italic>et al.</italic>, 2013</xref>; <xref ref-type="bibr" rid="R46">Janbakhsh <italic>et al.</italic>, 2018</xref>). Heavy metal accumulation in fish depends on feeding strategies and trophic transfer within food webs (<xref ref-type="bibr" rid="R65">Tao <italic>et al.</italic>, 2012</xref>).</p>
+<p>Although the detected concentrations did not exceed the maximum permissible levels for fish feed established by Directive 2002/32/EC, repeatedly introducing such materials into aquatic ecosystems may create a chronic pathway for trace metals to enter sediments and aquatic food webs.</p>
+</sec>
+<sec id="S4.4">
+<label>4.4</label><title>Short-term nutrient release under experimental conditions</title>
+<p>Biogenic substances were released rapidly following the introduction of groundbaits into water, as demonstrated by the aquarium experiment. Total phosphorus concentrations increased by up to 30-fold relative to initial levels, while total nitrogen and total organic carbon increased approximately threefold. Comparable rapid phosphorus release has been reported for carp pellets by <xref ref-type="bibr" rid="R34">Fazekas <italic>et al.</italic> (2023)</xref>. Although nutrient concentrations generally followed the sequence roach &#x003C; bream &#x003C; carp groundbaits, total organic carbon showed a different pattern, with the highest values recorded for the roach mixture. This likely reflects differences in the degradability of organic components rather than nutrient content alone.</p>
+<p>The aquarium experiment has inherent limitations due to its controlled laboratory conditions, utilizing fixed water volumes, treated tap water, and a single bait dose. This design choice, while enabling precise measurement of nutrient release kinetics, does not fully replicate the complexities of natural aquatic ecosystems. Consequently, the experiment should not be interpreted as a direct simulation of natural ecosystem responses. Rather, it provides insight into short-term nutrient release dynamics following groundbait introduction and highlights differences among bait types under controlled conditions. The laboratory experiment provides insight into short-term nutrient release dynamics following groundbait introduction. While the controlled conditions do not fully replicate natural ecosystems, the results help identify processes that may occur in localized baiting areas.</p>
+</sec>
+<sec id="S4.5">
+<label>4.5</label><title>Implications for freshwater management</title>
+<p>Despite the clear eutrophication potential of groundbaits, relatively few studies have evaluated their effects at the ecosystem scale. <xref ref-type="bibr" rid="R5">Amaral <italic>et al.</italic> (2013)</xref> found no significant deterioration of ecological status in a Portuguese reservoir despite intensive baiting during angling competitions. However, they emphasised that system-specific characteristics strongly influence vulnerability. In contrast, long-term studies at Lake Balaton demonstrated substantial nutrient inputs associated with baiting, resulting in a positive nutrient balance and net ecosystem enrichment (<xref ref-type="bibr" rid="R16">Boros <italic>et al.</italic>, 2022</xref>). Similar conclusions were drawn by <xref ref-type="bibr" rid="R57">Niesar <italic>et al.</italic> (2004)</xref>, who estimated that phosphorus inputs from carp angling far exceeded realistic nutrient removal through fish harvest.</p>
+<p>Research shows that high-protein carp groundbait containing fishmeal is the most potentially harmful type of groundbait. This is confirmed by the work of <xref ref-type="bibr" rid="R44">Imbert <italic>et al.</italic> (2022)</xref> and, indirectly, by their other work (<xref ref-type="bibr" rid="R43">Imbert <italic>et al.</italic>, 2025</xref>). These groundbaits have the highest nutrient and heavy metal content, primarily mercury, and have a potentially greater impact on oxygen depletion in the water.</p>
+<p>The nutrient balance becomes even more problematic in the context of the widespread adoption of catch-and-release practices. While catch-and-release supports fish stock conservation and angling quality (<xref ref-type="bibr" rid="R8">Arlinghaus <italic>et al.</italic>, 2007</xref>), it does not contribute to nutrient removal. When combined with intensive baiting, this practice may undermine water quality and ecosystem integrity. Several authors have therefore suggested limiting catch-and-release in heavily baited fisheries or replacing nutrient-rich bait components with low-nutrient mineral additives such as clay or soil (<xref ref-type="bibr" rid="R10">Arlinghaus and Mehner, 2003</xref>; <xref ref-type="bibr" rid="R57">Niesar <italic>et al.</italic>, 2004</xref>).</p>
+<p>Not only the amount of bait used by anglers becomes important, but also its composition, in particular the phosphorus content (<xref ref-type="bibr" rid="R44">Imbert <italic>et al.</italic>, 2022</xref>), which can also promote the growth of cyanobacteria (<xref ref-type="bibr" rid="R45">Isles <italic>et al.</italic>, 2017</xref>). As <xref ref-type="bibr" rid="R44">Imbert <italic>et al.</italic> (2022)</xref> point out, baiting may have a greater negative impact on small eutrophic reservoirs than on large oligotrophic lakes, especially during periods of high productivity.</p>
+</sec>
+</sec>
+<sec id="S5">
+<label>5</label><title>Conclusions</title>
+<p>Recreational groundbaiting may be a previously underestimated source of nutrients and trace metals in freshwater ecosystems. The analysed commercial groundbaits contained high concentrations of nitrogen and phosphorus that were rapidly released into the water during the experiment, leading to measurable changes in physicochemical parameters. The presence of heavy metals in all analyzed groundbaits indicates an overlooked mechanism for introducing trace metals into aquatic environments, especially in fisheries where fishmeal-based mixtures are commonly used.</p>
+<p>While individual anglers typically use small amounts of groundbait, the total amount used nationwide could contribute significantly to nutrient loads and potentially lead to eutrophication in sensitive bodies of water. These findings suggest that the use of groundbait should be explicitly considered in freshwater protection strategies and recreational fisheries management. Reducing the use of nutrient-rich mixtures in heavily baited fisheries and improving environmental awareness among anglers may help mitigate potential impacts.</p>
+<p>Since the laboratory experiment was conducted under controlled conditions, additional field studies are necessary to quantify the long-term ecological consequences of groundbait use in natural freshwater ecosystems.</p>
+</sec>
+</body>
+
+<back>
+<sec id="S6">
+<title>Funding</title>
+<p>This work was supported by the National Inland Fisheries Research Institute (research topic no. Z-003) and projects RYB.rs.070.2024 and RYB.rs.070.2025.</p>
+</sec>
+<sec id="S7">
+<title>Competing interests</title>
+<p>The authors declare no competing interests.</p>
+</sec>
+<sec id="S8">
+<title>Data availability statement</title>
+<p>The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request.</p>
+</sec>
+<sec id="S9">
+<title>Author contribution statement</title>
+<p>Conceptualization, T.K.C., A.K. and K.K.; investigation, T.K.C., A.K., K.K. and A.H.-B.; methodology, T.K.C., A.K., K.K., J.N., N.M, P.C, K.B and K.S.; resources, T.K.C., A.K. and K.K.; data curation, T.K.C., K.K., A.H.-B., K.S., N.M and J.N.; writing&#x2014;original draft preparation, T.K.C; writing&#x2014;review and editing T.K.C., A.K., K.K., A.H.-B., J.N. and K.S.; visualization, T.K.C., A.H.-B. and J.N.; supervision, T.K.C. and K.K. All authors have read and agreed to the published version of the manuscript.</p>
+</sec>
+<sec id="S10">
+<title>Supplementary material</title>
+<p><bold>Table S1.</bold> Characteristics of the groundbait products used in the study.</p>
+</sec>
+
+<ref-list>
+<ref id="R1"><mixed-citation publication-type="journal"><string-name><surname>Akinnawo</surname> <given-names>SO</given-names></string-name>. <year>2023</year>. <article-title>Eutrophication: causes, consequences, physical, chemical and biological techniques for mitigation strategies</article-title>. <source><italic>Environ Challenges</italic></source> <volume>12</volume>: <fpage>100733</fpage>.</mixed-citation></ref>
+<ref id="R2"><mixed-citation publication-type="journal"><string-name><surname>Ali</surname> <given-names>H</given-names></string-name>, <string-name><surname>Khan</surname> <given-names>E</given-names></string-name>. <year>2018</year>. <article-title>Bioaccumulation of non-essential hazardous heavy metals and metalloids in freshwater fish. Risk to human health</article-title>. <source><italic>Environ Chem Lett</italic></source> <volume>16</volume>: <fpage>903</fpage>&#x2013;<lpage>917</lpage>.</mixed-citation></ref>
+<ref id="R3"><mixed-citation publication-type="journal"><string-name><surname>Al&#x00F3;s</surname> <given-names>J</given-names></string-name>, <string-name><surname>Mateu-Vicens</surname> <given-names>G</given-names></string-name>, <string-name><surname>Palmer</surname> <given-names>M</given-names></string-name>, <string-name><surname>Grau</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Cabanellas-Reboredo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Box</surname> <given-names>A</given-names></string-name>. <year>2009</year>. <article-title>Performance of circle hooks in a mixed-species recreational fishery</article-title>. <source><italic>J Appl Ichthyol</italic></source> <volume>25</volume>: <fpage>565</fpage>&#x2013;<lpage>570</lpage>.</mixed-citation></ref>
+<ref id="R4"><mixed-citation publication-type="journal"><string-name><surname>Al&#x00F3;s</surname> <given-names>J</given-names></string-name>. <year>2009</year>. <article-title>Mortality impact of recreational angling techniques and hook types on Trachynotus ovatus (Linnaeus, 1758) following catch-and-release</article-title>. <source><italic>Fish Res</italic></source> <volume>95</volume>: <fpage>365</fpage>&#x2013;<lpage>369</lpage>.</mixed-citation></ref>
+<ref id="R5"><mixed-citation publication-type="journal"><string-name><surname>Amaral</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Brito</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ferreira</surname> <given-names>MT</given-names></string-name>, <string-name><surname>Neves</surname> <given-names>R</given-names></string-name>, <string-name><surname>Franco</surname> <given-names>A</given-names></string-name>. <year>2013</year>. <article-title>Modeling water quality in reservoirs used for angling competition: can groundbait contribute to eutrophication?</article-title> <source><italic>Lake Reserv Manage</italic></source> <volume>29</volume>: <fpage>257</fpage>&#x2013;<lpage>269</lpage>.</mixed-citation></ref>
+<ref id="R6"><mixed-citation publication-type="journal"><string-name><surname>Amaral</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Franco</surname> <given-names>A</given-names></string-name>, <string-name><surname>Ferreira</surname> <given-names>MT</given-names></string-name>. <year>2015</year>. <article-title>Moderate biomanipulation for eutrophication control in reservoirs using fish captured in angling competitions</article-title>. <source><italic>Knowl Manag Aquat Ecosyst</italic></source> <volume>416</volume>: <fpage>14</fpage>.</mixed-citation></ref>
+<ref id="R7"><mixed-citation publication-type="journal"><string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Aas</surname> <given-names>&#x00D8;</given-names></string-name>, <string-name><surname>Al&#x00F3;s</surname> <given-names>J</given-names></string-name>, <string-name><surname>Arismendi</surname> <given-names>I</given-names></string-name>, <string-name><surname>Bower</surname> <given-names>S</given-names></string-name>, <string-name><surname>Carle</surname> <given-names>S</given-names></string-name>, <string-name><surname>Czarkowski</surname> <given-names>TK</given-names></string-name>, <string-name><surname>Freire</surname> <given-names>KMF</given-names></string-name>, <string-name><surname>Hu</surname> <given-names>J</given-names></string-name>, <string-name><surname>Hunt</surname> <given-names>L</given-names></string-name>, <string-name><surname>Lyach</surname> <given-names>R</given-names></string-name>, <string-name><surname>Kapusta</surname> <given-names>A</given-names></string-name>, <string-name><surname>Salmi</surname> <given-names>P</given-names></string-name>, <string-name><surname>Schwab</surname> <given-names>A</given-names></string-name>, <string-name><surname>Tsuboi</surname> <given-names>J</given-names></string-name>, <string-name><surname>Trella</surname> <given-names>M</given-names></string-name>, <string-name><surname>McPhee</surname> <given-names>D</given-names></string-name>, <string-name><surname>Potts</surname> <given-names>W</given-names></string-name>, <string-name><surname>Wo&#x0142;os</surname> <given-names>A</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>Z</given-names></string-name>. <year>2021</year>. <article-title>Global participation in and public attitudes towards recreational fishing: international perspectives and developments</article-title>. <source><italic>Rev Fish Sci Aquac</italic></source> <volume>1</volume>: <fpage>58</fpage>&#x2013;<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="R8"><mixed-citation publication-type="journal"><string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Lyman</surname> <given-names>J</given-names></string-name>, <string-name><surname>Policansky</surname> <given-names>D</given-names></string-name>, <string-name><surname>Schwab</surname> <given-names>A</given-names></string-name>, <string-name><surname>Suski</surname> <given-names>C</given-names></string-name>, <string-name><surname>Sutton</surname> <given-names>SG</given-names></string-name>, <string-name><surname>Thorstad</surname> <given-names>EB</given-names></string-name>. <year>2007</year>. <article-title>Understanding the complexity of catch-and-release in recreational fishing: an integrative synthesis of global knowledge from historical, ethical, social, and biological perspectives</article-title>. <source><italic>Rev Fish Sci</italic></source> <volume>15</volume>: <fpage>75</fpage>&#x2013;<lpage>167</lpage>.</mixed-citation></ref>
+<ref id="R9"><mixed-citation publication-type="journal"><string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>. <year>2009</year>. <article-title>Recreational fisheries: socioeconomic importance, conservation issues and management challenges</article-title>. In: <string-name><surname>Dickson</surname> <given-names>B</given-names></string-name>, <string-name><surname>Hutton</surname> <given-names>J</given-names></string-name>, <string-name><surname>Adams</surname> <given-names>WM</given-names></string-name>, eds. <source>Recreational Hunting, Conservation and Rural Livelihoods: Science and Practice</source>, <publisher-loc>Oxford</publisher-loc>: <publisher-name>Blackwell Publishing Ltd.</publisher-name>, pp. <fpage>39</fpage>&#x2013;<lpage>58</lpage>.</mixed-citation></ref>
+<ref id="R10"><mixed-citation publication-type="journal"><string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Mehner</surname> <given-names>T</given-names></string-name>. <year>2003</year>. <article-title>Socio-economic characterisation of specialised common carp (<italic>Cyprinus carpio</italic> L.) anglers in Germany and implications for inland fisheries management and eutrophication control</article-title>. <source><italic>Fish Res</italic></source> <volume>61</volume>: <fpage>19</fpage>&#x2013;<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="R11"><mixed-citation publication-type="journal"><string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Niesar</surname> <given-names>M</given-names></string-name>. <year>2005</year>. <article-title>Nutrient digestibility of angling baits for carp, <italic>Cyprinus carpio</italic>, with implications for groundbait formulation and eutrophication control</article-title>. <source><italic>Fish Manag Ecol</italic></source> <volume>12</volume>: <fpage>91</fpage>&#x2013;<lpage>97</lpage>.</mixed-citation></ref>
+<ref id="R12"><mixed-citation publication-type="journal"><string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>. <year>2004</year>. <article-title>Recreational fisheries in Germany &#x2013; a social and economic analysis</article-title>. <source><italic>Berichte des IGB</italic></source> <volume>18</volume>: <fpage>1</fpage>&#x2013;<lpage>160</lpage>. <comment>(in German)</comment></mixed-citation></ref>
+<ref id="R13"><mixed-citation publication-type="journal"><string-name><surname>Ba&#x0161;i&#x0107;</surname> <given-names>T</given-names></string-name>, <string-name><surname>Britton</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Jackson</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Reading</surname> <given-names>P</given-names></string-name>, <string-name><surname>Grey</surname> <given-names>J</given-names></string-name>. <year>2015</year>. <article-title>Angling baits and invasive crayfish as important trophic subsidies for a large cyprinid fish</article-title>. <source><italic>Aquat Sci</italic></source> <volume>77</volume>: <fpage>153</fpage>&#x2013;<lpage>160</lpage>.</mixed-citation></ref>
+<ref id="R14"><mixed-citation publication-type="journal"><string-name><surname>Bell</surname> <given-names>DV</given-names></string-name>, <string-name><surname>Odin</surname> <given-names>N</given-names></string-name>, <string-name><surname>Torres</surname> <given-names>E</given-names></string-name>. <year>1985</year>. <article-title>Accumulation of angling litter at game and coarse fisheries in South Wales</article-title>. <source><italic>Biol Conserv</italic></source> <volume>34</volume>: <fpage>369</fpage>&#x2013;<lpage>379</lpage>.</mixed-citation></ref>
+<ref id="R15"><mixed-citation publication-type="journal"><string-name><surname>Bergstr&#x00F6;m</surname> <given-names>L</given-names></string-name>, <string-name><surname>Karlsson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bergstr&#x00F6;m</surname> <given-names>U</given-names></string-name>, <string-name><surname>Phil</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kraufvelin</surname> <given-names>P</given-names></string-name>. <year>2019</year>. <article-title>Relative impacts of fishing and eutrophication on coastal fish assessed by comparing a no-take area with an environmental gradient</article-title>. <source><italic>Ambio</italic></source> <volume>48</volume>: <fpage>565</fpage>&#x2013;<lpage>579</lpage>.</mixed-citation></ref>
+<ref id="R16"><mixed-citation publication-type="journal"><string-name><surname>Boros</surname> <given-names>G</given-names></string-name>, <string-name><surname>Mozs&#x00E1;r</surname> <given-names>A</given-names></string-name>, <string-name><surname>Speczi&#x00E1;r</surname> <given-names>A</given-names></string-name>. <year>2022</year>. <article-title>Management options for the unfavorable nutrient balance of recreational fishing in Lake Balaton (Hungary)</article-title>. <source><italic>Ecosyst Health Sustain</italic></source> <volume>8</volume>: <fpage>2095928</fpage>.</mixed-citation></ref>
+<ref id="R17"><mixed-citation publication-type="journal"><string-name><surname>Bosch</surname> <given-names>AC</given-names></string-name>, <string-name><surname>O&#x2019;Neill</surname> <given-names>B</given-names></string-name>, <string-name><surname>Sigge</surname> <given-names>GO</given-names></string-name>, <string-name><surname>Kerwath</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Hoffman</surname> <given-names>LC</given-names></string-name>. <year>2016</year>. <article-title>Heavy metals in marine fish meat and consumer health: a review</article-title>. <source><italic>J Sci Food Agric</italic></source> <volume>96</volume>: <fpage>32</fpage>&#x2013;<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="R18"><mixed-citation publication-type="journal"><string-name><surname>Bower</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Kooner</surname> <given-names>H</given-names></string-name>, <string-name><surname>Ludwig</surname> <given-names>H</given-names></string-name>, <string-name><surname>Lumb</surname> <given-names>S</given-names></string-name>, <string-name><surname>Raina</surname> <given-names>J</given-names></string-name>, <string-name><surname>Webb</surname> <given-names>J</given-names></string-name>, <string-name><surname>Zrini</surname> <given-names>Z</given-names></string-name>, <string-name><surname>O&#x2019;Connor</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>. <year>2017</year>. <article-title>Diel patterns of hooking depth for active and passive angling methods for two freshwater teleost fishes</article-title>. <source><italic>Bull Mar Sci</italic></source> <volume>93</volume>: <fpage>507</fpage>&#x2013;<lpage>517</lpage>.</mixed-citation></ref>
+<ref id="R19"><mixed-citation publication-type="journal"><string-name><surname>Britton</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Cucherousset</surname> <given-names>J</given-names></string-name>, <string-name><surname>Dominguez</surname> <given-names>AV</given-names></string-name>. <year>2022</year>. <article-title>Novel trophic subsidies from recreational angling transform the trophic ecology of freshwater fishes</article-title>. <source><italic>J Appl Ecol</italic></source> <volume>59</volume>: <fpage>2373</fpage>&#x2013;<lpage>2385</lpage>.</mixed-citation></ref>
+<ref id="R20"><mixed-citation publication-type="journal"><string-name><surname>Brownscombe</surname> <given-names>JW</given-names></string-name>, <string-name><surname>Danylchuk</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Chapman</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Gutowsky</surname> <given-names>LFG</given-names></string-name>, <string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>. <year>2017</year>. <article-title>Best practices for catch-and-release recreational fisheries &#x2013; angling tools and tactics</article-title>. <source><italic>Fish Res</italic></source> <volume>186</volume>: <fpage>693</fpage>&#x2013;<lpage>705</lpage>.</mixed-citation></ref>
+<ref id="R21"><mixed-citation publication-type="journal"><string-name><surname>Christie W</surname> <given-names>J</given-names></string-name>. <year>1972</year>. <article-title>Lake Ontario: effects of exploitation, introductions, and eutrophication on the salmonid communities</article-title>. <source><italic>J Fish Res Bd Canada</italic></source> <volume>29</volume>: <fpage>913</fpage>&#x2013;<lpage>929</lpage>.</mixed-citation></ref>
+<ref id="R22"><mixed-citation publication-type="journal"><string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Cowx</surname> <given-names>IG</given-names></string-name>. <year>2006</year>. <article-title>Contrasting recreational and commercial fishing: searching for common issues to promote unified conservation of fisheries resources and aquatic environments</article-title>. <source><italic>Biol Conserv</italic></source> <volume>128</volume>: <fpage>93</fpage>&#x2013;<lpage>108</lpage>.</mixed-citation></ref>
+<ref id="R23"><mixed-citation publication-type="journal"><string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Cowx</surname> <given-names>IG</given-names></string-name>. <year>2004</year>. <article-title>The role of recreational fisheries in global fish crises</article-title>. <source><italic>BioScience</italic></source> <volume>54</volume>: <fpage>857</fpage>&#x2013;<lpage>859</lpage>.</mixed-citation></ref>
+<ref id="R24"><mixed-citation publication-type="journal"><string-name><surname>Cowx</surname> <given-names>IG</given-names></string-name>, <string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>. <year>2010</year>. <article-title>Harmonizing recreational fisheries and conservation objectives for aquatic biodiversity in inland waters</article-title>. <source><italic>J Fish Biol</italic></source> <volume>76</volume>: <fpage>2194</fpage>&#x2013;<lpage>2215</lpage>.</mixed-citation></ref>
+<ref id="R25"><mixed-citation publication-type="journal"><string-name><surname>Cryer</surname> <given-names>M</given-names></string-name>, <string-name><surname>Corbett</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Winterbotham</surname> <given-names>MD</given-names></string-name>. <year>1987</year>. <article-title>The deposition of hazardous litter by anglers at coastal and inland fisheries in South Wales</article-title>. <source><italic>J Environ Manage</italic></source> <volume>25</volume>: <fpage>125</fpage>&#x2013;<lpage>135</lpage>.</mixed-citation></ref>
+<ref id="R26"><mixed-citation publication-type="journal"><string-name><surname>Cryer</surname> <given-names>M</given-names></string-name>, <string-name><surname>Edwards</surname> <given-names>RW</given-names></string-name>. <year>1987</year>. <article-title>The impact of angler groundbait on benthic invertebrates and sediment respiration in a shallow eutrophic reservoir</article-title>. <source><italic>Environ Pollut</italic></source> <volume>46</volume>: <fpage>137</fpage>&#x2013;<lpage>150</lpage>.</mixed-citation></ref>
+<ref id="R27"><mixed-citation publication-type="journal"><string-name><surname>Czarkowski</surname> <given-names>TK</given-names></string-name>, <string-name><surname>Kapusta</surname> <given-names>A</given-names></string-name>, <string-name><surname>Nowosad</surname> <given-names>J</given-names></string-name>, <string-name><surname>Haku&#x0107;-B&#x0142;a&#x017C;owska</surname> <given-names>A</given-names></string-name>, <string-name><surname>Duda</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kupren</surname> <given-names>K</given-names></string-name>. <year>2025</year>. <article-title>Catch-and-release fishing: a case study in Poland</article-title>. <source><italic>Water</italic></source> <volume>17</volume>, <fpage>1448</fpage>.</mixed-citation></ref>
+<ref id="R28"><mixed-citation publication-type="journal"><string-name><surname>Czarkowski</surname> <given-names>TK</given-names></string-name>, <string-name><surname>Kapusta</surname> <given-names>A</given-names></string-name>. <year>2019</year>. <article-title>The impact of angling experience on the efficiency of float fishing using different hook types</article-title>. <source><italic>Fish Aquat Life</italic></source> <volume>27</volume>: <fpage>41</fpage>&#x2013;<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="R29"><mixed-citation publication-type="journal"><string-name><surname>Czarkowski</surname> <given-names>TK</given-names></string-name>, <string-name><surname>Wo&#x0142;os</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kapusta</surname> <given-names>A</given-names></string-name>. <year>2021</year>. <article-title>Socio-economic portrait of Polish anglers: implications for recreational fisheries management in freshwater bodies</article-title>. <source><italic>Aquat Living Resour</italic></source> <volume>34</volume>: <fpage>19</fpage>.</mixed-citation></ref>
+<ref id="R30"><mixed-citation publication-type="journal"><string-name><surname>de Carvalho</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Imbert</surname> <given-names>A</given-names></string-name>, <string-name><surname>Parker</surname> <given-names>B</given-names></string-name>, <string-name><surname>Euphrasie</surname> <given-names>A</given-names></string-name>, <string-name><surname>Boul&#x00EA;treau</surname> <given-names>S</given-names></string-name>, <string-name><surname>Britton</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Cucherousset</surname> <given-names>J</given-names></string-name>. <year>2021</year>. <article-title>Microplastic in angling baits as a cryptic source of contamination in European freshwaters</article-title>. <source><italic>Sci Rep</italic></source> <volume>11</volume>: <fpage>11255</fpage>.</mixed-citation></ref>
+<ref id="R31"><mixed-citation publication-type="journal"><string-name><surname>De Santis</surname> <given-names>V</given-names></string-name>, <string-name><surname>Gutmann</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Britton</surname> <given-names>JR</given-names></string-name>. <year>2019</year>. <article-title>Influences of angler subsidies on the trophic ecology of European barbel Barbus barbus</article-title>. <source><italic>Fish Res</italic></source> <volume>214</volume>: <fpage>35</fpage>&#x2013;<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="R32"><mixed-citation publication-type="journal"><string-name><surname>Delle Palme</surname> <given-names>CA</given-names></string-name>, <string-name><surname>Nguyen</surname> <given-names>VM</given-names></string-name>, <string-name><surname>Gutowsky</surname> <given-names>LFG</given-names></string-name>, <string-name><surname>Cooke</surname> <given-names>SJ</given-names></string-name>. <year>2016</year>. <article-title>Do fishing education programs effectively transfer &#x2018;catch-and-release&#x2019; best practices to youth anglers yielding measurable improvements in fish condition and survival?</article-title> <source><italic>Knowl Manag Aquat Ecosyst</italic></source> <volume>417</volume>: <fpage>42</fpage>.</mixed-citation></ref>
+<ref id="R33"><mixed-citation publication-type="journal"><string-name><surname>Djedjibegovic</surname> <given-names>J</given-names></string-name>, <string-name><surname>Marjanovic</surname> <given-names>A</given-names></string-name>, <string-name><surname>Tahirovic</surname> <given-names>D</given-names></string-name>, <string-name><surname>Caklovica</surname> <given-names>K</given-names></string-name>, <string-name><surname>Turalic</surname> <given-names>A</given-names></string-name>, <string-name><surname>Lugusic</surname> <given-names>A</given-names></string-name>, <string-name><surname>Omeragic</surname> <given-names>E</given-names></string-name>, <string-name><surname>Sober</surname> <given-names>M</given-names></string-name>, <string-name><surname>Caklovica</surname> <given-names>F</given-names></string-name>. <year>2020</year>. <article-title>Heavy metals in commercial fish and seafood products and risk assessment in adult population in Bosnia and Herzegovina</article-title>. <source><italic>Sci Rep</italic></source> <volume>10</volume>: <fpage>13238</fpage>.</mixed-citation></ref>
+<ref id="R34"><mixed-citation publication-type="journal"><string-name><surname>Fazekas</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Antal</surname> <given-names>L</given-names></string-name>, <string-name><surname>Halasi&#x2011;Kov&#x00E1;cs</surname> <given-names>B</given-names></string-name>, <string-name><surname>Kwiatkowski</surname> <given-names>M</given-names></string-name>, <string-name><surname>T&#x00F3;th</surname> <given-names>F</given-names></string-name>, <string-name><surname>Speczi&#x00E1;r</surname> <given-names>A</given-names></string-name>, <string-name><surname>Mozs&#x00E1;r</surname> <given-names>A</given-names></string-name>. <year>2023</year>. <article-title>Acute effects of angler&#x2019;s groundbaits: nutrient flux to water column</article-title>. <source><italic>Sci Rep</italic></source> <volume>13</volume>: <fpage>17691</fpage>.</mixed-citation></ref>
+<ref id="R35"><mixed-citation publication-type="journal"><string-name><surname>Freire</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Machado</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Crepaldi</surname> <given-names>D</given-names></string-name>. <year>2012</year>. <article-title>Overview of inland recreational fisheries in Brazil</article-title>. <source><italic>Fisheries</italic></source> <volume>37</volume>: <fpage>484</fpage>&#x2013;<lpage>494</lpage>.</mixed-citation></ref>
+<ref id="R36"><mixed-citation publication-type="journal"><string-name><surname>Garc&#x00ED;a-Lest&#x00F3;n</surname> <given-names>J</given-names></string-name>, <string-name><surname>M&#x00E9;ndez</surname> <given-names>J</given-names></string-name>, <string-name><surname>P&#x00E1;saro</surname> <given-names>E</given-names></string-name>, <string-name><surname>Laffon</surname> <given-names>B</given-names></string-name>. <year>2010</year>. <article-title>Genotoxic effects of lead: an updated review</article-title>. <source><italic>Environ Int</italic></source> <volume>36</volume>: <fpage>623</fpage>&#x2013;<lpage>636</lpage>.</mixed-citation></ref>
+<ref id="R37"><mixed-citation publication-type="journal"><string-name><surname>Gutmann</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Ba&#x0161;i&#x0107;</surname> <given-names>T</given-names></string-name>, <string-name><surname>Amat</surname> <given-names>TF</given-names></string-name>, <string-name><surname>Britton</surname> <given-names>JR</given-names></string-name>. <year>2017</year>. <article-title>Trophic consequences for riverine cyprinid fishes of angler subsidies based on marine-derived nutrients</article-title>. <source><italic>Freshw Biol</italic></source> <volume>62</volume>: <fpage>894</fpage>&#x2013;<lpage>905</lpage>.</mixed-citation></ref>
+<ref id="R38"><mixed-citation publication-type="journal"><string-name><surname>Hardenbicker</surname> <given-names>P</given-names></string-name>, <string-name><surname>Rolinski</surname> <given-names>S</given-names></string-name>, <string-name><surname>Weitere</surname> <given-names>M</given-names></string-name>, <string-name><surname>Fischer</surname> <given-names>H</given-names></string-name>. <year>2014</year>. <article-title>Contrasting long-term trends and shifts in phytoplankton dynamics in two large rivers</article-title>. <source><italic>Int Rev Hydrobiol</italic></source> <volume>99</volume>: <fpage>287</fpage>&#x2013;<lpage>299</lpage>.</mixed-citation></ref>
+<ref id="R39"><mixed-citation publication-type="journal"><string-name><surname>Hawrylik</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kiryluk</surname> <given-names>H</given-names></string-name>. <year>2024</year>. <article-title>Fishing preferences of Poles and their impact on tourism development</article-title>. <source><italic>Acad. Manag.</italic></source> <volume>8</volume>: <fpage>359</fpage>&#x2013;<lpage>382</lpage>. <comment>(In Polish)</comment></mixed-citation></ref>
+<ref id="R40"><mixed-citation publication-type="journal"><string-name><surname>Huang</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Ciais</surname> <given-names>P</given-names></string-name>, <string-name><surname>Goll</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Sardans</surname> <given-names>J</given-names></string-name>, <string-name><surname>Pe&#x00F1;uelas</surname> <given-names>J</given-names></string-name>, <string-name><surname>Cresto- Aleina</surname> <given-names>F</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>H</given-names></string-name>. <year>2020</year>. <article-title>The Shift of phosphorus transfers in global fisheries and aquaculture</article-title>. <source><italic>Nat Commun</italic></source> <volume>11</volume>: <fpage>355</fpage>.</mixed-citation></ref>
+<ref id="R41"><mixed-citation publication-type="journal"><string-name><surname>Ibisch</surname> <given-names>R</given-names></string-name>, <string-name><surname>Austnes</surname> <given-names>K</given-names></string-name>, <string-name><surname>Borchardt</surname> <given-names>D</given-names></string-name>, <string-name><surname>Boteler</surname> <given-names>B</given-names></string-name>, <string-name><surname>Leujak</surname> <given-names>W</given-names></string-name>, <string-name><surname>Lukat</surname> <given-names>E</given-names></string-name>, <string-name><surname>Rouillard</surname> <given-names>J</given-names></string-name>, <string-name><surname>Schmedtje</surname> <given-names>U</given-names></string-name>, <string-name><surname>Solheim</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Westphal</surname> <given-names>K</given-names></string-name>. <year>2016</year>. <article-title>European assessment of eutrophication abatement measures across land-based sources, inland, coastal and marine waters</article-title>. <source>ETC/ICM Technical Report 2</source>, <fpage>95 p</fpage>.</mixed-citation></ref>
+<ref id="R42"><mixed-citation publication-type="journal"><string-name><surname>Imbert</surname> <given-names>A</given-names></string-name>, <string-name><surname>Beisel</surname> <given-names>J-N</given-names></string-name>, <string-name><surname>Boul&#x00EA;treau</surname> <given-names>S</given-names></string-name>, <string-name><surname>Cucherousset</surname> <given-names>J</given-names></string-name>. <year>2024</year>. <article-title>Angling bait consumption and stable isotope niche of two cyprinids in different lake fisheries</article-title>. <source><italic>Freshw Biol</italic></source> <volume>69</volume>: <fpage>823</fpage>&#x2013;<lpage>832</lpage>.</mixed-citation></ref>
+<ref id="R43"><mixed-citation publication-type="journal"><string-name><surname>Imbert</surname> <given-names>A</given-names></string-name>, <string-name><surname>Boul&#x00EA;treau</surname> <given-names>S</given-names></string-name>, <string-name><surname>Beisel</surname> <given-names>J-N</given-names></string-name>, <string-name><surname>Cucherousset</surname> <given-names>J</given-names></string-name>. <year>2025</year>. <article-title>Quantitative estimates of nutrient inputs from angling baits in lakes supporting different recreational fisheries</article-title>. <source><italic>Fish Manag Ecol</italic></source> <volume>32</volume>: <fpage>282</fpage>-<lpage>289</lpage>.</mixed-citation></ref>
+<ref id="R44"><mixed-citation publication-type="journal"><string-name><surname>Imbert</surname> <given-names>A</given-names></string-name>, <string-name><surname>Cucherousset</surname> <given-names>J</given-names></string-name>, <string-name><surname>Parthuisot</surname> <given-names>N</given-names></string-name>, <string-name><surname>Boul&#x00EA;treau</surname> <given-names>S</given-names></string-name>. <year>2022</year>. <article-title>Elemental composition and microbial decomposition of different angling baits</article-title>. <source><italic>Fish Manag Ecol</italic></source> <volume>29</volume>: <fpage>552</fpage>&#x2013;<lpage>559</lpage>.</mixed-citation></ref>
+<ref id="R45"><mixed-citation publication-type="journal"><string-name><surname>Isles</surname> <given-names>PDF</given-names></string-name>, <string-name><surname>Xu</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Stockwell</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Schroth</surname> <given-names>AW</given-names></string-name>. <year>2017</year>. <article-title>Climate- driven changes in energy and mass inputs systematically alter nutrient concentration and stoichiometry in deep and shallow regions of Lake Champlain</article-title>. <source><italic>Biogeochemistry</italic></source> <volume>133</volume>: <fpage>201</fpage>&#x2013;<lpage>217</lpage>.</mixed-citation></ref>
+<ref id="R46"><mixed-citation publication-type="journal"><string-name><surname>Janbakhsh</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hosseini Shekarabi</surname> <given-names>SP</given-names></string-name>, <string-name><surname>Shamsaie Mergan</surname> <given-names>M</given-names></string-name>. <year>2018</year>. <article-title>Nutritional value and heavy metal content of fishmeal from the Southwest Caspian Sea</article-title>. <source><italic>Caspian J Environ Sci</italic></source> <volume>16</volume>: <fpage>307</fpage>&#x2013;<lpage>317</lpage>.</mixed-citation></ref>
+<ref id="R47"><mixed-citation publication-type="journal"><string-name><surname>Jia</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>L</given-names></string-name>, <string-name><surname>Qu</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>C</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>Z</given-names></string-name>. <year>2017</year>. <article-title>Effects on heavy metal accumulation in freshwater fishes: species, tissues, and sizes</article-title>. <source><italic>Environ Sci Pollut Res</italic></source> <volume>24</volume>: <fpage>9379</fpage>&#x2013;<lpage>9386</lpage>.</mixed-citation></ref>
+<ref id="R48"><mixed-citation publication-type="journal"><string-name><surname>Johnson</surname> <given-names>TP</given-names></string-name>. <year>2014</year>. <article-title>Snowball sampling: introduction</article-title>. In: <source>Wiley StatsRef: Statistics Reference Online</source>. <publisher-name>John Wiley &#x0026; Sons, Ltd.</publisher-name> <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1002/9781118445112.stat05720">https://doi.org/10.1002/9781118445112.stat05720</ext-link>.</mixed-citation></ref>
+<ref id="R49"><mixed-citation publication-type="journal"><string-name><surname>Kapusta</surname> <given-names>A</given-names></string-name>, <string-name><surname>Czarkowski</surname> <given-names>TK</given-names></string-name>. <year>2022</year>. <article-title>Influence of hook type on performance, hooking location, injury, and reflex action mortality predictors in float recreational angling for cyprinids: a case study in northeastern Poland</article-title>. <source><italic>Fish Res</italic></source> <volume>254</volume>, <fpage>106390</fpage>.</mixed-citation></ref>
+<ref id="R50"><mixed-citation publication-type="journal"><string-name><surname>Karpi&#x0144;ski</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Skrzypczak</surname> <given-names>AR</given-names></string-name>. <year>2021</year>. <article-title>Environmental preferences and fish handling practice among European freshwater anglers with different fishing specialization profiles</article-title>. <source><italic>Sustainability</italic></source> <volume>13</volume>: <fpage>13167</fpage>.</mixed-citation></ref>
+<ref id="R51"><mixed-citation publication-type="journal"><string-name><surname>&#x0141;uczy&#x0144;ska</surname> <given-names>J</given-names></string-name>, <string-name><surname>Nowosad</surname> <given-names>J</given-names></string-name>, <string-name><surname>&#x0141;uczynski</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Kucharczyk</surname> <given-names>D</given-names></string-name>. <year>2023</year>. <article-title>Evaluation of chemical elements, lipid profiles, nutritional indices and health risk assessment of European Eel (<italic>Anguilla anguilla</italic> L.)</article-title>. <source><italic>Int J Environ Res Public Health</italic></source> <volume>20</volume>: <fpage>2257</fpage>.</mixed-citation></ref>
+<ref id="R52"><mixed-citation publication-type="journal"><string-name><surname>MacDonald</surname> <given-names>GK</given-names></string-name>, <string-name><surname>Jarvie</surname> <given-names>HP</given-names></string-name>, <string-name><surname>Withers</surname> <given-names>PJA</given-names></string-name>, <string-name><surname>Doody</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Keeler</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Haygarth</surname> <given-names>PM</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>LT</given-names></string-name>, <string-name><surname>McDowell</surname> <given-names>RW</given-names></string-name>, <string-name><surname>Miyittah</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Powers</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Sharpley</surname> <given-names>AN</given-names></string-name>, <string-name><surname>Shen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Weintraub</surname> <given-names>MN</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>T</given-names></string-name>. <year>2016</year>. <article-title>Guiding phosphorus stewardship for multiple ecosystem services</article-title>. <source><italic>Ecosyst Health Sustain</italic></source> <volume>2</volume>: <fpage>e01251</fpage>.</mixed-citation></ref>
+<ref id="R53"><mixed-citation publication-type="journal"><string-name><surname>Marshall</surname> <given-names>RJ</given-names></string-name>. <year>2005</year>. <article-title>Food and nutritional analysis, dairy products</article-title>. <source><italic>Encycl Anal Sci</italic></source> <fpage>312</fpage>&#x2013;<lpage>319</lpage>, <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/B0-12-369397-7/00183-7">https://doi.org/10.1016/B0-12-369397-7/00183-7</ext-link>.</mixed-citation></ref>
+<ref id="R54"><mixed-citation publication-type="journal"><string-name><surname>Mehner</surname> <given-names>T</given-names></string-name>, <string-name><surname>Rapp</surname> <given-names>T</given-names></string-name>, <string-name><surname>Monk</surname> <given-names>CT</given-names></string-name>, <string-name><surname>Beck</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Trudeau</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kiljunen</surname> <given-names>M</given-names></string-name>, <string-name><surname>Hilt</surname> <given-names>S</given-names></string-name>, <string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>. <year>2019</year>. <article-title>Feeding aquatic ecosystems: whole-lake experimental addition of angler's ground bait strongly affects omnivorous fish despite low contribution to lake carbon budget</article-title>. <source><italic>Ecosystems</italic></source> <volume>22</volume>: <fpage>346</fpage>&#x2013;<lpage>362</lpage>.</mixed-citation></ref>
+<ref id="R55"><mixed-citation publication-type="journal"><string-name><surname>Morales</surname> <given-names>NA</given-names></string-name>, <string-name><surname>Paudyal</surname> <given-names>R</given-names></string-name>, <string-name><surname>Hughes</surname> <given-names>C</given-names></string-name>. <year>2020</year>. <article-title>Creating life-long anglers: impacts of a high school fishing program on youth fishing, related knowledge, confidence and perception of barriers</article-title>. <source><italic>Knowl Manag Aquat Ecosyst</italic></source> <volume>421</volume>: <fpage>3</fpage>.</mixed-citation></ref>
+<ref id="R56"><mixed-citation publication-type="journal"><string-name><surname>Murthy</surname> <given-names>LN</given-names></string-name>, <string-name><surname>Mohan</surname> <given-names>CO</given-names></string-name>, <string-name><surname>Ravishankar</surname> <given-names>CN</given-names></string-name>, <string-name><surname>Badonia</surname> <given-names>R</given-names></string-name>. <year>2013</year>. <article-title>Biochemical quality and heavy metal content of fish meal and squid meal</article-title>. <source><italic>Indian J Fish</italic></source> <volume>60</volume>: <fpage>113</fpage>&#x2013;<lpage>117</lpage>.</mixed-citation></ref>
+<ref id="R57"><mixed-citation publication-type="journal"><string-name><surname>Niesar</surname> <given-names>M</given-names></string-name>, <string-name><surname>Arlinghaus</surname> <given-names>R</given-names></string-name>, <string-name><surname>Rennert</surname> <given-names>B</given-names></string-name>, <string-name><surname>Mehner</surname> <given-names>T</given-names></string-name>. <year>2004</year>. <article-title>Coupling insights from a carp, Cyprinus Carpio, angler survey with feeding experiments to evaluate composition, quality and phosphorus input of groundbait in coarse fishing</article-title>. <source><italic>Fish Manag Ecol</italic></source> <volume>11</volume>: <fpage>225</fpage>&#x2013;<lpage>235</lpage>.</mixed-citation></ref>
+<ref id="R58"><mixed-citation publication-type="journal"><string-name><surname>Nowosad</surname> <given-names>J</given-names></string-name>, <string-name><surname>Czarkowski</surname> <given-names>TK</given-names></string-name>, <string-name><surname>Kapusta</surname> <given-names>A</given-names></string-name>, <string-name><surname>Maria&#x0144;ska</surname> <given-names>N</given-names></string-name>, <string-name><surname>Chmieli&#x0144;ski</surname> <given-names>P</given-names></string-name>, <string-name><surname>Czarnecki</surname> <given-names>B</given-names></string-name>, <string-name><surname>Pyka</surname> <given-names>J</given-names></string-name>, <string-name><surname>&#x0141;uczy&#x0144;ski</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Ablaisanova</surname> <given-names>G</given-names></string-name>, <string-name><surname>Kucharczyk</surname> <given-names>D</given-names></string-name>. <year>2026</year>. <article-title>Heavy metal bioaccumulation in European Eels (Anguilla anguilla) from the Odra and Vistula River Basins (Poland): implications for environmental and food safety</article-title>. <source><italic>Animals</italic></source> <volume>16</volume>: <fpage>287</fpage>.</mixed-citation></ref>
+<ref id="R59"><mixed-citation publication-type="journal"><string-name><surname>Rosi&#x0144;ska</surname> <given-names>J</given-names></string-name>, <string-name><surname>Go&#x0142;dyn</surname> <given-names>R</given-names></string-name>. <year>2018</year>. <article-title>Response of vegetation to growing recreational pressure in the shallow Raczy&#x0144;skie Lake</article-title>. <source><italic>Knowl Manag Aquat Ecosyst</italic></source> <volume>419</volume>: <fpage>1</fpage>.</mixed-citation></ref>
+<ref id="R60"><mixed-citation publication-type="journal"><string-name><surname>Sass</surname> <given-names>GG</given-names></string-name>, <string-name><surname>Shaw</surname> <given-names>SL</given-names></string-name>. <year>2019</year>. <article-title>Catch-and-release influences on inland recreational fisheries</article-title>. <source><italic>Rev Fish Sci Aquac</italic></source> <volume>28</volume>: <fpage>211</fpage>&#x2013;<lpage>227</lpage>.</mixed-citation></ref>
+<ref id="R61"><mixed-citation publication-type="journal"><string-name><surname>Schindler</surname> <given-names>DW</given-names></string-name>, <string-name><surname>Hecky</surname> <given-names>RE</given-names></string-name>, <string-name><surname>Findlay</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Stainton</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Parker</surname> <given-names>BR</given-names></string-name>, <string-name><surname>Paterson</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Beaty</surname> <given-names>KG</given-names></string-name>, <string-name><surname>Lyng</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kasian</surname> <given-names>SEM</given-names></string-name>. <year>2008</year>. <article-title>Eutrophication of lakes cannot be controlled by reducing nitrogen input: results of a 37-year whole-ecosystem experiment</article-title>. <source><italic>PNAS</italic></source> <volume>105</volume>: <fpage>11254</fpage>&#x2013;<lpage>11258</lpage>.</mixed-citation></ref>
+<ref id="R62"><mixed-citation publication-type="journal"><string-name><surname>Skrzypczak</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Karpi&#x0144;ski</surname> <given-names>EA</given-names></string-name>. <year>2020</year>. <article-title>New insight into the motivations of anglers and fish release practices in view of the invasiveness of angling</article-title>. <source><italic>J Environ Manag</italic></source> <volume>271</volume>: <fpage>111055</fpage>.</mixed-citation></ref>
+<ref id="R63"><mixed-citation publication-type="journal"><string-name><surname>Smith</surname> <given-names>VH</given-names></string-name>, <string-name><surname>Tilman</surname> <given-names>GD</given-names></string-name>, <string-name><surname>Nekola</surname> <given-names>JC</given-names></string-name>. <year>1999</year>. <article-title>Eutrophication: impacts of excess nutrient inputs on freshwater, marine, and terrestrial ecosystems</article-title>. <source><italic>Environ Pollut</italic></source> <volume>100</volume>: <fpage>179</fpage>&#x2013;<lpage>196</lpage>.</mixed-citation></ref>
+<ref id="R64"><mixed-citation publication-type="journal"><string-name><surname>Sullivan</surname> <given-names>CL</given-names></string-name>, <string-name><surname>Meyer</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Schill</surname> <given-names>DJ</given-names></string-name>. <year>2013</year>. <article-title>Deep hooking and angling success when passively and actively fishing for stream-dwelling trout with baited J and circle hooks</article-title>. <source><italic>N Am J Fish Manage</italic></source> <volume>33</volume>: <fpage>1</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="R65"><mixed-citation publication-type="journal"><string-name><surname>Tao</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Yuan</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Xiaona</surname> <given-names>H</given-names></string-name>, <string-name><surname>Wei</surname> <given-names>M</given-names></string-name>. <year>2012</year>. <article-title>Distribution and bioaccumulation of heavy metals in aquatic organisms of different trophic levels and potential health risk assessment from Taihu lake, China</article-title>. <source><italic>Ecotoxicol Environ Saf</italic></source> <volume>81</volume>: <fpage>55</fpage>&#x2013;<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="R66"><mixed-citation publication-type="journal"><string-name><surname>Wo&#x0142;os</surname> <given-names>A</given-names></string-name>, <string-name><surname>Mioduszewska</surname> <given-names>H</given-names></string-name>. <year>2003</year>. <article-title>Impact of anglers using groundbaits on fishing effects and nutrient balance of aquatic ecosystems</article-title>. <source><italic>Komun Ryb</italic></source> <volume>1</volume>: <fpage>23</fpage>&#x2013;<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="R67"><mixed-citation publication-type="journal"><string-name><surname>Wo&#x0142;os</surname> <given-names>A</given-names></string-name>, <string-name><surname>Teodorowicz</surname> <given-names>M</given-names></string-name>, <string-name><surname>Grabowska</surname> <given-names>K</given-names></string-name>. <year>1992</year>. <article-title>Effect of ground baiting on anglers&#x2019; catches and nutrient budget of water bodies as exemplified by Polish lakes</article-title>. <source><italic>Aqua Fish Manage</italic></source> <volume>23</volume>: <fpage>499</fpage>&#x2013;<lpage>509</lpage>.</mixed-citation></ref>
+<ref id="R68"><mixed-citation publication-type="journal"><string-name><surname>Xue</surname> <given-names>X</given-names></string-name>, <string-name><surname>Landis</surname> <given-names>AE</given-names></string-name>. <year>2010</year>. <article-title>Eutrophication potential of food consumption patterns</article-title>. <source><italic>Environ Sci Technol</italic></source> <volume>44</volume>: <fpage>6450</fpage>&#x2013;<lpage>6456</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

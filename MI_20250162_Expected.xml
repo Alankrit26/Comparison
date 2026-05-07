@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//EDP//DTD EDP Publishing JATS v1.0 20130606//EN" "JATS-edppublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" article-type="research-article" dtd-version="1.0" xml:lang="en">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">meca</journal-id>
+<journal-title-group>
+<journal-title>XX</journal-title>
+<abbrev-journal-title abbrev-type="publisher">XX</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="ppub">XXXX-XXXX</issn>
+<issn pub-type="epub">XXXX-XXXX</issn>
+<publisher><publisher-name>EDP Sciences</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1051/meca/20250162</article-id>
+<article-id pub-id-type="publisher-id">meca20250162</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Original Article</subject>
+</subj-group></article-categories>
+<title-group>
+<article-title xml:lang="en">Fractional model for the characterization of the linear viscoelastic behavior of thermoplastic polymer</article-title>
+</title-group>
+<contrib-group content-type="authors">
+<contrib contrib-type="author">
+<name><surname>DANG</surname><given-names>Rongqi</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author" corresp="yes">
+<name><surname>CHENG</surname><given-names>Gang</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+<xref rid="FN1" ref-type="corresp">&#x002A;</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>GRATTON</surname><given-names>Michel</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>SERRA</surname><given-names>Roger</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+</contrib-group>
+<aff id="AFF1"><label>1</label>
+<addr-line><institution>Institut National des Sciences Appliqu&#x00E9;es Centre Val de Loire</institution>, <named-content content-type="street">Laboratoire de M&#x00E9;canique Gabriel Lam&#x00E9; EA 7494, 3 Rue de la Chocolaterie</named-content>, <named-content content-type="postcode">41000</named-content> <named-content content-type="city">Blois</named-content>, <country>France</country>.</addr-line>
+</aff>
+<author-notes>
+<corresp id="FN1">
+<label>&#x002A;</label>Corresponding author: <email>gang.cheng@insa-cvl.fr</email></corresp>
+</author-notes>
+<pub-date date-type="pub" publication-format="print"><year>2026</year></pub-date><volume>0</volume><issue>0</issue>
+<history>
+<date date-type="received">
+<day></day>
+<month></month>
+<year></year>
+</date>
+<date date-type="accepted">
+<day></day>
+<month></month>
+<year></year>
+</date>
+</history>
+<permissions><copyright-statement>&#x00A9; EDP Sciences, 2026</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>EDP Sciences</copyright-holder></permissions>
+<abstract xml:lang="en">
+<p>This study proposes fractional models to describe the linear viscoelastic behavior of polymethyl methacrylate over a wide range of frequencies and temperatures. The objective of this work is to investigate the efficiency of the fractional model in the identification of the viscoelasticity of the polymer. The experimental data were obtained based on the dynamic mechanical analysis over a limited frequency range at different temperatures. The time&#x2013;temperature superposition principle was utilized to extend the experimental data across an expanded frequency range. The validity range of this approach was confirmed through the Cole&#x2013;Cole plot. A master curve for polymethyl methacrylate at a reference temperature was constructed by shifting the dynamic mechanical analysis curves acquired at different temperatures along the frequency axis. The horizontal shift factors were efficiently fitted using the Williams&#x2013;Landel&#x2013;Ferry equation. The experimental data, which failed to affirm the time&#x2013;temperature superposition principle, were precisely characterized using the fractional element model. The master curve was accurately characterized by employing the fractional Zener model. A good agreement between the numerical models and experimental data was achieved. The efficiency of these models was validated by error estimation. The superiority of the fractional models was substantiated through comparative analysis with the integer models. The fractional model was confirmed to be accurate for the prediction of the viscoelastic behavior of polymethyl methacrylate. The Williams&#x2013;Landel&#x2013;Ferry equation can be incorporated into the fractional models to address the temperature-dependent viscoelastic properties of the material.</p>
+</abstract>
+<kwd-group xml:lang="en">
+<title>Keywords</title>
+<kwd>Fractional model</kwd>
+<kwd>Williams&#x2013;Landel&#x2013;Ferry equation</kwd>
+<kwd>dynamic mechanical analysis</kwd>
+<kwd>viscoelasticity</kwd>
+<kwd>thermoplastic polymer</kwd>
+</kwd-group>
+<counts>
+<fig-count count="11"/>
+<table-count count="2"/>
+<equation-count count="10"/>
+<ref-count count="39"/>
+<page-count count="0"/>
+</counts>
+<custom-meta-group>
+<custom-meta>
+<meta-name>idline</meta-name>
+<meta-value>Metall. Res. Technol. <bold>0</bold>, 0 (2026)</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>cover_date</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>first_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>last_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="S1">
+<label>1</label><title>Introduction</title>
+<p>Thermoplastic polymers, such as polymethyl methacrylate (PMMA), are widely employed in mechanical engineering due to their low density, processability, and excellent mechanical properties [<xref ref-type="bibr" rid="R1">1</xref>]. Compared with metals, these materials exhibit distinct viscoelastic characteristics in their mechanical response. Viscoelasticity can be characterized by a complex modulus, which consists of a storage modulus, representing the elastic energy storage, and a loss modulus, reflecting the energy dissipation [<xref ref-type="bibr" rid="R2">2</xref>]. The temperature and frequency significantly influence their physical and mechanical properties [<xref ref-type="bibr" rid="R3">3</xref>]. It is necessary to propose an effective constitutive behavior law to accurately describe the inherent viscoelastic properties. The resulting models play a critical role in the vibration analysis of viscoelastic structures [<xref ref-type="bibr" rid="R4">4</xref>,<xref ref-type="bibr" rid="R5">5</xref>,<xref ref-type="bibr" rid="R6">6</xref>,<xref ref-type="bibr" rid="R7">7</xref>].</p>
+<p>Mahieux and Reifsnider [<xref ref-type="bibr" rid="R8">8</xref>] attributed the evolution of the polymer mechanical properties with temperature to the microscopic failure of secondary bonds, where the probability of bond breakage can be represented by Weibull statistics. They established a robust model based on this statistical approach to describe the storage modulus from the glassy to rubbery state. Richeton et al. [<xref ref-type="bibr" rid="R9">9</xref>] extended this model to consider the effect of frequency on the storage modulus. The unified model was demonstrated to accurately describe the storage modulus with frequency over a vast temperature range. Matadi Boumbimba et al. [<xref ref-type="bibr" rid="R10">10</xref>] continued to improve this model for predicting the storage modulus of amorphous polymers to polymer/organoclay nanocomposites. These studies confirmed the frequency dependence of the mechanical properties of the thermoplastic polymers. The current research focuses on characterizing the viscoelastic behavior over a wide frequency range and establishing a comprehensive characterization of both storage and loss moduli.</p>
+<p>Over the past decades, classical integer and fractional models have been constructed to characterize the viscoelastic behavior of materials. These models are essentially phenomenological to describe the macroscopic stress-strain relationships through differential equations [<xref ref-type="bibr" rid="R11">11</xref>]. As shown in <xref ref-type="fig" rid="F1">Figure 1</xref>, integer models consist of springs and dashpots connected in series or parallel [<xref ref-type="bibr" rid="R12">12</xref>]. The spring serves as the elastic component in accordance with Hooke&#x2019;s law, whereas the dashpot embodies the viscous element conforming to Newton&#x2019;s law [<xref ref-type="bibr" rid="R13">13</xref>,<xref ref-type="bibr" rid="R14">14</xref>]. Integer models usually require a large number of viscoelastic elements to achieve high accuracy in characterizing complex viscoelastic responses [<xref ref-type="bibr" rid="R15">15</xref>]. This requirement greatly increases the inaccuracy of parameter identification and the difficulty of clarifying the physical meaning of the model. The spring-pot with a fractional derivative has been developed in viscoelastic modeling as a generalization of the spring and dashpot. The fractional order of the viscoelastic element is adjustable within the range of (0, 1), allowing a continuous transition between purely elastic and purely viscous behaviors. Su et al. [<xref ref-type="bibr" rid="R16">16</xref>] verified this physical meaning of the fractional order by establishing the equivalent viscoelasticity between the fractional and integer models. Fractional models are derived by substituting the dashpot in integer models with a spring-pot [<xref ref-type="bibr" rid="R17">17</xref>].</p>
+<fig id="F1" position="float">
+<label>Fig. 1</label>
+<caption><p>Schematic of viscoelastic constitutive elements.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig1.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig1.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig1_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>In recent years, fractional models have become a powerful tool for the study of the viscoelastic behavior of polymers. Sun et al. [<xref ref-type="bibr" rid="R18">18</xref>] compared the performance of fractional Maxwell, Zener, and Burgers models with their corresponding integer models. The fractional models more accurately described the creep behavior of polymers. Hern&#x00E1;ndez-Jim&#x00E9;nez et al. [<xref ref-type="bibr" rid="R19">19</xref>] utilized the fractional Maxwell model to investigate the stress relaxation behavior of PMMA and conducted a comparative analysis with the conventional integer Maxwell model. The fractional Maxwell model provided a superior fit to the stress and strain response curves of PMMA. Cai et al. [<xref ref-type="bibr" rid="R17">17</xref>] proposed both integer and fractional models to characterize the creep behavior of PMMA. The fractional model required fewer parameters compared with the integer model. Ikeda et al. [<xref ref-type="bibr" rid="R20">20</xref>] accurately described the creep response of PMMA at different temperatures by employing a three-element fractional differential viscoelastic model with fewer parameters. The capability of fractional models to efficiently characterize the viscoelastic properties of PMMA has been demonstrated. These studies on PMMA demonstrate the advantages of fractional models in the time domain. The application of fractional models within the frequency domain remains underdeveloped.</p>
+<p>Frequency-domain analysis enables a comprehensive understanding of the viscoelastic characteristics of polymers through the integration of dynamic mechanical analysis (DMA) and the time&#x2013;temperature superposition principle (TTSP). DMA simultaneously measures the storage and loss moduli of materials over a limited frequency and temperature range [<xref ref-type="bibr" rid="R21">21</xref>]. TTSP assumes that the effects of temperature and frequency scale on viscoelastic properties are equivalent [<xref ref-type="bibr" rid="R22">22</xref>]. This principle is utilized to broaden the frequency spectrum by shifting DMA curves obtained at various temperatures along the frequency axis [<xref ref-type="bibr" rid="R23">23</xref>]. Mazurchevici et al. [<xref ref-type="bibr" rid="R24">24</xref>] employed DMA to investigate the viscoelastic properties of polymers at different temperatures in the frequency domain. The storage and loss moduli of the polymers were successfully obtained, which reflected the elastic and viscous properties of the material, respectively. Ionita et al. [<xref ref-type="bibr" rid="R25">25</xref>] combined DMA with TTSP to investigate the viscoelastic properties of polyurethane on a wide range of frequencies. The master curves of moduli were generated at a reference temperature, which extended over several decades of frequency beyond the experimental limits. The shift factors were accurately characterized using the temperature-dependent Williams&#x2013;Landel&#x2013;Ferry (WLF) equation. Mahieux and Reifsnider [<xref ref-type="bibr" rid="R8">8</xref>] emphasized that TTSP was used as an important extension to explore the temperature-dependent properties of thermoplastic polymers. Richeton et al. [<xref ref-type="bibr" rid="R9">9</xref>] and Matadi Boumbimba et al. [<xref ref-type="bibr" rid="R10">10</xref>] integrated the WLF equation into their temperature-dependent model to describe the frequency dependency. The WLF equation is an efficient tool for establishing frequency&#x2013;temperature equivalence. The present work accurately characterizes the viscoelastic behavior of PMMA based on the experimental data and employs the WLF model based on TTSP to construct master curves over a wide frequency range. Li and Xiao [<xref ref-type="bibr" rid="R26">26</xref>] constructed a master curve of a polymer using DMA data combined with the TTSP and employed the fractional Zener model to accurately describe its evolution. Pawlak and Denisiewicz [<xref ref-type="bibr" rid="R27">27</xref>] demonstrated that the same model could successfully fit the storage modulus of polyurethane across a broad frequency domain. A thorough investigation into the frequency-dependent viscoelastic model of PMMA is necessary. The advantages of the fractional model need to be clarified compared to the integer models in the frequency domain.</p>
+<p>In this study, fractional models are proposed to characterize the linear viscoelastic behavior of PMMA. Its applicability over a wide range of frequencies and temperatures is investigated using DMA experimental data with TTSP. A comparative analysis is conducted to evaluate the advantages of these models over the integer models. The paper is structured as follows : Section 2 presents the experimental method, the integer and fractional viscoelastic models, the TTSP, and the procedure for parameter identification. Section 3 presents the results and discussion. Section 4 provides the concluding remarks.</p>
+</sec>
+<sec id="S2">
+<label>2</label><title>Materials and methods</title>
+<p>The thermoplastic polymer PMMA was chosen for analysis in this study. DMA and TTSP were utilized to experimentally characterize the viscoelastic behavior of PMMA. Fractional viscoelastic constitutive models were subsequently proposed to describe the viscoelastic properties and were compared with conventional integer models.</p>
+<sec id="S2.1">
+<label>2.1</label><title>Experimental setup of DMA</title>
+<p>PMMA was fabricated into cylindrical specimens with a diameter of 4 mm and a length of 12 mm, as shown in <xref ref-type="fig" rid="F2">Figure 2</xref>. Specimen preparation was critical to ensure the accuracy of the experimental tests. The non-parallel surfaces resulted in uneven fixture contact and affected measurement results. The upper and lower surfaces of the PMMA specimens were individually polished using precision grinding equipment to ensure flatness. The prepared specimens demonstrated smooth and parallel end faces through measurement. They were required to be precisely aligned with the central axis of a fixture to ensure accurate measurements.</p>
+<fig id="F2" position="float">
+<label>Fig. 2</label>
+<caption><p>Configurations of PMMA specimen.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig2.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig2.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig2_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>DMA tests were conducted according to the ASTM D5024-15 standard in compression mode to characterize the viscoelastic response of PMMA [<xref ref-type="bibr" rid="R28">28</xref>]. <xref ref-type="fig" rid="F3">Figure 3</xref> shows the experimental setup employed for DMA tests. The RSA-G2 compression fixture, equipped with upper and lower circular plates each having a diameter of 8 mm, is utilized to secure the specimen. The linear motor applies sinusoidal loads of up to 500 N or displacements ranging from &#x00B1;0.0005 to &#x00B1;6.5 mm to the specimen with high precision. The displacement sensor offers a resolution of 1 nm, facilitating precise control and measurement of both small and large deformations. The force sensor possesses a resolution of 0.006 N and is capable of measuring forces within the range of 0.2 to 500 N. The operating frequency can be adjusted from 0.01 to 100 Hz. The forced convection oven is used for thermal control over a temperature range of &#x2212;150 to 600&#x00B0;C. The DMA tests are controlled using WinTest software on a personal computer. The specimen geometry and the displacement amplitude are predefined in the software. The PCI electronics box performs signal conditioning, amplification, and conversion of the sensor outputs to acquire high-precision data. The viscoelastic parameters are computed based on the predefined parameters and the measured response, and they are collected in the Trio software.</p>
+<fig id="F3" position="float">
+<label>Fig. 3</label>
+<caption><p>ElectroForce 3200 Series III test instruments.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig3.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig3.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig3_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p><xref ref-type="table" rid="T1">Table 1</xref> lists the experimental parameters used in the DMA tests. Strain amplitude sweep tests were first conducted at higher temperatures, ranging from 110 to 160&#x00B0;C, to ensure that PMMA remained within the linear viscoelastic region. The strain amplitude was gradually increased from 0.01% to 0.8%, while the frequency was maintained at 10 Hz. Multifrequency temperature sweep tests were performed at a strain amplitude within the linear viscoelastic region. The frequency was varied logarithmically from 10 to 100 Hz across 16 frequency points. The temperature was increased from 20 to 160&#x00B0;C with an interval of 5&#x00B0;C. The heating rate was 10&#x00B0;C/min. A soak time of 4 min was applied to ensure that the specimen reached the desired test temperature. The DMA test results truly reflected the intrinsic properties of PMMA because the viscoelastic response of PMMA was independent of the magnitude of deformation [<xref ref-type="bibr" rid="R29">29</xref>,<xref ref-type="bibr" rid="R30">30</xref>].</p>
+<table-wrap id="T1" position="float">
+<label>Table 1</label>
+<caption><p>Parameter setting for DMA tests on PMMA.</p></caption>
+<table frame="hsides" rules="groups">
+<tbody>
+<tr>
+<td align="left" colspan="2"><bold>Strain amplitude sweep test</bold></td>
+</tr>
+<tr>
+<td align="left">Strain range </td>
+<td align="left">0.01% to 0.8%</td>
+</tr>
+<tr>
+<td align="left">Temperature range</td>
+<td align="left">100 to 160&#x00B0;C with interval 5&#x00B0;C</td>
+</tr>
+<tr>
+<td align="left">Frequency</td>
+<td align="left">10 Hz</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Multifrequency temperature sweep test</bold></td>
+</tr>
+<tr>
+<td align="left">Frequency range</td>
+<td align="left">10 to 100 Hz in logarithmic scale with 16 points</td>
+</tr>
+<tr>
+<td align="left">Temperature range</td>
+<td align="left">20 to 160&#x00B0;C with interval 5&#x00B0;C</td>
+</tr>
+<tr>
+<td align="left">Strain amplitude</td>
+<td align="left">Within linear viscoelastic region</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="S2.2">
+<label>2.2</label><title>Frequency and temperature dependent viscoelastic models</title>
+<p>Integer and fractional viscoelastic models were employed to describe the viscoelastic behavior of PMMA. <xref ref-type="fig" rid="F4">Figure 4</xref> illustrates three fundamental integer viscoelastic models: the Maxwell model, consisting of a spring and a dashpot in series; the Kelvin&#x2013;Voigt model, consisting of a spring and a dashpot in parallel; and the Zener model, which combines the Maxwell model with a spring in parallel [<xref ref-type="bibr" rid="R4">4</xref>]. The parameters <italic>E</italic><sub>1</sub> and <italic>E</italic><sub>2</sub> are the elastic moduli of the parallel and series springs in the Zener model. Integer models use the combination of springs and dashpots to describe the viscoelastic behavior of materials.</p>
+<fig id="F4" position="float">
+<label>Fig. 4</label>
+<caption><p>Representation of the integer viscoelastic models: (a) Maxwell model; (b) Kelvin&#x2013;Voigt model; (c) Zener model.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig4.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig4.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig4_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>When these models are employed to examine the dynamic viscoelastic behavior of materials within the frequency domain, the corresponding constitutive equations are expressed as follows [<xref ref-type="bibr" rid="R31">31</xref>]:
+<disp-formula id="FD1">
+<label>(1)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq1"><mml:mrow><mml:mtext>Maxwell&#x00A0;model</mml:mtext><mml:mo>:</mml:mo><mml:mtext>&#x2009;</mml:mtext><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:mi>E</mml:mi><mml:mi>&#x03B7;</mml:mi><mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mrow><mml:mi>E</mml:mi><mml:mo>+</mml:mo><mml:mi>&#x03B7;</mml:mi><mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mfrac></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq1" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq1.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula>
+<disp-formula id="FD2">
+<label>(2)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq2"><mml:mrow><mml:mtext>Kelvin</mml:mtext><mml:mo>&#x2212;</mml:mo><mml:mtext>Voigt&#x00A0;model</mml:mtext><mml:mo>:</mml:mo><mml:mtext>&#x2009;</mml:mtext><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mo>=</mml:mo><mml:mi>E</mml:mi><mml:mo>+</mml:mo><mml:mi>&#x03B7;</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq2" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq2.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula>
+<disp-formula id="FD3">
+<label>(3)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq3"><mml:mrow><mml:mtext>Zener&#x00A0;model</mml:mtext><mml:mo>:</mml:mo><mml:mtext>&#x2009;</mml:mtext><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:msub><mml:mi>E</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mi>&#x03B7;</mml:mi><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo stretchy='false'>)</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mi>&#x03B7;</mml:mi><mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mfrac><mml:mo>,</mml:mo></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq3" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq3.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where <italic>E<sup>*</sup> = E&#x2032; + iE&#x2033;</italic> is the complex modulus, <italic>E&#x2032;</italic> = Re(<italic>E<sup>*</sup></italic>) is storage modulus, and <italic>E&#x2033;</italic> = Im(<italic>E<sup>*</sup></italic>) is loss modulus. <italic>&#x03C9;</italic> = 2&#x03C0;<italic>f</italic> is angular frequency and <italic>f</italic> is frequency.</p>
+<p>Fractional models are developed by extending integer models with fractional elements to accurately characterize complex viscoelastic behaviors [<xref ref-type="bibr" rid="R32">32</xref>]. <xref ref-type="fig" rid="F5">Figure 5</xref> presents the schematic of the fractional element model and the fractional Zener model obtained by replacing the dashpot with a spring pot in the conventional Zener model [<xref ref-type="bibr" rid="R33">33</xref>].</p>
+<fig id="F5" position="float">
+<label>Fig. 5</label>
+<caption><p>Representation of the fractional models: (a) fractional element model and (b) fractional Zener model.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig5.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig5.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig5_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>The fractional element model, known as the spring-pot, represents a generalization of both the spring and dashpot. It enables the viscoelastic behavior of materials to be characterized by a single constitutive element. The elastic modulus and viscosity of the spring pot are redefined as <italic>E<sub>&#x03B1;</sub></italic> and <italic>&#x03B7;<sub>&#x03B1;</sub></italic>, respectively, to differentiate them from the elastic modulus of the spring and the viscosity of the dashpot. The constitutive equation of the fractional element model in the frequency domain is given by [<xref ref-type="bibr" rid="R17">17</xref>]:
+<disp-formula id="FD4">
+<label>(4)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq4">
+<mml:mrow>
+<mml:msup>
+<mml:mi>E</mml:mi>
+<mml:mo>*</mml:mo>
+</mml:msup>
+<mml:mo>=</mml:mo><mml:msub>
+<mml:mi>E</mml:mi>
+<mml:mi>&#x03B1;</mml:mi>
+</mml:msub>
+<mml:msubsup>
+<mml:mi>&#x03C4;</mml:mi>
+<mml:mi>&#x03B1;</mml:mi>
+<mml:mi>&#x03B1;</mml:mi>
+</mml:msubsup>
+<mml:msup>
+<mml:mrow>
+<mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:mo stretchy='false'>)</mml:mo>
+</mml:mrow>
+<mml:mi>&#x03B1;</mml:mi>
+</mml:msup>
+</mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq4" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq4.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where <italic>&#x03C4;<sub>&#x03B1;</sub> = &#x03B7;<sub>&#x03B1;</sub>/E<sub>&#x03B1;</sub></italic> is relaxation time. The fractional order <italic>&#x03B1;</italic> (0 &#x003C; &#x03B1; &#x003C; 1) governs the transition between purely elastic and purely viscous behaviors. The fractional Zener model is formulated as [<xref ref-type="bibr" rid="R37">37</xref>]:
+<disp-formula id="FD5">
+<label>(5)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq5"><mml:mrow><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:msub><mml:mi>E</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mi>&#x03B1;</mml:mi></mml:msub><mml:msubsup><mml:mi>&#x03C4;</mml:mi><mml:mi>&#x03B1;</mml:mi><mml:mi>&#x03B1;</mml:mi></mml:msubsup><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo stretchy='false'>)</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:msup><mml:mo stretchy='false'>)</mml:mo><mml:mi>&#x03B1;</mml:mi></mml:msup></mml:mrow><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mi>&#x03B1;</mml:mi></mml:msub><mml:msubsup><mml:mi>&#x03C4;</mml:mi><mml:mi>&#x03B1;</mml:mi><mml:mi>&#x03B1;</mml:mi></mml:msubsup><mml:msup><mml:mrow><mml:mo stretchy='false'>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x03C9;</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mi>&#x03B1;</mml:mi></mml:msup></mml:mrow></mml:mfrac></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq5" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq5.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>When <italic>&#x03B1;</italic> = 1, the model turns into the conventional Zener model.</p>
+<p>The dependence of the viscoelastic properties on frequency can be characterized by the above constitutive models. The magnitude of the complex modulus is calculated by [<xref ref-type="bibr" rid="R33">33</xref>]:
+<disp-formula id="FD6">
+<label>(6)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq6"><mml:mrow><mml:mrow><mml:mo>|</mml:mo> <mml:mrow><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup></mml:mrow> <mml:mo>|</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mo>&#x007C;</mml:mo><mml:msup><mml:mi>E</mml:mi><mml:mrow><mml:mo>&#x2019;</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msup><mml:mo>+</mml:mo><mml:msup><mml:mi>E</mml:mi><mml:mrow><mml:mo>&#x2019;</mml:mo><mml:mo>&#x2019;</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msup><mml:msup><mml:mo>&#x007C;</mml:mo><mml:mrow><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq6" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq6.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>The complex modulus is coupled with the shift factor according to TTSP in the following form [<xref ref-type="bibr" rid="R1">1</xref>]:
+<disp-formula id="FD7">
+<label>(7)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq7"><mml:mrow><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mi>&#x03C9;</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>r</mml:mi></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mi>&#x03B1;</mml:mi><mml:mi>T</mml:mi></mml:msub><mml:mi>&#x03C9;</mml:mi><mml:mo>,</mml:mo><mml:mi>T</mml:mi></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq7" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq7.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where <inline-formula id="FI1"><alternatives><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="mml_eq8"><mml:mrow><mml:msup><mml:mi>E</mml:mi><mml:mo>*</mml:mo></mml:msup><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>&#x03C9;</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mn>,</mml:mn><mml:msub><mml:mi>T</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow>
+</mml:math><inline-graphic id="img_eq8" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq8.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives></inline-formula> is the modulus at the reference temperature <italic>T<sub>r</sub></italic>, <italic>&#x03C9;<sub>r</sub> = &#x03B1;<sub>T</sub>&#x03C9;</italic> is an expanded angular frequency, and <italic>&#x03B1;<sub>T</sub></italic> is the horizontal shift factor at temperature <italic>T</italic>. The shift factor takes into account the temperature dependence, calculated using the WLF equation [<xref ref-type="bibr" rid="R19">19</xref>]:
+<disp-formula id="FD8">
+<label>(8)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq9"><mml:mrow><mml:mi>l</mml:mi><mml:mi>g</mml:mi><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>a</mml:mi><mml:mi>T</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo><mml:mo>=</mml:mo><mml:mo>&#x2212;</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:mi>T</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:mi>T</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mfrac></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq9" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq9.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where <italic>C</italic><sub>1</sub> and <italic>C</italic><sub>2</sub> are material parameters.</p>
+</sec>
+<sec id="S2.3">
+<label>2.3</label><title>Parameter identification of viscoelastic models based on experimental data</title>
+<p>The parameters in the constitutive models should be determined accurately by using the experimental data. The parameter identification procedure can be formulated as a constrained optimization problem, in which the objective is to minimize the error between the model predictions and the experimentally measured DMA data. The problem can be formulated as:
+<disp-formula id="FD9">
+<label>(9)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq10"><mml:mrow><mml:msub><mml:mrow><mml:mtext>E(&#x0398;)=min</mml:mtext></mml:mrow><mml:mrow><mml:mtext>&#x0398;</mml:mtext><mml:mo>&#x2208;</mml:mo><mml:msup><mml:mi>R</mml:mi><mml:mi>m</mml:mi></mml:msup></mml:mrow></mml:msub><mml:mtext>S(&#x0398;),&#x00A0;</mml:mtext><mml:mi>s</mml:mi><mml:mi>u</mml:mi><mml:mi>b</mml:mi><mml:mi>j</mml:mi><mml:mi>e</mml:mi><mml:mi>c</mml:mi><mml:mi>t</mml:mi><mml:mtext>&#x00A0;</mml:mtext><mml:mi>t</mml:mi><mml:mi>o</mml:mi><mml:mtext>&#x00A0;</mml:mtext><mml:msub><mml:mi>&#x0398;</mml:mi><mml:mrow><mml:mi>min</mml:mi></mml:mrow></mml:msub><mml:mo>&#x003C;</mml:mo><mml:mi>&#x0398;</mml:mi><mml:mo>&#x003C;</mml:mo><mml:msub><mml:mi>&#x0398;</mml:mi><mml:mrow><mml:mtext>max</mml:mtext></mml:mrow></mml:msub><mml:mo>,</mml:mo></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq10" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq10.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where &#x0398; is the parameter vector, <italic>&#x0398;</italic><sub>min</sub> and <italic>&#x0398;</italic><sub>max</sub> are the parameter boundaries, <italic>m</italic> is the total number of parameters, <italic>S</italic>(&#x0398;) is an objective function. The objective function is defined as the sum of the mean square relative errors in storage modulus and loss modulus to ensure that both the energy storage and dissipation are captured. The expression is
+<disp-formula id="FD10">
+<label>(10)</label>
+<alternatives>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq11"><mml:mrow><mml:mi>S</mml:mi><mml:mo stretchy='false'>(</mml:mo><mml:mi>&#x0398;</mml:mi><mml:mo stretchy='false'>)</mml:mo><mml:mo>=</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mrow><mml:msub><mml:mi>N</mml:mi><mml:mi>f</mml:mi></mml:msub></mml:mrow></mml:mfrac><mml:mstyle displaystyle='true'><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:msub><mml:mi>N</mml:mi><mml:mi>f</mml:mi></mml:msub></mml:mrow></mml:munderover></mml:mstyle><mml:msup><mml:mrow><mml:mrow><mml:mo>[</mml:mo> <mml:mrow><mml:mfrac><mml:mrow><mml:msub><mml:msup><mml:mi>E</mml:mi><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mrow><mml:mtext>model</mml:mtext></mml:mrow></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mn>,</mml:mn><mml:mi>&#x0398;</mml:mi><mml:mo stretchy='false'>)</mml:mo><mml:mo>&#x2212;</mml:mo><mml:msub><mml:msup><mml:mi>E</mml:mi><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mrow><mml:mi>e</mml:mi><mml:mi>x</mml:mi><mml:mi>p</mml:mi></mml:mrow></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:msup><mml:mi>E</mml:mi><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mrow><mml:mi>e</mml:mi><mml:mi>x</mml:mi><mml:mi>p</mml:mi></mml:mrow></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mfrac></mml:mrow> <mml:mo>]</mml:mo></mml:mrow></mml:mrow><mml:mn>2</mml:mn></mml:msup><mml:mo>+</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mrow><mml:msub><mml:mi>N</mml:mi><mml:mi>f</mml:mi></mml:msub></mml:mrow></mml:mfrac><mml:mstyle displaystyle='true'><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:msub><mml:mi>N</mml:mi><mml:mi>f</mml:mi></mml:msub></mml:mrow></mml:munderover></mml:mstyle><mml:msup><mml:mrow><mml:mrow><mml:mo>[</mml:mo> <mml:mrow><mml:mfrac><mml:mrow><mml:msub><mml:msup><mml:msup><mml:mi>E</mml:mi><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mrow><mml:mtext>model</mml:mtext></mml:mrow></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mn>,</mml:mn><mml:mi>&#x0398;</mml:mi><mml:mo stretchy='false'>)</mml:mo><mml:mo>&#x2212;</mml:mo><mml:msub><mml:msup><mml:msup><mml:mi>E</mml:mi><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mrow><mml:mi>e</mml:mi><mml:mi>x</mml:mi><mml:mi>p</mml:mi></mml:mrow></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:msup><mml:msup><mml:mi>E</mml:mi><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mo>&#x2032;</mml:mo></mml:msup><mml:mrow><mml:mi>e</mml:mi><mml:mi>x</mml:mi><mml:mi>p</mml:mi></mml:mrow></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mfrac></mml:mrow> <mml:mo>]</mml:mo></mml:mrow></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow>
+</mml:math>
+<inline-graphic id="img_eq11" mime-subtype="png" mimetype="image" xlink:href="meca20250162-eq11.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where <italic>E&#x2032;</italic><sub>mode</sub> and <italic>E&#x2033;</italic><sub>mode</sub> represent the predicted storage modulus and loss modulus, respectively. <italic>E&#x2032;</italic><sub>exp</sub> and <italic>E&#x2033;</italic><sub>exp</sub> are the corresponding experimental data. For the temperature range where the TTSP is applicable, <italic>f<sub>i</sub></italic> represents the reduced frequencies of the master curve. <italic>N<sub>f</sub></italic> corresponds to the 16 frequency points per isotherm multiplied by the number of temperatures used for the master curve construction. A uniform weighting is assigned to each data point within the objective function. When TTSP is not applicable, <italic>f<sub>i</sub></italic> refers to the original test frequencies (10 to 100 Hz) with <italic>N<sub>f</sub></italic>. These test frequencies are equidistantly distributed on a logarithmic scale, which ensures a uniform weighting across the entire frequency range.</p>
+<p>The objective function balances the impact of the magnitudes of storage modulus and loss modulus by normalization with relative error. The resulting optimization problem is solved by using a nonlinear least-squares algorithm, implemented in MATLAB. The parameters to be identified include <italic>E</italic>,<italic>E</italic><sub>1</sub>,<italic>E</italic><sub>2</sub>,&#x03B7;,<italic>E</italic><sub>&#x03B1;</sub>,&#x03C4;<sub>&#x03B1;</sub>,&#x03B1;. The fractional order <italic>&#x03B1;</italic> is constrained to the interval (0,1). All other physical parameters are restricted to the positive real domain.</p>
+</sec>
+</sec>
+<sec id="S3">
+<label>3</label><title>Results and discussion</title>
+<sec id="S3.1">
+<label>3.1</label><title>DMA tests</title>
+<p><xref ref-type="fig" rid="F6">Figure 6</xref> shows the evolution of complex modulus as a function of strain amplitude of PMMA under different temperatures. The complex modulus remains constant up to a strain amplitude of 0.8% for all the tested temperatures, indicating that PMMA remains in the linear viscoelastic region. At elevated temperatures (130 to 160&#x00B0;C), the small fluctuations in the complex modulus are observed at low strain amplitudes. This phenomenon arises from the softening of PMMA at high temperatures. At low strain amplitudes, the applied forces are very small. The sensors are not sufficiently sensitive to accurately detect the corresponding forces and displacements. The frequency sweep test was performed under a strain amplitude of 0.5% to avoid inaccurate measurements.</p>
+<fig id="F6" position="float">
+<label>Fig. 6</label>
+<caption><p>DMA strain sweep test results of PMMA.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig6.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig6.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig6_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>The Cole&#x2013;Cole plot describes the frequency-dependent dynamic viscoelastic moduli by graphing the loss modulus <italic>E</italic>&#x2033; versus the storage modulus <italic>E</italic>&#x2032; [<xref ref-type="bibr" rid="R36">36</xref>], which is used to verify the applicability of TTSP. <xref ref-type="fig" rid="F7">Figure 7</xref> presents the Cole&#x2013;Cole plot of the frequency sweep tests. The experimental data do not merge into a single smooth curve at lower temperatures, demonstrating that PMMA exhibits thermorheological complexity due to multiple relaxation processes. This limits the straightforward application of TTSP across entire temperature and frequency ranges [<xref ref-type="bibr" rid="R38">38</xref>]. At temperatures above 115&#x00B0;C, the data points exhibit a relatively smooth and continuous distribution. This phenomenon indicates that the relaxation process of PMMA conforms to a single time scale in this temperature range [<xref ref-type="bibr" rid="R38">38</xref>]. TTSP is validated and can be used to construct the master curve. In contrast, the curves between 20 and 110&#x00B0;C appear irregular and sometimes discontinuous. The relaxation behavior of the material involves multiple time scales. The master curve is not constructed at lower temperatures because the frequency range of 10 to 100 Hz is insufficient to satisfy TTSP. The viscoelastic properties of PMMA below 115&#x00B0;C should be characterized individually at each temperature. The following sections present a detailed characterization of the DMA results below 115&#x00B0;C and the master curve at 115&#x00B0;C. Both the storage and loss moduli are incorporated into the fitting procedure. The results are presented in terms of the complex modulus, which combines both the storage and loss components.</p>
+<fig id="F7" position="float">
+<label>Fig. 7</label>
+<caption><p>Cole&#x2013;Cole plot of PMMA obtained from DMA frequency sweep test results.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig7.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig7.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig7_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+</sec>
+<sec id="S3.2">
+<label>3.2</label><title>Characterization of DMA results below 115&#x00B0;C</title>
+<p><xref ref-type="fig" rid="F8">Figure 8</xref> presents the experimental data for PMMA at 20&#x00B0;C in logarithmic coordinates and the predictions from the integer and fractional viscoelastic models across the tested frequency range. The complex modulus of PMMA exhibits a linear increase as a function of frequency, adhering to a power-law relationship. The fractional element model (spring-pot: dashed blue line) provides good agreement with the experimental data, while the integer Maxwell model (solid red line) and the Kelvin&#x2013;Voigt model (dashed red line) fail to capture the experimental response. The comparative analysis illustrates the superiority of the fractional models over the integer models in accurately describing power-law behavior. The fractional element is subsequently employed to characterize the viscoelastic properties within the temperature range of 30 to 110&#x00B0;C.</p>
+<fig id="F8" position="float">
+<label>Fig. 8</label>
+<caption><p>Comparison of experimental data and model predictions at 20&#x00B0;C below 115&#x00B0;C.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig8.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig8.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig8_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p><xref ref-type="fig" rid="F9">Figure 9</xref> presents the fitting results between the experimental data and the fractional element model at different temperatures. Across all temperatures, the complex modulus of PMMA exhibits a power-law increase with frequency to different degrees. A clear decrease in the complex modulus with temperature is observed, reflecting the temperature-dependent softening associated with the transition toward the rubbery regime. The fractional viscoelastic element effectively describes both the frequency and temperature dependencies of PMMA through its fractional parameters, as summarized in <xref ref-type="table" rid="T2">Table 2</xref>. The fractional order increases with temperature, indicating that the viscoelastic response becomes more sensitive to frequency at higher temperatures. This temperature-dependent trend of the fractional order is consistent with the physical interpretation proposed by Su et al. in [<xref ref-type="bibr" rid="R16">16</xref>]. The material gradually transitions from a predominantly elastic glassy state to a more viscoelastic behavior. The high accuracy of the model is demonstrated by the correlation coefficient of approximately 1. The incorporation of fractional derivatives enhances the adaptability of viscoelastic models in characterizing different degrees of power-law behavior.</p>
+<fig id="F9" position="float">
+<label>Fig. 9</label>
+<caption><p>Temperature dependence of the complex modulus fitted by the fractional element model.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig9.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig9.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig9_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<table-wrap id="T2" position="float">
+<label>Table 2</label>
+<caption><p>Fractional order <italic>&#x03B1;</italic> and correlation coefficient (<italic>R</italic><sup>2</sup>) of PMMA at various temperatures.</p></caption>
+<table frame="hsides" rules="groups">
+<thead>
+<tr>
+<th align="left">Temperature (&#x00B0;C)</th>
+<th align="left">Fractional order <italic>&#x03B1;</italic></th>
+<th align="left">Correlation coefficient (<italic>R</italic><sup>2</sup>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">20</td>
+<td align="left">0.04550</td>
+<td align="left">0.99678</td>
+</tr>
+<tr>
+<td align="left">30</td>
+<td align="left">0.05123</td>
+<td align="left">0.99864</td>
+</tr>
+<tr>
+<td align="left">40</td>
+<td align="left">0.05678</td>
+<td align="left">0.99944</td>
+</tr>
+<tr>
+<td align="left">50</td>
+<td align="left">0.05944</td>
+<td align="left">0.99894</td>
+</tr>
+<tr>
+<td align="left">60</td>
+<td align="left">0.058087</td>
+<td align="left">0.99364</td>
+</tr>
+<tr>
+<td align="left">70</td>
+<td align="left">0.076414</td>
+<td align="left">0.99929</td>
+</tr>
+<tr>
+<td align="left">80</td>
+<td align="left">0.079074</td>
+<td align="left">0.99932</td>
+</tr>
+<tr>
+<td align="left">90</td>
+<td align="left">0.082556</td>
+<td align="left">0.99417</td>
+</tr>
+<tr>
+<td align="left">100</td>
+<td align="left">0.115014</td>
+<td align="left">0.99896</td>
+</tr>
+<tr>
+<td align="left">110</td>
+<td align="left">0.223485</td>
+<td align="left">0.99843</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="S3.3">
+<label>3.3</label><title>Characterization of the master curve at 115&#x00B0;C</title>
+<p>The master curve of PMMA was constructed by TTSP with the reference temperature 115&#x00B0;C, as shown in Figure 12. The complex modulus decreases with temperature. The master curve at 115&#x00B0;C is obtained by horizontally shifting the experimental curves of other temperatures based on TTSP. The evolution of the shift factors is accurately described by the temperature-dependent WLF equation, with fitting parameters <italic>C</italic><sub>1</sub> = 8.1942, <italic>C</italic><sub>2</sub> = 49.6454. The fitting efficiency is evaluated using the coefficient of determination (<italic>R</italic><sup>2</sup> = 0.99999) and the standardized root mean square error (standardized RMSE = 0.00100), indicating excellent agreement between the experimental shift factors and the WLF model. The complex modulus exhibits a nonlinear increase from 10 to 10<sup>3</sup> MPa with frequency. The Maxwell, Kelvin&#x2013;Voigt, and fractional element models are not suitable for representing the master curve based on their evolution shown in <xref ref-type="fig" rid="F9">Figure 9</xref>. The integer and fractional Zener models are proposed to better characterize the complex viscoelastic behavior.</p>
+<fig id="F10" position="float">
+<label>Fig. 10</label>
+<caption><p>(a) Master curve of complex modulus at reference temperature of 115&#x00B0;C. (b) The shift factors at other temperatures to generate master curve.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig10.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig10.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig10_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p><xref ref-type="fig" rid="F11">Figure 11</xref> presents the prediction of the complex modulus of PMMA over a wide frequency range using the integer and fractional Zener models. In <xref ref-type="fig" rid="F11">Figure 11</xref>a, the integer Zener model with different parameter sets is employed to simulate the master curve of the complex modulus. The selection of these parameter sets is based on the intrinsic asymptotic behavior of the integer Zener model. The integer model consists of two springs and one dashpot, corresponding to the parameters <italic>E</italic><sub>1</sub>, <italic>E</italic><sub>2</sub>, and &#x03B7;. <italic>E</italic><sub>1</sub> and <italic>E</italic><sub>2</sub> primarily determine two plateaus of the complex modulus at low and high frequencies, while &#x03B7; governs the viscoelastic response in the intermediate frequency range. <italic>E</italic><sub>1</sub> and <italic>E</italic><sub>2</sub> are directly identified from the experimental data of PMMA at the lowest and highest frequencies. The parameter &#x03B7; is varied independently over several orders of magnitude to assess the capability of the integer Zener model in describing the frequency-dependent behavior of PMMA. The three parameter sets used are [803 3.8 20], [803 3.8 200], and [803 3.8 2000]. Significant deviations between the experimental data and model predictions suggest that the integer model struggles to accurately capture the viscoelastic behavior of PMMA. The transition frequency is dependent on &#x03B7;, but the slope of the complex modulus in the transition region remains fixed and much steeper than the master curve. The degree of frequency-dependence of complex modulus does not change with model parameters. In contrast, <xref ref-type="fig" rid="F11">Figure 11</xref>b demonstrates that the fractional Zener model provides an excellent fit to the experimental data, with a coefficient of determination of 0.99844 and a mean relative error of 0.0032. The model parameters are as follows: <italic>E</italic><sub>1</sub> = 850.8106 MPa, <italic>E</italic><sub>2</sub> = 2.9824 MPa, <italic>E</italic><sub>&#x03B1;</sub> = 12.5107 MPa, <italic>&#x03C4;<sub>&#x03B1;</sub></italic> = 5.645 s, and <italic>&#x03B1;</italic> = 0.6519. The frequency-dependent viscoelastic behavior of the fractional model can be adjusted by selecting a fractional order, highlighting the flexibility of fractional models.</p>
+<fig id="F11" position="float">
+<label>Fig. 11</label>
+<caption><p>Description of the master curve of PMMA: (a) integer Zener model and (b) fractional Zener model.</p></caption>
+<alternatives>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="meca20250162-fig11.tif" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" xlink:href="meca20250162-fig11.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+<graphic mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="meca20250162-fig11_small.jpg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</fig>
+<p>The viscoelastic behavior of PMMA at temperatures below 115&#x00B0;C is accurately characterized using the fractional element model. The viscoelastic behavior of PMMA at temperatures exceeding 115&#x00B0;C is successfully described using the fractional Zener model integrated with the temperature-dependent WLF equation. The frequency-domain expressions of these fractional models are derived from their time-domain constitutive equations through the Fourier transform. The identified model parameters retain their physical meaning in both time and frequency domains. The corresponding time-domain response (such as creep compliance and relaxation modulus) can be derived via inverse transform. The theoretical equivalence between the time and frequency domains has been well established in literature. Su et al. [<xref ref-type="bibr" rid="R39">39</xref>] transformed creep and relaxation data of amorphous polymers from the time domain to obtain the dynamic viscoelastic properties in the frequency domain. The identified fractional model was shown to accurately describe the viscoelastic behavior in both domains. The cross-domain predictive capability of the identified fractional models employed in the present work is validated. The fractional models are capable of predicting the material behavior in the time domain.</p>
+</sec>
+</sec>
+<sec id="S4">
+<label>4</label><title>Conclusion</title>
+<p>The study successfully characterized the linear viscoelastic behavior of PMMA over a wide range of frequencies using a fractional Zener model. The DMA strain amplitude sweep determines a strain amplitude of 0.5% within the linear viscoelastic region at all tested temperatures. The dynamic moduli of PMMA are obtained from the DMA frequency sweep tests across the temperature range of 20 to 160&#x00B0;C. Below 115&#x00B0;C, PMMA does not conform to the TTSP because of the discontinuity in the Cole&#x2013;Cole plot. The fractional element model shows excellent ability in describing the frequency- and temperature-dependent power-law behavior of PMMA compared to the integer Kelvin&#x2013;Voigt and Maxwell models. At temperatures equal to or exceeding 115&#x00B0;C, the TTSP can be effectively employed to analyze the material, as demonstrated by the Cole&#x2013;Cole plot. A master curve across a wider frequency range is constructed using shift factors at a reference temperature of 115&#x00B0;C. The master curve is accurately described by the fractional Zener model. The fractional order of the fractional model allows for a more flexible transformation of the frequency dependence of viscoelastic materials than the conventional integer Zener model. The temperature dependence of PMMA from 115 to 160&#x00B0;C could be described by the WLF equation. This temperature dependence can be integrated with a viscoelastic model to describe both the frequency- and temperature-dependent viscoelastic behavior. Time-domain mechanical tests (such as creep and stress relaxation experiments) are planned to further experimentally validate the cross-domain consistency and the long-term predictive capability of the identified fractional models.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgments</title>
+<p>The authors are grateful for the financial support of the China Scholarship Council (CSC) via the National Construction High-level University Postgraduate Program.</p>
+</ack>
+<sec id="S5">
+<title>Funding</title>
+<p>This work was supported by the China Scholarship Council under grant number 202208130030.</p>
+</sec>
+<sec id="S6">
+<title>Conflicts of interest</title>
+<p>The author declares that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p>
+</sec>
+<sec id="S7">
+<title>Data availability statement</title>
+<p>This article has no associated data generated and/or analyzed.</p>
+</sec>
+<sec id="S8">
+<title>Author contribution statement</title>
+<p>Rongqi Dang prepared the original manuscript and performed the analysis. Gang Cheng, Michel Gratton, and Roger Serra reviewed the manuscript and provided constructive comments on its structure and content. All authors approved the final manuscript.</p>
+</sec>
+
+<ref-list>
+<ref id="R1"><label>[1]</label><mixed-citation publication-type="journal"><string-name><given-names>B.</given-names> <surname>Zheng</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Zhang</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Shu</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Sun</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Wang</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Xie</surname></string-name>, <article-title>Experimental investigation and modeling of the mechanical properties of construction PMMA at different temperature</article-title>, <source>Structures</source> <volume>57</volume>, <fpage>105091</fpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.istruc.2023.105091">10.1016/j.istruc.2023.105091</ext-link></mixed-citation></ref>
+<ref id="R2"><label>[2]</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Koruk</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Rajagopal</surname></string-name>, <article-title>A comprehensive review on the viscoelastic parameters used for engineering materials, including soft materials, and the relationships between different damping parameters</article-title>, <source>Sensors</source> <volume>24</volume>(<issue>18</issue>), <fpage>6137</fpage> (<year>2024</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/s24186137">10.3390/s24186137</ext-link>.</mixed-citation></ref>
+<ref id="R3"><label>[3]</label><mixed-citation publication-type="journal"><string-name><given-names>L.</given-names> <surname>Li</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Zhang</surname></string-name>, <string-name><given-names>L.</given-names> <surname>Sun</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Hu</surname></string-name>, <article-title>Effects of strain rate and temperature on the mechanical behavior of polymethyl methacrylate (pmma)</article-title>, <source>Polymer Bull.</source> <volume>80</volume>(<issue>8</issue>), <fpage>8685</fpage>&#x2013;<lpage>8702</lpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1007/s00289-022-04472-z">10.1007/s00289-022-04472-z</ext-link>.</mixed-citation></ref>
+<ref id="R4"><label>[4]</label><mixed-citation publication-type="journal"><string-name><given-names>R.</given-names> <surname>Dang</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Chen</surname></string-name>, <article-title>Fractional modelling and numerical simulations of variable-section viscoelastic arches</article-title>, <source>Appl. Math. Comput.</source> <volume>409</volume>, <fpage>126376</fpage> (<year>2021</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.amc.2021.126376">10.1016/j.amc.2021.126376</ext-link>.</mixed-citation></ref>
+<ref id="R5"><label>[5]</label><mixed-citation publication-type="journal"><string-name><given-names>C.</given-names> <surname>Han</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Cheng</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Serra</surname></string-name>, <string-name><given-names>L.</given-names> <surname>Wang</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Feng</surname></string-name>, <article-title>Numerical analysis of axially non-linear viscoelastic string with the variable fractional order model by using Bernstein polynomials algorithm</article-title>, <source>Int. J. Comput. Math.</source> <volume>99</volume>(<issue>3</issue>), <fpage>537</fpage>&#x2013;<lpage>552</lpage> (<year>2022</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1080/00207160.2021.1924367">10.1080/00207160.2021.1924367</ext-link>.</mixed-citation></ref>
+<ref id="R6"><label>[6]</label><mixed-citation publication-type="journal"><string-name><given-names>R.</given-names> <surname>Dang</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Cui</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Qu</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Yang</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Chen</surname></string-name>, <article-title>Variable fractional modeling and vibration analysis of variable-thickness viscoelastic circular plate</article-title>, <source>App. Math. Model.</source> <volume>110</volume>, <fpage>767</fpage>&#x2013;<lpage>778</lpage> (<year>2022</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.apm.2022.06.008">10.1016/j.apm.2022.06.008</ext-link>.</mixed-citation></ref>
+<ref id="R7"><label>[7]</label><mixed-citation publication-type="journal"><string-name><given-names>L.</given-names> <surname>Sun</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Dang</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Cheng</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Xie</surname></string-name>, <article-title>Shifted Legendre polynomials algorithm used for the numerical analysis of viscoelastic plate with a fractional order model</article-title>, <source>Math. Comput. Simul.</source> <volume>193</volume>, <fpage>190</fpage>&#x2013;<lpage>203</lpage> (<year>2022</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.matcom.2021.10.007">10.1016/j.matcom.2021.10.007</ext-link>.</mixed-citation></ref>
+<ref id="R8"><label>[8]</label><mixed-citation publication-type="journal"><string-name><given-names>C. A.</given-names> <surname>Mahieux</surname></string-name>, <string-name><given-names>K. L.</given-names> <surname>Reifsnider</surname></string-name>, <article-title>Property modeling across transition temperatures in polymers: a robust stiffness-temperature model</article-title>, <source>Polymer</source> <volume>42</volume>(<issue>7</issue>), <fpage>3281</fpage>&#x2013;<lpage>3291</lpage> (<year>2001</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/S0032-3861(00)00614-5">10.1016/S0032-3861(00)00614-5</ext-link>.</mixed-citation></ref>
+<ref id="R9"><label>[9]</label><mixed-citation publication-type="journal"><string-name><given-names>J.</given-names> <surname>Richeton</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Schlatter</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Vecchio</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>R&#x00E9;mond</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Ahzi</surname></string-name>, <article-title>A unified model for stiffness modulus of amorphous polymers across transition temperatures and strain rates</article-title>, <source>Polymer</source> <volume>46</volume>(<issue>19</issue>), <fpage>8194</fpage>&#x2013;<lpage>8201</lpage> (<year>2005</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.polymer.2005.06.103">10.1016/j.polymer.2005.06.103</ext-link>.</mixed-citation></ref>
+<ref id="R10"><label>[10]</label><mixed-citation publication-type="journal"><string-name><given-names>R. M.</given-names> <surname>Boumbimba</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Ahzi</surname></string-name>, <string-name><given-names>N.</given-names> <surname>Bahlouli</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Ruch</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Gracio</surname></string-name>, <article-title>Dynamic mechanical properties of PMMA/organoclay nanocomposite: experiments and modeling</article-title>, <source>J. Eng. Mater. Technol.</source> <volume>133</volume>(<issue>3</issue>), <fpage>030908</fpage> (<year>2011</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1115/1.4004052">10.1115/1.4004052</ext-link>.</mixed-citation></ref>
+<ref id="R11"><label>[11]</label><mixed-citation publication-type="journal"><string-name><given-names>V.</given-names> <surname>Annarasa</surname></string-name>, <string-name><given-names>A. A.</given-names> <surname>Popov</surname></string-name>, <string-name><given-names>D. S.</given-names> <surname>De Focatiis</surname></string-name>, <article-title>A phenomenological constitutive model for the viscoelastic deformation of elastomers</article-title>, <source>Mech. Time-Depend. Mater.</source> <volume>24</volume>(<issue>4</issue>), <fpage>463</fpage>&#x2013;<lpage>479</lpage> (<year>2020</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1007/s11043-020-09452-2">10.1007/s11043-020-09452-2</ext-link>.</mixed-citation></ref>
+<ref id="R12"><label>[12]</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Shitikova</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Krusser</surname></string-name>, <article-title>Models of viscoelastic materials: a review on historical development and formulation</article-title>, in: <source>Theoretica l Analyses, Computations, and Experiments of Multiscale Materials: A Tribute to Francesco dell&#x2019;Isola</source>, pp. <fpage>285</fpage>&#x2013;<lpage>326</lpage>, <year>2022</year>. doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1007/978-3-031-04548-6_14">10.1007/978-3-031-04548-6_14</ext-link>.</mixed-citation></ref>
+<ref id="R13"><label>[13]</label><mixed-citation publication-type="journal"><string-name><given-names>Z.</given-names> <surname>Shu</surname></string-name>, <string-name><given-names>R.</given-names> <surname>You</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Zhou</surname></string-name>, <article-title>Viscoelastic materials for structural dampers: a review</article-title>, <source>Constr. Build. Mater.</source> <volume>342</volume>, <fpage>127955</fpage> (<year>2022</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.conbuildmat.2022.127955">10.1016/j.conbuildmat.2022.127955</ext-link>.</mixed-citation></ref>
+<ref id="R14"><label>[14]</label><mixed-citation publication-type="journal"><string-name><given-names>L.</given-names> <surname>Zhang</surname></string-name>, <string-name><given-names>X.</given-names> <surname>Wei</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Zhang</surname></string-name>, <article-title>The creep model based on nonlinear newton body under different temperature conditions</article-title>, <source>Sci. Rep.</source> <volume>13</volume>(<issue>1</issue>), <fpage>4822</fpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1038/s41598-023-31983-0">10.1038/s41598-023-31983-0</ext-link>.</mixed-citation></ref>
+<ref id="R15"><label>[15]</label><mixed-citation publication-type="journal"><string-name><given-names>R.</given-names> <surname>Esmaeeli</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Farhad</surname></string-name>, <article-title>Parameters estimation of generalizedMaxwell model for SBR and carbon-filled SBR using a direct high-frequency DMA measurement system</article-title>, <source>Mech. Mater.</source> <volume>146</volume>, <fpage>103369</fpage> (<year>2020</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.mechmat.2020.103369">10.1016/j.mechmat.2020.103369</ext-link>.</mixed-citation></ref>
+<ref id="R16"><label>[16]</label><mixed-citation publication-type="journal"><string-name><given-names>X.</given-names> <surname>Su</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Xu</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Yang</surname></string-name>, <article-title>Fractional creep and relaxation models of viscoelastic materials via a non-newtonian time-varying viscosity: physical interpretation</article-title>, <source>Mech. Mater.</source> <volume>140</volume>, <fpage>103222</fpage> (<year>2020</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.mechmat.2019.103222">10.1016/j.mechmat.2019.103222</ext-link>.</mixed-citation></ref>
+<ref id="R17"><label>[17]</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Cai</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>Q.</given-names> <surname>Liu</surname></string-name>, <article-title>Development and validation of fractional constitutive models for viscoelastic-plastic creep in time-dependent materials: Rapid experimental data fitting</article-title>, <source>Appl. Math. Model.</source> <volume>132</volume>, <fpage>645</fpage>&#x2013;<lpage>678</lpage> (<year>2024</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.apm.2024.05.008">10.1016/j.apm.2024.05.008</ext-link>.</mixed-citation></ref>
+<ref id="R18"><label>[18]</label><mixed-citation publication-type="journal"><string-name><given-names>L.</given-names> <surname>Sun</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Gang</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Thierry</surname></string-name>, <article-title>Numerical modeling and experimental investigations of creep behaviour of polycarbonate</article-title>, <source>Materials Research Proceedings</source>, <volume>54</volume>. doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.21741/9781644903599-201">10.21741/9781644903599-201</ext-link>.</mixed-citation></ref>
+<ref id="R19"><label>[19]</label><mixed-citation publication-type="journal"><string-name><given-names>A.</given-names> <surname>Hern&#x00E1;ndez-Jim&#x00E9;nez</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Hern&#x00E1;ndez-Santiago</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Macias-Garc&#x00ED;a</surname></string-name>, <string-name><given-names>J.</given-names> <surname>S&#x00E1;nchez-Gonz&#x00E1;lez</surname></string-name>, <article-title>Property modelling relaxation modulus in PMMA and PTFE fitting by fractional Maxwell model</article-title>, <source>Polym. Test.</source> <volume>21</volume>, <fpage>325</fpage>&#x2013;<lpage>331</lpage> (<year>2002</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/S0142-9418(01)00092-7">10.1016/S0142-9418(01)00092-7</ext-link>.</mixed-citation></ref>
+<ref id="R20"><label>[20]</label><mixed-citation publication-type="journal"><string-name><given-names>K.</given-names> <surname>Ikeda</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Kuga</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Fujikawa</surname></string-name>, <article-title>Thermal&#x2013;viscoelastic analysis of polymethyl methacrylate using a fractional differential viscoelastic model</article-title>, <source>Modern Phys. Lett. B</source> <volume>38</volume>(<issue>05</issue>), <fpage>2330004</fpage> (<year>2024</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1142/S0217984923300041">10.1142/S0217984923300041</ext-link>.</mixed-citation></ref>
+<ref id="R21"><label>[21]</label><mixed-citation publication-type="journal"><string-name><given-names>O.</given-names> <surname>Atmani</surname></string-name>, <string-name><given-names>F.</given-names> <surname>Abb&#x00E8;s</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Li</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Batkam</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Abb&#x00E8;s</surname></string-name>, <article-title>Experimental investigation and constitutive modelling of the deformation behaviour of high impact polystyrene for plug-assisted thermoforming</article-title>, <source>Mechanics &#x0026; Industry</source> <volume>21</volume>(<issue>6</issue>), <fpage>607</fpage> (<year>2020</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1051/meca/2020084">10.1051/meca/2020084</ext-link></mixed-citation></ref>
+<ref id="R22"><label>[22]</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Zafar</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Verma</surname></string-name>, <article-title>Mathematical modeling of creep and creep-recovery behavior of polymer matrix composites</article-title>, in: <source>Dynamic Mechanical and Creep-Recovery Behavior of Polymer-Based Composites</source>, <publisher-name>Elsevier</publisher-name>, <year>2024</year>, pp. <fpage>253</fpage>&#x2013;<lpage>269</lpage>. doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/B978-0-443-19009-4.00015-1">10.1016/B978-0-443-19009-4.00015-1</ext-link>.</mixed-citation></ref>
+<ref id="R23"><label>[23]</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Sheng</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Wu</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Lv</surname></string-name>, <article-title>Dynamic viscoelastic behavior of maize kernel: Application of frequency&#x2013;temperature superposition</article-title>, <source>Foods</source> <volume>13</volume>(<issue>7</issue>), <fpage>976</fpage> (<year>2024</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/foods13070976">10.3390/foods13070976</ext-link>.</mixed-citation></ref>
+<ref id="R24"><label>[24]</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Mazurchevici</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Marguta</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Nedelcu</surname></string-name>, <article-title>Characteristics of biodegradable polymers when subjected to ceramic coatings</article-title>, <source>Mechanics &#x0026; Industry</source> <volume>25</volume>, <fpage>30</fpage> (<year>2024</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1051/meca/2024025">10.1051/meca/2024025</ext-link>.</mixed-citation></ref>
+<ref id="R25"><label>[25]</label><mixed-citation publication-type="journal"><string-name><given-names>D.</given-names> <surname>Ionita</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Cristea</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Gaina</surname></string-name>, <article-title>Prediction of polyurethane behaviour via time-temperature superposition: Meanings and limitations</article-title>, <source>Polym. Test.</source> <volume>83</volume>, <fpage>106340</fpage> (<year>2020</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.polymertesting.2020.106340">10.1016/j.polymertesting.2020.106340</ext-link>.</mixed-citation></ref>
+<ref id="R26"><label>[26]</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Li</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Xiao</surname></string-name>, <article-title>Glass transition behavior of wet polymers</article-title>, <source>Materials</source> <volume>14</volume>(<issue>4</issue>), <fpage>730</fpage> (<year>2021</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/ma14040730">10.3390/ma14040730</ext-link>.</mixed-citation></ref>
+<ref id="R27"><label>[27]</label><mixed-citation publication-type="journal"><string-name><given-names>Z.M.</given-names> <surname>Pawlak</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Denisiewicz</surname></string-name>, <article-title>Identification of the fractional Zener model parameters for a viscoelastic material over a wide range of frequencies and temperatures</article-title>, <source>Materials</source> <volume>14</volume>(<issue>22</issue>), <fpage>7024</fpage> (<year>2021</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/ma14227024">10.3390/ma14227024</ext-link>.</mixed-citation></ref>
+<ref id="R28"><label>[28]</label><mixed-citation publication-type="journal"><article-title>ASTM D5024-15: Standard test method for plastics: Dynamic mechanical properties: In compression</article-title>, <publisher-name>ASTM International</publisher-name> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1520/D5024-15">10.1520/D5024-15</ext-link>.</mixed-citation></ref>
+<ref id="R29"><label>[29]</label><mixed-citation publication-type="journal"><string-name><given-names>A.</given-names> <surname>Kaboorani</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Blanchet</surname></string-name>, <article-title>Determining the linear viscoelastic region of sugar maple wood by dynamic mechanical analysis</article-title>, <source>BioResources</source> <volume>9</volume>(<issue>3</issue>), <fpage>4392</fpage>&#x2013;<lpage>4409</lpage> (<year>2019</year>). doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.15376/biores.9.3.4392-4409">10.15376/biores.9.3.4392-4409</ext-link>.</mixed-citation></ref>
+<ref id="R30"><label>[30]</label><mixed-citation publication-type="journal"><string-name><given-names>R.</given-names> <surname>Gedney</surname></string-name>, <article-title>An introduction to viscoelasticity dynamic mechanical analysis</article-title>, <source>Qual. Mag.</source> (<year>2019</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.polymertesting.2024.108402">10.1016/j.polymertesting.2024.108402</ext-link>.</mixed-citation></ref>
+<ref id="R31"><label>[31]</label><mixed-citation publication-type="journal"><string-name><given-names>A.</given-names> <surname>Bonfanti</surname></string-name>, <string-name><given-names>J. L.</given-names> <surname>Kaplan</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Charras</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Kabla</surname></string-name>, <article-title>Fractional viscoelastic models for power-law materials</article-title>, <source>Soft Matter</source> <volume>16</volume>(<issue>26</issue>), <fpage>6002</fpage>&#x2013;<lpage>6020</lpage> (<year>2020</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1039/D0SM00354A">10.1039/D0SM00354A</ext-link></mixed-citation></ref>
+<ref id="R32"><label>[32]</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Hafez</surname></string-name>, <string-name><given-names>F.</given-names> <surname>Alshowaikh</surname></string-name>, <string-name><given-names>B. W. N.</given-names> <surname>Voon</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Alkhazaleh</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Al-Faiz</surname></string-name>, <article-title>Review on recent advances in fractional differentiation and its applications</article-title>, <source>Prog. Fract. Differ. Appl.</source> <volume>11</volume>, <fpage>245</fpage>&#x2013;<lpage>261</lpage> (<year>2025</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.18576/pfda/110203">10.18576/pfda/110203</ext-link>.</mixed-citation></ref>
+<ref id="R33"><label>[33]</label><mixed-citation publication-type="journal"><string-name><given-names>Q.</given-names> <surname>Zhang</surname></string-name>, <string-name><given-names>X.</given-names> <surname>Gu</surname></string-name>, <string-name><given-names>Q.</given-names> <surname>Dong</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Liang</surname></string-name>, <article-title>Modified fractional-zener model&#x2014;numerical application in modeling the behavior of asphalt mixtures</article-title>, <source>Constr. Build. Mater.</source> <volume>388</volume>, <fpage>131690</fpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.conbuildmat.2023.131690">10.1016/j.conbuildmat.2023.131690</ext-link>.</mixed-citation></ref>
+<ref id="R34"><label>[34]</label><mixed-citation publication-type="journal"><string-name><given-names>J.</given-names> <surname>Adams</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Merrett</surname></string-name>, <article-title>Comparing different data processing methods for determining a Prony series from dynamic mechanical analyzer frequency data</article-title>, <source>Polym. Eng&#x0026;. Sci.</source> <volume>63</volume>(<issue>5</issue>), <fpage>1459</fpage>&#x2013;<lpage>1470</lpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1002/pen.26297">10.1002/pen.26297</ext-link>.</mixed-citation></ref>
+<ref id="R35"><label>[35]</label><mixed-citation publication-type="journal"><string-name><given-names>T.</given-names> <surname>Kopa&#x010D;</surname></string-name>, <article-title>Mathematical model for characterization of temperature-responsive polymers: a study on the rheological behavior of gelatin and poly (N-isopropylacrylamide)</article-title>, <source>Polym. Test.</source> <volume>133</volume>, <fpage>108402</fpage> (<year>2024</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.polymertesting.2024.108402">10.1016/j.polymertesting.2024.108402</ext-link>.</mixed-citation></ref>
+<ref id="R36"><label>[36]</label><mixed-citation publication-type="journal"><string-name><given-names>X.</given-names> <surname>Liu</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Zhu</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Lin</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Zhang</surname></string-name>, <article-title>Temperature and frequency dependence of the dynamic viscoelastic properties of silicone rubber</article-title>, <source>Polymers</source> <volume>15</volume>(<issue>14</issue>), <fpage>3005</fpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/polym15143005">10.3390/polym15143005</ext-link>.</mixed-citation></ref>
+<ref id="R37"><label>[37]</label><mixed-citation publication-type="journal"><string-name><given-names>N.</given-names> <surname>Hernandez-Fernandez</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Ossa-Lopez</surname></string-name>, <article-title>Validation of partial time-temperature superposition principle in thermorheologically complex asphalts</article-title>, <source>Constr. Build. Mater.</source> <volume>276</volume>, <fpage>122224</fpage> (<year>2021</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.conbuildmat.2020.122224">10.1016/j.conbuildmat.2020.122224</ext-link>.</mixed-citation></ref>
+<ref id="R38"><label>[38]</label><mixed-citation publication-type="journal"><string-name><given-names>L.</given-names> <surname>Kehrer</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Keursten</surname></string-name>, <string-name><given-names>V.</given-names> <surname>Hirschberg</surname></string-name>, <string-name><given-names>T.</given-names> <surname>B&#x00F6;hlke</surname></string-name>, <article-title>Dynamic mechanical analysis of PA 6 under hydrothermal influences and viscoelastic material modeling</article-title>, <source>J. Thermoplast. Compos. Mater.</source> <volume>36</volume>(<issue>11</issue>), <fpage>4630</fpage>&#x2013;<lpage>4664</lpage> (<year>2023</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1177/08927057231155864">10.1177/08927057231155864</ext-link>.</mixed-citation></ref>
+<ref id="R39"><label>[39]</label><mixed-citation publication-type="journal"><string-name><given-names>X.</given-names> <surname>Su</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Yao</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Xu</surname></string-name>, <article-title>Processing of viscoelastic data via a generalized fractional model</article-title>, <source>Int. J. Eng. Sci.</source> <volume>161</volume>, <fpage>103465</fpage> (<year>2021</year>). doi:<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.ijengsci.2021.103465">10.1016/j.ijengsci.2021.103465</ext-link>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

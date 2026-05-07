@@ -1,0 +1,1080 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:m="http://www.w3.org/1998/Math/MathML" xsi:noNamespaceSchemaLocation="thiemejournals30.xsd" open-access="no" edu-prog="no" article-type="scientific">
+<?Schema1st ?>
+<front>
+<journal-meta>
+<journal-id journal-id-type="doi">10.1055/s-00035026</journal-id>
+<journal-id journal-id-type="pmc">Appl Clin Inform</journal-id>
+<journal-id journal-id-type="publisher">Appl Clin Inform</journal-id>
+<journal-title-group>
+<journal-title>Applied Clinical Informatics</journal-title>
+</journal-title-group>
+<issn pub-type="e-issn">1869-0327</issn>
+<publisher>
+<publisher-name>Georg Thieme Verlag KG</publisher-name>
+<publisher-loc>Oswald-Hesse-Straße 50, 70469 Stuttgart, Germany</publisher-loc>!--<Entity is not converting...>-->
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1055/a-2863-4806</article-id>
+<article-id pub-id-type="manuscript">ACI-2025-09-RA-0300</article-id>
+<article-categories>
+<subj-group>
+<subject>Research Article</subject>
+</subj-group>
+</article-categories>
+<language>en</language>
+<title-group>
+<article-title>Nursing Informatics Competency and Effective Clinical Decision-Making among Nurses in Saudi Arabia</article-title>
+</title-group>
+<contrib-group>
+<contrib>
+<name>
+<surname>Alruwaili</surname><given-names>Sabreen</given-names></name>
+<xref idref="AF28634819_"/>
+</contrib>
+<contrib corresp="true"><name><surname>Alosta</surname><given-names>Mohammad</given-names><middle-name>R.</middle-name></name>
+<degrees>RN, PhD</degrees>
+<xref idref="CO28634820_28634827"/>
+<xref idref="AF28634820_"/>
+<identifier value="ORCID">0000-0003-1710-3391</identifier>
+</contrib>
+<contrib>
+<name><surname>Khalifeh</surname><given-names>Anas</given-names><middle-name>H.</middle-name></name>
+<xref idref="AF28634820_"/>
+</contrib>
+<contrib><name><surname>Albikawi</surname><given-names>Zainab</given-names></name>
+<xref idref="AF28634821_"/>
+</contrib>
+<contrib><name><surname>Othman</surname><given-names>Elham</given-names><middle-name>H.</middle-name></name>
+<xref idref="AF28634822_"/>
+</contrib>
+</contrib-group>
+<aff id="AF28634819_" display="1"><institution>Turif General Hospital, Turif, Saudi Arabia</institution>
+</aff>
+<aff id="AF28634820_" display="2"><institution rin="RIN74476">Faculty of Nursing, Zarqa University, Az-Zarqa, Jordan</institution>
+</aff>
+<aff id="AF28634821_" display="3"><institution>Faculty of Nursing, Al-Yarmouk University, Irbid, Jordan</institution>
+</aff>
+<aff id="AF28634822_" display="4"><institution rin="RIN59177">Faculty of Nursing, Applied Science Private University, Amman, Amman Governorate, Jordan</institution>
+</aff>
+<author-notes>
+<title>Correspondence</title>
+<corresp id="CO28634820_28634827">
+<fullname>Mohammad R. Alosta RN, PhD</fullname>
+<institution rin="RIN74476">Faculty of Nursing Zarqa University</institution>
+<addr-line>Zarqa Jordan, 13110, Az-Zarqa</addr-line>
+<country>Jordan</country>
+<email href="mailto:malosta@zu.edu.jo">malosta@zu.edu.jo</email>
+</corresp>
+</author-notes>
+<received>
+<date>
+<day>06</day>
+<month>11</month>
+<year>2025</year>
+</date>
+</received>
+<accepted type="revised">
+<date>
+<day>24</day>
+<month>04</month>
+<year>2026</year>
+</date>
+</accepted>
+<iconflict value="false" lang="en">
+<title>Conflict of Interest</title>
+<p>The authors declare that they have no conflict of interest.</p>
+</iconflict>
+<permissions>
+<copyright-statement>Thieme. All rights reserved.</copyright-statement>
+<copyright-year>2026</copyright-year>
+<copyright-holder>Georg Thieme Verlag KG</copyright-holder>
+</permissions>
+<abstract>
+<title>Abstract<!--AU: Please provide the Department/Section/Division for the author with initials &#x201C;S.A.&#x201D;--><!--End query--></title>
+<sec>
+<title>Objectives</title>
+<p><!--AU: Please check and confirm the affiliations for correctness.--><!--End query-->The current study examined the relationship between nursing informatics competency &#x0028;NIC&#x0029; and perceived clinical decision-making &#x0028;CDM&#x0029; skills among nurses in Saudi Arabia.</p>
+</sec>
+<sec>
+<title>Methods</title>
+<p>A cross-sectional, descriptive, and correlational design with convenience sampling was employed in the current study. A self-reported questionnaire, including demographic variables, the Nursing Informatics Competency Assessment Tool &#x0028;NICAT&#x0029;, and the Clinical Decision-Making in Nursing Scale &#x0028;CDMNS&#x0029;, was administered. Data were collected between May and July 2024 via Google Forms from registered nurses at three government hospitals in Saudi Arabia.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>A total of 160 registered nurses participated in the study. The results show that nurses in Saudi Arabia were &#x201C;proficient&#x201D; in their nursing informatics competencies, with a total scale average &#x0028;M&#x2009;&#x003D;&#x2009;110.5, SD &#x00B1;24.3&#x0029;, and a &#x201C;medium&#x201D; level of perceived CDM &#x0028;M&#x2009;&#x003D;&#x2009;148.6, SD &#x00B1;32.0&#x0029;. Moreover, a statistically significant, strong linear relationship was found between NIC and perceived levels of CDM &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;0.734, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029;. However, NIC was the sole statistically significant predictor &#x0028;&#x03B2;&#x2009;&#x003D;&#x2009;0.7, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029; of their perceived level of CDM.</p>
+</sec>
+<sec>
+<title>Conclusion</title>
+<p>The study found that higher self-reported informatics competency was associated with higher perceived CDM. The results highlight to health care stakeholders and nursing management the importance of investing in targeted informatics training and integrating nursing informatics and clinical decision support tools into clinical nursing practice. Moreover, the findings encourage researchers to explore additional factors influencing CDM through longitudinal and qualitative research methods to gain a deeper understanding of this complex process.</p>
+</sec>
+</abstract>
+<kwd-group lang="en">
+<title>Keywords</title>
+<kwd>nursing informatics</kwd>
+<kwd>competency</kwd>
+<kwd>clinical decision-making</kwd>
+<kwd>nurses</kwd>
+<kwd>Saudi Arabia</kwd>
+</kwd-group>
+<funding-group>
+<funding-statement>This research did not receive any specific grant from funding agencies in the public, commercial or not-for-profit sectors.</funding-statement>
+</funding-group>
+</article-meta>
+</front>
+<body>
+<sec1><title>Background and Significance</title>
+<p>The fundamental role of nurses as caregivers makes them indispensable assets in the health care sector, performing diverse roles such as patient care, education, promotion, and advocacy.<xref idref="JR202509ra0300-1">1</xref> Nurses frequently serve as the initial point of contact for patients and their families, guiding and supporting them during vulnerable moments.<xref idref="JR202509ra0300-2">2</xref> Within this scope, clinical decision-making &#x0028;CDM&#x0029; is a core nursing responsibility that is fundamental to enhancing patient outcomes and ensuring safety. Nurses make numerous decisions per shift, ranging from routine care to complex clinical judgments, underscoring the pivotal role of sound CDM in health care.<xref idref="JR202509ra0300-3">3</xref></p>
+<p>CDM includes tasks such as the timely administration of medication, managing changes in patient conditions, and applying patient-specific care processes.<xref idref="JR202509ra0300-4">4</xref><xref idref="JR202509ra0300-5">5</xref> Effective decision-making prevents errors, improves the quality of care, and optimizes resource utilization, whereas poor decisions can result in adverse outcomes, such as delayed treatment, medication errors, or compromised patient safety.<xref idref="JR202509ra0300-4">4</xref> Factors influencing CDM include personal attributes such as education, experience, and aptitude, as well as organizational conditions such as workload, resources, and systemic support.<xref idref="JR202509ra0300-6">6</xref><xref idref="JR202509ra0300-7">7</xref><xref idref="JR202509ra0300-8">8</xref> Evidence shows that inadequate training, time constraints, and resource constraints often hinder decision-making.<xref idref="JR202509ra0300-9">9</xref></p>
+<p>A critical determinant of CDM is nursing informatics competency &#x0028;NIC&#x0029;. Nursing informatics, an evolving specialty that applies information science and computer science to nursing, enables the collection, analysis, transformation, and application of health care data for decision-making.<xref idref="JR202509ra0300-2">2</xref><xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-8">8</xref> NIC encompasses computer, information, and informatics literacy, all of which enable nurses to effectively use large volumes of patient data, support client care decisions, and improve outcomes.<xref idref="JR202509ra0300-9">9</xref> Evidence suggests that nurses with higher informatics competency achieve better CDM outcomes. For example, Forman et al<xref idref="JR202509ra0300-2">2</xref> highlighted gaps in U.S. nursing informatics curricula, while Kleib et al<xref idref="JR202509ra0300-10">10</xref> reported that Canadian nursing students demonstrated moderate self-competence in informatics, with varying levels of readiness for digital health learning.</p>
+<p>Previous studies confirm the importance of NIC. Kaihlanen et al<xref idref="JR202509ra0300-4">4</xref> demonstrated that nurses&#x0027; informatics competency varies by clinical role and access to informatics training. Similarly, Thapa et al<xref idref="JR202509ra0300-11">11</xref> reported that higher levels of informatics competency were positively associated with greater utilization of e-health technologies among health care professionals in Saudi Arabia. Although nursing informatics education is not uniformly standardized across countries, certain similarities may exist within individual national systems. In Saudi Arabia, while core nursing curricula are guided by national accreditation standards, the depth and integration of informatics content may still vary across institutions and clinical training environments. Differences in access to digital health infrastructure, continuing professional development opportunities, and institutional emphasis on informatics competencies may contribute to variability in nurses&#x0027; preparedness. Therefore, even within a single country, variation in informatics competency is reasonable to expect.</p>
+<p>CDM is an ongoing human cognitive process that occurs in nursing practice both with and without technological support. The growing reliance on electronic health records &#x0028;EHRs&#x0029; and clinical decision support systems &#x0028;CDSSs&#x0029; underscores the importance of NIC for CDM. These systems provide evidence-based recommendations, patient-specific alerts, and decision support; however, usability problems and alert fatigue can reduce their effectiveness.<xref idref="JR202509ra0300-12">12</xref><xref idref="JR202509ra0300-13">13</xref> In this study, the focus is on technology-mediated CDM, in which nurses&#x0027; clinical judgment is supported, rather than replaced, by digital tools such as EHRs and CDSSs. Despite this, stronger informatics competency may support more effective use of such tools and may contribute to improved decision-making and patient care.<xref idref="JR202509ra0300-4">4</xref></p>
+<p>Despite its importance, both CDM and NIC remain suboptimal among nurses globally, including in Saudi Arabia. Evidence indicates limited use of CDSS due to usability challenges and inadequate analytical decision-making associated with insufficient training, particularly in critical contexts such as sepsis care.<xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-5">5</xref> These deficits in informatics and decision-making competencies may lead to increased prescription errors, delayed diagnoses, and compromised patient safety outcomes, while workload and resource limitations further contribute to stress and job dissatisfaction among nurses.<xref idref="JR202509ra0300-5">5</xref><xref idref="JR202509ra0300-6">6</xref></p>
+<p>Informatics deficits further compound these challenges, as inadequate NIC limits effective use of EHRs and CDSSs, resulting in data mismanagement and compromised care.<xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-14">14</xref> Variability and lack of standardization in informatics education across nursing programs also hinder integration of informatics into clinical practice.<xref idref="JR202509ra0300-2">2</xref><xref idref="JR202509ra0300-10">10</xref> Although previous studies in Saudi Arabia have examined informatics competency and others have addressed nurses&#x0027; decision-making skills, there remains limited research directly linking NIC to CDM within Saudi clinical settings. Addressing this gap is essential, as strengthening NIC may enhance CDM and support evidence-based practice and patient care quality.<xref idref="JR202509ra0300-14">14</xref><xref idref="JR202509ra0300-15">15</xref></p>
+<p>The significance of this study extends to multiple stakeholders. For health care providers, particularly nurses and nurse managers, the findings will highlight gaps in the use of informatics and CDM, informing targeted training to improve EHR and CDSS utilization and patient outcomes.<xref idref="JR202509ra0300-8">8</xref><xref idref="JR202509ra0300-14">14</xref> For educators and academic institutions, the study underscores the need to incorporate informatics into nursing curricula to bridge the gap between theoretical knowledge and clinical practice.<xref idref="JR202509ra0300-2">2</xref><xref idref="JR202509ra0300-10">10</xref> Policymakers and health care administrators may also use the findings to guide policies that mandate informatics training and allocate resources to Health Information Technology infrastructure, ultimately enhancing patient care quality.<xref idref="JR202509ra0300-8">8</xref><xref idref="JR202509ra0300-15">15</xref></p>
+<p>In addition, this research contributes to the academic literature on NIC and CDM, providing a foundation for future intervention studies. Health care organizations will further benefit from investing in informatics training and technology to improve processes, reduce errors, and enhance patient outcomes.<xref idref="JR202509ra0300-13">13</xref> In summary, this study addresses a key gap by examining the association between NIC and CDM among Saudi nurses, with implications for nursing education, practice, and policy.</p>
+</sec1>
+<sec1><title>Research Questions</title>
+<p>The present research sets out to examine the following questions:</p>
+<list lsttype="number">
+<listitem><p>What is the existing level of informatics competency among nurses in Saudi Arabia&#x003F;</p></listitem>
+<listitem><p>What are the perceived levels of effective CDM among nurses in Saudi Arabia&#x003F;</p></listitem>
+<listitem><p>Does a significant association exist between NIC and effective CDM among nurses in Saudi Arabia&#x003F;</p></listitem>
+<listitem><p>Which variables significantly predict CDM among nurses in Saudi Arabia&#x003F;</p></listitem>
+</list>
+</sec1>
+<sec1><title>Methods</title>
+<sec2><title>Study Design</title>
+<p>This quantitative study employed a cross-sectional, descriptive, and correlational design.</p>
+</sec2>
+<sec2><title>Settings</title>
+<p>The study was conducted across three government hospitals in the northern region of Saudi Arabia, which are the most representative of the population, with a capacity of more than 100 beds, with staffing ratios of approximately 174 nurses per 100 beds and 224 nurses per 100 physicians, according to the Saudi Ministry of Health.<xref idref="OR202509ra0300-16">16</xref></p>
+</sec2>
+<sec2><title>Population, Sampling, and Sample Size Calculation</title>
+<p>The study population comprised nurses employed in health care facilities across the Kingdom of Saudi Arabia. The accessible population comprises nurses working at three government hospitals in the northern region of the country. To be included in the study, participants must be registered nurses practicing in one of the participating hospitals at the time of data collection and have been in practice for at least 1 year to ensure adequate computer literacy for using informatics tools. Nurses who do not come directly into contact with patients and those who hold administrative positions were excluded, as the study focuses on nurses involved in direct patient care to accurately assess informaticists&#x0027; competence and CDM in practice.</p>
+<p>A convenience sampling method was utilized to identify participants from the accessible sampling population. This sampling technique is preferred for its convenience and feasibility in identifying participants within the specified settings. The required sample size was calculated using G&#x002A;Power 3.1 based on multiple linear regression. The calculation assumed a conventional power of 0.80, a statistical significance criterion &#x0028;&#x03B1;&#x0029; of 0.05, a medium effect size of 0.15, and 8 predictors &#x0028;demographic, work-related, and organizational variables&#x0029;; the minimum required sample size is 109. For cases of non-response and incomplete data, 10&#x0025; is added to the sample, resulting in 120 participants.</p>
+</sec2>
+<sec2><title>Research Instrument</title>
+<p>Data for this study were collected using measurement instruments carefully selected from the literature to align with the terminology and concepts relevant to this research. The questionnaire was structured into three sections, as described below.</p>
+<sec3><title>Sociodemographic and Work-Related Variables</title>
+<p>The demographic variables include gender, age, education level, years of experience, specialty practice area, time spent on EHRs during a shift, and receipt of informatics education.</p>
+</sec3>
+<sec3><title>The Nursing Informatics Competency Assessment Tool</title>
+<p>The Nursing Informatics Competency Assessment Tool &#x0028;NICAT&#x0029; was developed by Rahman<xref idref="OR202509ra0300-17">17</xref> to assess NIC. It comprises 30 items divided into three subscales: Computer Literacy Assessment &#x0028;10 items&#x0029;, Informatics Literacy Assessment &#x0028;13 items&#x0029;, and Informatics Management Skills Assessment &#x0028;7 items&#x0029;. Respondents rate each item on a 5-point Likert scale from 1 &#x0028;not competent&#x0029; to 5 &#x0028;expert&#x0029;. The NICAT scoring system categorizes competency levels as Novice &#x0028;1&#x2013;30&#x0029;, Advanced Beginner &#x0028;31&#x2013;59&#x0029;, Competent &#x0028;60&#x2013;89&#x0029;, Proficient &#x0028;90&#x2013;119&#x0029;, and Expert &#x0028;120&#x2013;150&#x0029;. The tool&#x0027;s scoring system involves summing the item scores within each subscale and then combining these to produce a total score. The NICAT was selected because it comprehensively evaluates the multidimensional structure of NIC, which aligns directly with the conceptual framework of this study.</p>
+<p>The NICAT has been used in subsequent empirical studies examining nurses&#x0027; informatics competency and has demonstrated strong psychometric properties. During its development, content validity was established through expert panel review, and construct validity was supported by factor analysis. The original development study reported excellent internal consistency reliability &#x0028;Cronbach&#x0027;s &#x03B1;&#x2009;&#x003D;&#x2009;0.976&#x0029;. In the current study, the NICAT also demonstrated excellent reliability, with Cronbach&#x0027;s &#x03B1; coefficients of 0.97 for the Computer Literacy subscale, 0.96 for the Informatics Literacy subscale, 0.94 for the Informatics Management Skills subscale, and 0.98 for the overall scale.</p>
+</sec3>
+<sec3><title>The Clinical Decision-Making in Nursing Scale</title>
+<p>The Clinical Decision-Making in Nursing Scale &#x0028;CDMNS&#x0029; was developed by Jenkins<xref idref="JR202509ra0300-18">18</xref> to assess nurses&#x0027; perceptions of their CDM processes. This 40-item questionnaire assesses four key dimensions of CDM: The exploration of alternatives or options, consideration of objectives and values, evaluation and reevaluation of consequences, and information seeking and unbiased assimilation of new knowledge. Each dimension comprises 10 items, with responses rated on a 5-point Likert scale ranging from 1 &#x0028;never&#x0029; to 5 &#x0028;always&#x0029;. The CDMNS total score ranges from 40 to 200, with higher scores indicating a stronger perception of effective decision-making. The reliability of the CDMNS is robust, as evidenced by Cronbach&#x0027;s &#x03B1; values of 0.94 for the total scale and similarly high values for each subscale: 0.93 for search for alternatives or options, 0.94 for canvassing of objectives and values, 0.95 for evaluation and reevaluation of consequences, and 0.94 for search for information and unbiased assimilation of new information. In the current study, the CDMNS demonstrated excellent internal consistency reliability, with a Cronbach&#x0027;s &#x03B1; of 0.98 for the total scale.</p>
+</sec3>
+</sec2>
+<sec2><title>Ethical Considerations</title>
+<p>Approval to conduct the study was secured from the Institutional Review Board &#x0028;IRB&#x0029; Committee of the Faculty of Nursing at Zarqa University. Another IRB approval was obtained from the MOH and each selected hospital. Participants received comprehensive information regarding the study&#x0027;s purpose, procedures, confidentiality measures, potential risks, and anticipated benefits. Completion of the electronic survey was taken as an indication of informed consent. Participation was entirely voluntary, and participants were informed of their right to withdraw from the study at any time without any consequences. Participants&#x0027; identities, including their names, will not be disclosed, and all participants entering the study were assigned codes. Data were stored in a secure, lockable cabinet and were accessible only to the researchers. Furthermore, the study tools were used after obtaining the original author&#x0027;s<!--AU: Please provide the author&#x0027;s name initials for &#x201C;original author&#x0027;s&#x201D; mentioned here, for enhanced clarity.--><!--End query--> approval.</p>
+</sec2>
+<sec2><title>Data Collection</title>
+<p>After obtaining the necessary approvals, the author<!--AU: Please provide the author&#x0027;s name initials for &#x201C;author&#x201D; mentioned here, for enhanced clarity.--><!--End query--> met with the nursing director at each hospital to outline the study&#x0027;s objectives, methods, and data collection procedures. Following this, all hospital departments were visited to obtain permission from the head nurses to recruit their staff for the study. Data collection was conducted between May and July 2024 through an online self-administered questionnaire via Google Forms. The nurse managers shared the link to the data collection kit, which includes the cover letter and questionnaire, through WhatsApp groups and email with all relevant hospital departments.</p>
+</sec2>
+<sec2><title>Data Management and Analysis</title>
+<p>Data analysis was performed using IBM SPSS Statistics Version 26. During data cleaning, the collected data were checked for any missing, inconsistent, or out-of-range values, and methods for handling such cases were determined and implemented. Descriptive statistics, including measures of central tendency and variability such as means, standard deviations, frequencies, and percentages, were used to summarize demographic, work-related, and organizational variables. Pearson correlation analysis was employed to examine the relationship between NIC and CDM, as well as between other variables. Subsequently, a multiple linear regression analysis was conducted to examine predictors of CDM. Demographic and professional variables were entered as control variables to account for potential confounding effects, followed by NIC to assess its independent predictive contribution. A significance level of 0.05 was used.</p>
+</sec2>
+</sec1>
+<sec1><title>Results</title>
+<sec2><title>Characteristics of the Study Participants</title>
+<p><xref idref="TB202509ra0300-1">Table 1</xref> presents the sociodemographic characteristics of the study participants. The ages of the nurses ranged from 25 to 52 years &#x0028;mean&#x2009;&#x003D;&#x2009;35.3, SD &#x00B1;5.4&#x0029;, with an average of 12 years of nursing experience &#x0028;M&#x2009;&#x003D;&#x2009;12, SD &#x00B1;5.2&#x0029;, ranging from 2 to 16 years. Out of the 160 participants, <i>n</i>&#x2009;&#x003D;&#x2009;74 &#x0028;46.3&#x0025;&#x0029; were males, and <i>n</i>&#x2009;&#x003D;&#x2009;116 &#x0028;72.5&#x0025;&#x0029; had an undergraduate degree in nursing. The participants were from different units and wards at the hospitals; <i>n</i>&#x2009;&#x003D;&#x2009;39 &#x0028;24.4&#x0025;&#x0029; participants were from the medical ward, <i>n</i>&#x2009;&#x003D;&#x2009;31 &#x0028;19.4&#x0025;&#x0029; were from surgical wards, <i>n</i>&#x2009;&#x003D;&#x2009;27 &#x0028;16.9&#x0025;&#x0029; were from critical care units, <i>n</i>&#x2009;&#x003D;&#x2009;11 &#x0028;6.9&#x0025;&#x0029; were from pediatrics wards, <i>n</i>&#x2009;&#x003D;&#x2009;8 &#x0028;5&#x0025;&#x0029; were from the obstetrics and gynecology wards, and <i>n</i>&#x2009;&#x003D;&#x2009;13 &#x0028;8.1&#x0025;&#x0029; nurses were from the dialysis unit. Regarding participants&#x0027; education or training in informatics, <i>n</i>&#x2009;&#x003D;&#x2009;88 &#x0028;55&#x0025;&#x0029; had a health informatics course or training. Moreover, the nurses reported the average time spent on the EHR system &#x0028;M&#x2009;&#x003D;&#x2009;2.1, SD &#x00B1;0.67&#x0029; per an 8-hour shift.</p>
+<table-wrap-group>
+<table id="TB202509ra0300-1" rules="all"><label>Table 1</label><caption><title>Participants&#x0027; demographic and professional characteristics and NICAT/CDMNS scores &#x0028;<i>N</i>&#x2009;&#x003D;&#x2009;160&#x0029;</title>
+</caption>
+<colgroup align="left" span="5">
+<col align="left" width="42.86%" />
+<col align="left" width="12.86%" />
+<col align="left" width="13.2%" />
+<col align="left" width="15.62%" />
+<col align="left" width="15.48%" />
+</colgroup>
+<thead>
+<tr>
+<th valign="bottom" align="left"><p>Variable</p></th>
+<th valign="bottom" align="left"><p><i>n</i> &#x0028;&#x0025;&#x0029;</p></th>
+<th valign="bottom" align="left"><p>M &#x0028;SD&#x0029;</p></th>
+<th valign="bottom" align="left"><p>NICAT, M &#x0028;SD&#x0029;</p></th>
+<th valign="bottom" align="left"><p>CDMNS, M &#x0028;SD&#x0029;</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td valign="top" align="left"><p>Age</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>35.3 &#x0028;5.4&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Nursing experience &#x0028;y&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>12.0 &#x0028;5.2&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Time spent on EHRs per shift</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>2.1 &#x0028;0.5&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Gender</p>
+<p>&#x2003;Male</p>
+<p>&#x2003;&#x2003;</p>
+<p>&#x2003;&#x2003;Female</p></td>
+<td valign="top" align="left"><p>74 &#x0028;46.2&#x0029;</p>
+<p>86 &#x0028;53.8&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>114.6 &#x0028;22.6&#x0029;</p>
+<p>107.1 &#x0028;25.3&#x0029;</p></td>
+<td valign="top" align="left"><p>150.2 &#x0028;30.8&#x0029;</p>
+<p>147.2 &#x0028;32.9&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Education level</p>
+<p>&#x2003;&#x2003;Undergraduate degree</p>
+<p>&#x2003;&#x2003;</p>
+<p>&#x2003;&#x2003;Graduate degree</p></td>
+<td valign="top" align="left"><p>116 &#x0028;72.5&#x0029;</p>
+<p>44 &#x0028;27.5&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>115.3 &#x0028;23.9&#x0029;</p>
+<p>98.0 &#x0028;20.9&#x0029;</p></td>
+<td valign="top" align="left"><p>147.5 &#x0028;31.4&#x0029;</p>
+<p>151.6 &#x0028;30.7&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Department of work</p>
+<p>&#x2003;&#x2003;Medical</p>
+<p>&#x2003;&#x2003;Surgical</p>
+<p>&#x2003;&#x2003;Critical care</p>
+<p>&#x2003;&#x2003;Pediatrics ward</p>
+<p>&#x2003;&#x2003;Emergency room</p>
+<p>&#x2003;&#x2003;Obstetrics and Gynecology</p>
+<p>&#x2003;&#x2003;Dialysis</p></td>
+<td valign="top" align="left"><p>39 &#x0028;24.4&#x0029;</p>
+<p>31 &#x0028;19.4&#x0029;</p>
+<p>27 &#x0028;16.9&#x0029;</p>
+<p>11 &#x0028;6.9&#x0029;</p>
+<p>31 &#x0028;19.4&#x0029;</p>
+<p>8 &#x0028;5.0&#x0029;</p>
+<p>13 &#x0028;8.1&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>104.4 &#x0028;21.9</p>
+<p>120.0 &#x0028;27.9&#x0029;</p>
+<p>109.9 &#x0028;27.8&#x0029;</p>
+<p>111.8 &#x0028;21.2&#x0029;</p>
+<p>112.9 &#x0028;21.3&#x0029;</p>
+<p>114.5 &#x0028;13.1&#x0029;</p>
+<p>100.5 &#x0028;24.6&#x0029;</p></td>
+<td valign="top" align="left"><p>144.8 &#x0028;29.5&#x0029;</p>
+<p>156.8 &#x0028;37.8&#x0029;</p>
+<p>146.6 &#x0028;37.8&#x0029;</p>
+<p>147.3 &#x0028;22.8&#x0029;</p>
+<p>151.2 &#x0028;30.1&#x0029;</p>
+<p>161.0 &#x0028;24.9&#x0029;</p>
+<p>138.2 &#x0028;36.2&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Received informatics education</p>
+<p>&#x2003;&#x2003;Yes</p>
+<p>&#x2003;&#x2003;</p>
+<p>&#x2003;&#x2003;No</p></td>
+<td valign="top" align="left"><p>88 &#x0028;55.0&#x0029;</p>
+<p>72 &#x0028;45.0&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>111.7 &#x0028;24.4&#x0029;</p>
+<p>109.2 &#x0028;24.3&#x0029;</p></td>
+<td valign="top" align="left"><p>147.9 &#x0028;34.7&#x0029;</p>
+<p>149.4 &#x0028;28.7&#x0029;</p></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn-group>
+<fn id="FN202509ra0300-1"><p>Abbreviations: CDMNS, Clinical Decision-Making in Nursing Scale; EHR, electronic health record; NICAT, Nursing Informatics Competency Assessment Tool; SD, standard deviation.</p></fn>
+</fn-group>
+</table-wrap-foot>
+</table-wrap-group>
+</sec2>
+<sec2><title>Description of the Main Study Variables</title>
+<p>Descriptive statistics of total scores, standard deviations, minimum scores, and maximum scores for the main study variables are presented in <xref idref="TB202509ra0300-2">Table 2</xref>. For research question 1, the NICAT total score ranged from 51 to 150, with a mean &#x0028;M&#x2009;&#x003D;&#x2009;110.5, SD&#x2009;&#x003D;&#x2009;24.3&#x0029;, indicating a self-reported &#x201C;proficient&#x201D; level of informatics competency among participating nurses &#x0028;see <xref idref="SM202509ra0300-1">Appendix A</xref> [available in the online version only]&#x0029;. For research question 2, the CDMNS total scale average was &#x0028;M&#x2009;&#x003D;&#x2009;148.6, SD &#x00B1;32.0&#x0029; out of a maximum scale score of 200, indicating a perception of &#x201C;medium&#x201D; levels of effective decision-making among participating nurses &#x0028;see <xref idref="SM202509ra0300-1">Appendix B</xref> [available in the online version only]&#x0029;. According to Canova et al,<xref idref="JR202509ra0300-19">19</xref> CDMNS scores are categorized as low &#x0028;40&#x2013;130&#x0029;, medium &#x0028;131&#x2013;160&#x0029;, and high &#x0028;161&#x2013;200&#x0029;.</p>
+<table-wrap-group>
+<table id="TB202509ra0300-2" rules="all"><label>Table 2</label><caption><title>Description of the main study variables</title>
+</caption>
+<colgroup align="left" span="4">
+<col align="left" width="121.5pt" />
+<col align="left" width="90.9pt" />
+<col align="left" width="106.3pt" />
+<col align="left" width="116.75pt" />
+</colgroup>
+<thead>
+<tr>
+<th valign="bottom" align="left"><p>Variable</p></th>
+<th valign="bottom" align="left"><p>Minimum score</p></th>
+<th valign="bottom" align="left"><p>Maximum score</p></th>
+<th valign="bottom" align="left"><p>M &#x0028;SD&#x0029;</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td valign="top" align="left"><p>NICAT</p></td>
+<td valign="top" align="left"><p>51</p></td>
+<td valign="top" align="left"><p>150</p></td>
+<td valign="top" align="left"><p>110.5 &#x0028;24.3&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>&#x2003;CLA</p></td>
+<td valign="top" align="left"><p>10</p></td>
+<td valign="top" align="left"><p>50</p></td>
+<td valign="top" align="left"><p>36.6 &#x0028;8.9&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>&#x2003;ILA</p></td>
+<td valign="top" align="left"><p>13</p></td>
+<td valign="top" align="left"><p>65</p></td>
+<td valign="top" align="left"><p>48.0 &#x0028;10.8&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>&#x2003;IMSA</p></td>
+<td valign="top" align="left"><p>11</p></td>
+<td valign="top" align="left"><p>35</p></td>
+<td valign="top" align="left"><p>25.9 &#x0028;5.9&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Total CDMNS</p></td>
+<td valign="top" align="left"><p>65</p></td>
+<td valign="top" align="left"><p>200</p></td>
+<td valign="top" align="left"><p>148.6 &#x0028;32.0&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>&#x2003;Clinical Decision-Making in Nursing</p></td>
+<td valign="top" align="left"><p>51</p></td>
+<td valign="top" align="left"><p>160</p></td>
+<td valign="top" align="left"><p>118.67 &#x0028;26.15&#x0029;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>&#x2003;Clinical Decision-Making and Performance</p></td>
+<td valign="top" align="left"><p>8</p></td>
+<td valign="top" align="left"><p>35</p></td>
+<td valign="top" align="left"><p>25.99 &#x0028;6.07&#x0029;</p></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn-group>
+<fn id="FN202509ra0300-2"><p>Abbreviations: CDMNS, Clinical Decision-Making in Nursing Scale; CLA, Computer Literacy Assessment; ILA, Informatics Literacy Assessment; IMSA, Informatics Management Skills Assessment; NICAT, Nursing Informatics Competency Assessment Tool; SD, standard deviation.</p></fn>
+</fn-group>
+</table-wrap-foot>
+</table-wrap-group>
+</sec2>
+<sec2><title>Correlation of the Main Study Variables</title>
+<p>For question 3, Pearson&#x0027;s correlation was used to examine the relationship between NIC and perceived CDM levels. The analysis indicated a statistically significant and strong linear relationship between NIC and perceived levels of CDM among the nurses who participated in the study, <i>r</i>&#x0028;160&#x0029;&#x2009;&#x003D;&#x2009;0.734, <i>p</i>&#x2009;&#x003C;&#x2009;0.001. Further analysis of the NICAT subscales revealed significant positive correlations with CDM. Informatics literacy showed the strongest association &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;0.72, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029;, followed by information management &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;0.69, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029; and computer literacy &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;0.68, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029;. Further details are shown in <xref idref="TB202509ra0300-3">Table 3</xref>.</p>
+<table-wrap-group>
+<table id="TB202509ra0300-3" rules="all"><label>Table 3</label><caption><title>Correlations between total NICAT score, NICAT subscales, and clinical decision-making</title>
+</caption>
+<colgroup align="left" span="6">
+<col align="left" width="21.5%" />
+<col align="left" width="16.6%" />
+<col align="left" width="16.54%" />
+<col align="left" width="16.54%" />
+<col align="left" width="16.54%" />
+<col align="left" width="12.26%" />
+</colgroup>
+<thead>
+<tr>
+<th valign="bottom" align="left"><p>Variables</p></th>
+<th valign="bottom" align="left"><p>1</p></th>
+<th valign="bottom" align="left"><p>2</p></th>
+<th valign="bottom" align="left"><p>3</p></th>
+<th valign="bottom" align="left"><p>4</p></th>
+<th valign="bottom" align="left"><p>5</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td valign="top" align="left"><p>1. Computer Literacy &#x0028;NICAT&#x0029;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>2. Informatics Literacy &#x0028;NICAT&#x0029;</p></td>
+<td valign="top" align="left"><p>0.88<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>3. Information Management &#x0028;NICAT&#x0029;</p></td>
+<td valign="top" align="left"><p>0.78<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>0.85<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>4. Total NICAT score</p></td>
+<td valign="top" align="left"><p>0.95<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>0.97<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>0.91<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>5. Total CDMNS</p></td>
+<td valign="top" align="left"><p>0.68<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>0.72<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>0.69<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>0.73<xref idref="FN202509ra0300-4">a</xref></p></td>
+<td valign="top" align="left"><p>&#x2013;</p></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn-group>
+<fn id="FN202509ra0300-3"><p>Abbreviations: CDMNS, Clinical Decision-Making in Nursing Scale; NICAT, Nursing Informatics Competency Assessment Tool.</p></fn>
+<fn id="FN202509ra0300-4" display="a"><p>Correlation is significant at the 0.01 level &#x0028;two-tailed&#x0029;.</p></fn>
+</fn-group>
+</table-wrap-foot>
+</table-wrap-group>
+</sec2>
+<sec2><title>Predictors of Clinical Decision-Making</title>
+<p>For research question 4, the correlates of CDM among demographic variables need to be examined and statistically tested before running a regression analysis. Descriptive statistics for NICAT and CDMNS scores across demographic and professional characteristics are presented in <xref idref="TB202509ra0300-1">Table 1</xref>. Pearson correlation was used to test the association between age, years of experience, and time spent on the EHRs. The results indicate that there is no statistically significant relationship between participants&#x0027; CDM and their age &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;&#x2212;&#x2009;0.134, <i>p</i>&#x2009;&#x003D;&#x2009;0.09&#x0029;, years of experience &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;&#x2212;&#x2009;0.041, <i>p</i>&#x2009;&#x003D;&#x2009;0.61&#x0029;, or time spent on the EHR system &#x0028;<i>r</i>&#x2009;&#x003D;&#x2009;&#x2212;&#x2009;0.073, <i>p</i>&#x2009;&#x003D;&#x2009;0.36&#x0029;.</p>
+<p>To test differences between groups based on gender, education level, and receipt of informatics education in their CDM skills, an independent-samples <i>t</i>-test was used. The results show a statistically significant difference &#x0028;<i>t</i>&#x2009;&#x003D;&#x2009;4.44, df&#x2009;&#x003D;&#x2009;158, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029; in CDM skills between nurses who received informatics education and those who did not. On the other hand, there was no statistically significant difference in CDM skills between male and female nurses &#x0028;<i>t</i>&#x2009;&#x003D;&#x2009;1.9, df&#x2009;&#x003D;&#x2009;158, <i>p</i>&#x2009;&#x003D;&#x2009;0.057&#x0029;, nor was there a difference between nurses with undergraduate versus graduate education &#x0028;<i>t</i>&#x2009;&#x003D;&#x2009;&#x2212;&#x2009;0.3, df&#x2009;&#x003D;&#x2009;158, <i>p</i>&#x2009;&#x003D;&#x2009;0.764&#x0029;. In addition, one-way analysis of variance &#x0028;ANOVA&#x0029; indicated no statistically significant differences in CDM based on department of work &#x0028;<i>F</i>[6, 153]&#x2009;&#x003D;&#x2009;0.894, <i>p</i>&#x2009;&#x003D;&#x2009;0.50&#x0029;.</p>
+<p>In the multiple linear regression analysis, all demographic and professional variables, along with NIC, were entered simultaneously to control for their potential effects on CDM. The results revealed a statistically significant model &#x0028;<i>F</i>[7, 152]&#x2009;&#x003D;&#x2009;27.37, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029; with an adjusted <i>R</i><sup>2</sup> of 0.54. The analysis reveals that NIC &#x0028;&#x03B2;&#x2009;&#x003D;&#x2009;0.7, <i>p</i>&#x2009;&#x003C;&#x2009;0.001&#x0029; was the only statistically significant predictor of perceived CDM, whereas the remaining variables were not statistically significant in the multivariate model. Further details are shown in <xref idref="TB202509ra0300-4">Table 4</xref>.</p>
+<table-wrap-group>
+<table id="TB202509ra0300-4" rules="all"><label>Table 4</label><caption><title>Multiple linear regression analysis for variables predicting clinical decision-making</title>
+</caption>
+<colgroup align="left" span="6">
+<col align="left" width="48.34%" />
+<col align="left" width="10.84%" />
+<col align="left" width="10.14%" />
+<col align="left" width="10.66%" />
+<col align="left" width="10.14%" />
+<col align="left" width="9.86%" />
+</colgroup>
+<thead>
+<tr>
+<th valign="bottom" align="left"><p>Variable</p></th>
+<th valign="bottom" align="left"><p>B</p></th>
+<th valign="bottom" align="left"><p>SE</p></th>
+<th valign="bottom" align="left"><p><i>&#x03B2;</i></p></th>
+<th valign="bottom" align="left"><p><i>t</i></p></th>
+<th valign="bottom" align="left"><p><i>p</i>-Value</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td valign="top" align="left"><p>&#x0028;Constant&#x0029;</p></td>
+<td valign="top" align="left"><p>55.964</p></td>
+<td valign="top" align="left"><p>23.035</p></td>
+<td valign="top" align="left"></td>
+<td valign="top" align="left"><p>2.430</p></td>
+<td valign="top" align="left"><p>0.016</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Education level</p></td>
+<td valign="top" align="left"><p>&#x2212;6.398</p></td>
+<td valign="top" align="left"><p>3.366</p></td>
+<td valign="top" align="left"><p>&#x2212;0.111</p></td>
+<td valign="top" align="left"><p>&#x2212;1.901</p></td>
+<td valign="top" align="left"><p>0.059</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>NIC</p></td>
+<td valign="top" align="left"><p>0.922</p></td>
+<td valign="top" align="left"><p>0.079</p></td>
+<td valign="top" align="left"><p>0.700</p></td>
+<td valign="top" align="left"><p>11.746</p></td>
+<td valign="top" align="left"><p>0.000</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Age</p></td>
+<td valign="top" align="left"><p>&#x2212;3.267</p></td>
+<td valign="top" align="left"><p>3.727</p></td>
+<td valign="top" align="left"><p>&#x2212;0.051</p></td>
+<td valign="top" align="left"><p>&#x2212;0.877</p></td>
+<td valign="top" align="left"><p>0.382</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Gender</p></td>
+<td valign="top" align="left"><p>&#x2212;0.284</p></td>
+<td valign="top" align="left"><p>0.522</p></td>
+<td valign="top" align="left"><p>&#x2212;0.048</p></td>
+<td valign="top" align="left"><p>&#x2212;0.545</p></td>
+<td valign="top" align="left"><p>0.587</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Total years of experience</p></td>
+<td valign="top" align="left"><p>0.487</p></td>
+<td valign="top" align="left"><p>0.526</p></td>
+<td valign="top" align="left"><p>0.078</p></td>
+<td valign="top" align="left"><p>0.925</p></td>
+<td valign="top" align="left"><p>0.356</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Time spent on EHRs during a shift</p></td>
+<td valign="top" align="left"><p>1.839</p></td>
+<td valign="top" align="left"><p>2.662</p></td>
+<td valign="top" align="left"><p>0.038</p></td>
+<td valign="top" align="left"><p>0.691</p></td>
+<td valign="top" align="left"><p>0.491</p></td>
+</tr>
+<tr>
+<td valign="top" align="left"><p>Receiving prior education about Informatics</p></td>
+<td valign="top" align="left"><p>3.175</p></td>
+<td valign="top" align="left"><p>3.624</p></td>
+<td valign="top" align="left"><p>0.049</p></td>
+<td valign="top" align="left"><p>0.876</p></td>
+<td valign="top" align="left"><p>0.382</p></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn-group>
+<fn id="FN202509ra0300-5"><p>Abbreviations: EHR, electronic health record; NIC, nursing informatics competency.</p></fn>
+<fn id="FN202509ra0300-6"><p>Note: <i>R</i><sup>2&#x2009;</sup>&#x003D;&#x2009;0.55, adjusted <i>R</i><sup>2&#x2009;</sup>&#x003D;&#x2009;0.54.</p></fn>
+</fn-group>
+</table-wrap-foot>
+</table-wrap-group>
+</sec2>
+</sec1>
+<sec1><title>Discussion</title>
+<sec2><title>Levels of Nursing Informatics Competency</title>
+<p>The findings of this study revealed that the participating nurses reported a &#x201C;proficient&#x201D; level of NIC. This contrasts with earlier work by Al-Qudah et al,<xref idref="JR202509ra0300-20">20</xref> who highlighted that adoption of nursing informatics in the Middle East has lagged behind other regions and is characterized by disparities in training and infrastructure, which may contribute to variability in informatics competencies. The higher level of proficiency observed in this study compared with some previous studies may reflect differences in study settings, sample characteristics, or contextual factors, including variations in access to technology, training opportunities, and institutional support. Additionally, informatics is increasingly embedded in undergraduate curricula, which may contribute to differences in reported competency levels across studies.<xref idref="JR202509ra0300-21">21</xref></p>
+<p>However, these results differ from those of Batran et al<xref idref="JR202509ra0300-22">22</xref> in Palestine, where nurses exhibited low informatics competency, highlighting a continuing need for targeted educational interventions. Nursing informatics, as a developing specialty integrating computer and information sciences into clinical practice, remains crucial for enhancing decision-making and patient care.<xref idref="JR202509ra0300-2">2</xref><xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-8">8</xref><xref idref="JR202509ra0300-9">9</xref> International evidence confirms similar challenges: Foramen et al<xref idref="JR202509ra0300-2">2</xref> identified gaps in U.S. curricula, and Kleib et al<xref idref="JR202509ra0300-10">10</xref> found Canadian nurses reported only moderate competency. Recent systematic evidence also highlights variability in the measurement properties of instruments assessing digital competence in nursing, underscoring the importance of using psychometrically robust tools when evaluating informatics competence across settings.<xref idref="JR202509ra0300-23">23</xref> In this study, proficiency was reported despite only 55&#x0025; of participants having received formal informatics education, suggesting that additional contributions may have come from continuing education and practice within technology-rich environments. Nevertheless, sustained educational and training efforts remain essential.</p>
+</sec2>
+<sec2><title>Correlates of Clinical Decision-Making</title>
+<p>The study also found that nurses reported &#x201C;medium&#x201D; levels of CDM. Such conservative levels may negatively affect care quality, as inadequate decision-making is linked to misdiagnosis, mistreatment, and reduced patient safety.<xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-5">5</xref> Batran et al<xref idref="JR202509ra0300-22">22</xref> reported even lower CDM levels among Palestinian nurses, while other research highlights professional consequences such as job stress and reduced satisfaction.<xref idref="JR202509ra0300-6">6</xref> Global evidence similarly points to challenges in optimizing CDM. Nibbelink et al<xref idref="JR202509ra0300-3">3</xref> noted that expert nurses underutilize CDSS due to usability barriers, and Rababa et al<xref idref="JR202509ra0300-5">5</xref> found Jordanian nurses demonstrated suboptimal CDM in sepsis care due to insufficient training. These findings suggest the need to strengthen both informatics and CDM competencies.</p>
+<p>Importantly, this study established a strong, statistically significant association between NIC and CDM, identifying informatics competency as the primary predictor of perceived decision-making levels after controlling for demographic characteristics. This aligns with prior evidence<xref idref="JR202509ra0300-2">2</xref><xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-8">8</xref><xref idref="JR202509ra0300-20">20</xref><xref idref="JR202509ra0300-22">22</xref> suggesting that informatics tools support data management and interpretation, thereby enhancing clinical insight and decision-making. Similar to the current findings, Batran et al<xref idref="JR202509ra0300-22">22</xref> and Al-Qudah et al<xref idref="JR202509ra0300-20">20</xref> reported that informatics competency significantly predicted CDM among nurses.</p>
+<p>Further analysis of the NICAT subscales showed that informatics literacy had the strongest correlation with CDM, followed by information management and computer literacy. This suggests that competencies in interpreting and critically evaluating digital health information may contribute more to clinical judgment than basic technical skills. These findings are consistent with recent evidence suggesting that advanced informatics competencies are more strongly associated with clinical reasoning and effective use of health information systems than foundational computer literacy skills.<xref idref="JR202509ra0300-8">8</xref><xref idref="JR202509ra0300-14">14</xref> Strengthening higher-level informatics competencies may therefore contribute to improved perceived CDM and potentially support patient outcomes.</p>
+<p>The results support broader calls for investment in informatics education and the effective utilization of health information technologies, including EHRs and CDSSs.<xref idref="JR202509ra0300-3">3</xref><xref idref="JR202509ra0300-12">12</xref><xref idref="JR202509ra0300-13">13</xref> While the regression analysis in this study found that education level was not a significant predictor, the broader literature suggests that higher education is positively associated with CDM, job satisfaction, and reduced stress among nurses.<xref idref="JR202509ra0300-6">6</xref><xref idref="JR202509ra0300-7">7</xref><xref idref="JR202509ra0300-9">9</xref> Continued support for both formal education and informatics competency development is therefore vital for advancing nursing practice and patient outcomes.</p>
+</sec2>
+<sec2><title>Study Implications</title>
+<sec3><title>Implications for Nursing Administration</title>
+<p>Leaders have a strategic role in fostering informatics competency by supporting continuous professional development, integrating competency assessments into performance appraisals, and engaging staff in selecting and implementing digital tools. Creating a culture that values innovation and evidence-based decision-making can enhance both system usability and the quality of patient care.</p>
+</sec3>
+<sec3><title>Implications for Nursing Education</title>
+<p>Curricula must evolve to integrate informatics across undergraduate, postgraduate, and professional development programs. Rather than being taught in isolation, informatics should be embedded within clinical courses and supported through simulation, EHR platforms, and case-based learning. Recent evidence highlights a range of effective teaching strategies for developing informatics competencies in nursing education, including experiential learning, digital simulations, and structured competency-based frameworks, reinforcing the need for systematic curricular integration.<xref idref="JR202509ra0300-24">24</xref> Educators themselves require adequate preparation to deliver consistent and relevant informatics training.</p>
+</sec3>
+<sec3><title>Implications for Nursing Practice</title>
+<p>The results underscore the need to integrate informatics skills into routine clinical care. As EHRs and CDSSs become increasingly central to health care, nurses must be proficient in their use to enhance the accuracy, timeliness, and appropriateness of clinical decisions. Structured training, mentorship, and ongoing evaluations are essential to sustain informatics proficiency and ensure that technology supports rather than hinders clinical judgment.</p>
+</sec3>
+<sec3><title>Implications for Policymakers</title>
+<p>National standards and guidelines on nursing informatics competencies are essential. Regulatory bodies should consider mandating periodic assessments as part of licensure and continuing education requirements. Investments in health information systems must be coupled with workforce training, with a particular focus on ensuring equitable access across all health care settings. Collaboration among health, education, and technology sectors is crucial to align national goals with informatics readiness and promote data-driven, high-quality nursing care.</p>
+</sec3>
+<sec3><title>Implications for Future Research</title>
+<p>Future research should incorporate objective measures of CDM alongside self-reported assessments to enhance the rigor of findings. Objective evaluation methods, such as simulation-based assessments, may provide a more comprehensive understanding of nurses&#x0027; decision-making abilities and reduce the potential influence of demographic or cultural factors.</p>
+</sec3>
+</sec2>
+<sec2><title>Strengths, Limitations, and Integrated Recommendations</title>
+<p>The study has strengths in investigating the relationship between two main variables with clear clinical implications for nurses, using an appropriate design to achieve this within a reasonable time frame, and reaching out to 160 nurses across different health care sites. Other strengths include the use of valid and reliable data collection tools, which enhance the study&#x0027;s rigor. Based on these strengths, regular assessment of nurses&#x0027; informatics competency levels is recommended due to its importance in the health care industry. In addition, continuing education in nursing informatics is recommended to enhance nurses&#x0027; competency levels, which may subsequently improve CDM skills and nursing care outcomes.</p>
+<p>On the other hand, a descriptive, cross-sectional design has limitations for establishing causality between NIC and CDM. To address this limitation, larger-scale, longitudinal studies are strongly recommended to further investigate the correlates of the conservative &#x201C;medium&#x201D; levels of CDM skills among nurses in Saudi Arabia. The use of self-report data collection may introduce bias into the results, as participants may overestimate or underestimate their abilities. Accordingly, qualitative design studies are recommended to explore additional correlates of CDM and to provide deeper insight into nurses&#x0027; experiences and perceptions.</p>
+<p>Another limitation is the potential for selection bias, as convenience sampling from a limited geographical area may affect the generalizability of the findings. Future studies are therefore recommended to include nurses from wider geographical areas and different health care settings. Finally, although the study focused on individual nurses&#x0027; informatics competency, organizational and technological factors were not examined. In light of this limitation, the study results, supported by the literature, suggest that health care stakeholders should invest in nursing informatics tools and resources, such as EHRs and CDSSs, to further enhance nurses&#x0027; CDM skills.</p>
+</sec2>
+</sec1>
+<sec1><title>Conclusion</title>
+<p>The study&#x0027;s findings underscore the crucial role of NIC in enhancing CDM among nurses. Nurses with higher informatics proficiency demonstrated higher perceived levels of CDM, emphasizing the importance of targeted training and greater integration of informatics tools into clinical practice. Addressing regional disparities through context-specific training programs is essential to ensure equitable competency development. Given that decision-making underpins all nursing roles, enhancing informatics skills may improve care quality and patient outcomes. These findings offer a foundation for future research and interventions that aim to advance informatics education and support evidence-based nursing practice.</p>
+<boxed-text content-type="backinfo">
+<p><b>Clinical Relevance Statement</b></p>
+<p>This study highlights the critical role of NIC in enhancing CDM among nurses. As health care systems increasingly rely on digital technologies such as EHRs and CDSSs, nurses with higher informatics proficiency are better equipped to make timely, accurate, and evidence-based clinical decisions. Strengthening informatics education and training can therefore improve decision-making quality, promote patient safety, and optimize clinical outcomes in modern health care environments.</p>
+</boxed-text>
+<boxed-text content-type="backinfo">
+<p><b>Multiple Choice Questions</b></p>
+<list lsttype="number">
+<listitem><p>Which of the following statements best reflects the main finding of this study&#x003F;</p>
+<list lsttype="letter">
+<listitem><p>Nursing informatics competency had no relationship with clinical decision-making among nurses.</p></listitem>
+<listitem><p>Nursing informatics competency was the strongest predictor of nurses&#x0027; clinical decision-making skills.</p></listitem>
+<listitem><p>Education level was the most significant predictor of decision-making skills.</p></listitem>
+<listitem><p>There was a negative correlation between informatics competency and decision-making skills.</p></listitem>
+</list><p><b>Correct Answer</b>: The correct answer is option b. The study found that nursing informatics competency was the strongest predictor of nurses&#x0027; clinical decision-making skills. This indicates that higher levels of informatics competency among nurses significantly enhance their ability to make accurate, evidence-based clinical decisions, underscoring the vital role of informatics knowledge in modern nursing practice.</p></listitem>
+<listitem><p>According to the study, what is the most important implication for nursing education&#x003F;</p>
+<list lsttype="letter">
+<listitem><p>Integrating informatics training into nursing curricula to enhance decision-making competency.</p></listitem>
+<listitem><p>Reducing the use of electronic health records to prevent data fatigue.</p></listitem>
+<listitem><p>Prioritizing administrative skills over informatics competencies.</p></listitem>
+<listitem><p>Limiting the use of clinical decision support systems to expert nurses only.</p></listitem>
+</list><p><b>Correct Answer</b>: The correct answer is option a. The study emphasizes that integrating informatics training into nursing education is essential to strengthening nurses&#x0027; decision-making competencies. Enhancing informatics skills through formal education and training can better prepare nurses to use technology effectively in clinical settings, leading to improved patient outcomes and safer care practices.</p></listitem>
+<listitem><p>Which factor was identified as a significant predictor of clinical decision-making among nurses in this study&#x003F;</p>
+<list lsttype="letter">
+<listitem><p>Years of nursing experience.</p></listitem>
+<listitem><p>Education level.</p></listitem>
+<listitem><p>Nursing informatics competency.</p></listitem>
+<listitem><p>Time spent using electronic health records.</p></listitem>
+</list><p><b>Correct Answer</b>: The correct answer is option c. The study findings demonstrated that nursing informatics competency was a statistically significant predictor of clinical decision-making among nurses after controlling for demographic and professional variables. This highlights the important role of informatics competency in supporting effective clinical decision-making in nursing practice.</p></listitem>
+</list>
+</boxed-text>
+</sec1>
+<sec1>
+<boxed-text content-type="backinfo">
+<title>Supplementary Material</title>
+<p>Supplementary Material</p>
+<p>Zusatzmaterial</p>
+</boxed-text>
+</sec1>
+</body>
+<back>
+<contributors-statement lang="en">
+<title>Contributors Statement</title>
+<p>S.A.: Conceptualization, data curation, formal analysis, investigation, methodology, project administration, writing original draft, writing review and editing. M.R.A.: Conceptualization, formal analysis, methodology, supervision, validation, writing review and editing. A.H.K.: Formal analysis, validation, writing review and editing. Z.A.: Validation, writing review and editing. E.H.O.: Formal analysis, validation, writing review and editing.</p>
+</contributors-statement>
+<fn-group><title>Protection of Human and Animal Subjects</title>
+<fn id="FN202509ra0300-7"><p>The IRB approved this study. All participants were notified of data protection procedures and their right to refuse to participate.</p></fn>
+</fn-group>
+<fn-group><title>Informed Consent</title>
+<fn id="FN202509ra0300-8"><p>Informed consent was obtained electronically before data collection.</p></fn>
+</fn-group>
+<ref-list><title>References</title>
+<jnref id="JR202509ra0300-1" numbering="1">
+<contrib-group>
+<contrib>
+<name><surname>Al Munajjam</surname><given-names>M</given-names><middle-name>FM</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Albaqami</surname><given-names>N</given-names><middle-name>S</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Alnashry</surname><given-names>E</given-names><middle-name>M</middle-name></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>Enhancing patient care: The integral role of nurses in medical hospital settings. An update</ti>
+<journal-title>J Namib Stud Hist Polit Cult</journal-title>
+<date><year>2023</year></date>
+<volume>38</volume>
+<fpage>1798</fpage>
+<lpage>1809</lpage>
+</jnref>
+<jnref id="JR202509ra0300-2" numbering="2">
+<contrib-group>
+<contrib>
+<name><surname>Forman</surname><given-names>T</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Armor</surname><given-names>D</given-names><middle-name>A</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Miller</surname><given-names>A</given-names><middle-name>S</middle-name></name>
+</contrib>
+</contrib-group><ti>A review of clinical informatics competencies in nursing to inform best practices in education and nurse faculty development</ti>
+<journal-title>Nurs Educ Perspect</journal-title>
+<date><year>2020</year></date>
+<volume>41</volume>
+<issue>01</issue>
+<fpage>E3</fpage>
+<lpage>E7</lpage>
+</jnref>
+<jnref id="JR202509ra0300-3" numbering="3">
+<contrib-group>
+<contrib>
+<name><surname>Nibbelink</surname><given-names>C</given-names><middle-name>W</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Young</surname><given-names>J</given-names><middle-name>R</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Carrington</surname><given-names>J</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Brewer</surname><given-names>B</given-names><middle-name>B</middle-name></name>
+</contrib>
+</contrib-group><ti>Informatics solutions for application of decision-making skills</ti>
+<journal-title>Crit Care Nurs Clin North Am</journal-title>
+<date><year>2018</year></date>
+<volume>30</volume>
+<issue>02</issue>
+<fpage>237</fpage>
+<lpage>246</lpage>
+</jnref>
+<jnref id="JR202509ra0300-4" numbering="4">
+<contrib-group>
+<contrib>
+<name><surname>Kaihlanen</surname><given-names>A</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Gluschkoff</surname><given-names>K</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Kinnunen</surname><given-names>U</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Saranto</surname><given-names>K</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Ahonen</surname><given-names>O</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Heponiemi</surname><given-names>T</given-names></name>
+</contrib>
+</contrib-group><ti>Nursing informatics competences of Finnish registered nurses after national educational initiatives: A cross-sectional study</ti>
+<journal-title>Nurse Educ Today</journal-title>
+<date><year>2021</year></date>
+<volume>106</volume>
+<fpage>105060</fpage>
+</jnref>
+<jnref id="JR202509ra0300-5" numbering="5">
+<contrib-group>
+<contrib>
+<name><surname>Rababa</surname><given-names>M</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Bani-Hamad</surname><given-names>D</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Hayajneh</surname><given-names>A</given-names><middle-name>A</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Al Mugheed</surname><given-names>K</given-names></name>
+</contrib>
+</contrib-group><ti>Nurses&#x0027; knowledge, attitudes, practice, and decision-making skills related to sepsis assessment and management</ti>
+<journal-title>Electron J Gen Med</journal-title>
+<date><year>2022</year></date>
+<volume>19</volume>
+<issue>06</issue>
+<fpage>em420</fpage>
+</jnref>
+<jnref id="JR202509ra0300-6" numbering="6">
+<contrib-group>
+<contrib>
+<name><surname>Alaseeri</surname><given-names>R</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Rajab</surname><given-names>A</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Banakhar</surname><given-names>M</given-names></name>
+</contrib>
+</contrib-group><ti>Do personal differences and organizational factors influence nurses&#x0027; decision making&#x003F; A qualitative study</ti>
+<journal-title>Nurs Rep</journal-title>
+<date><year>2021</year></date>
+<volume>11</volume>
+<issue>03</issue>
+<fpage>714</fpage>
+<lpage>727</lpage>
+</jnref>
+<jnref id="JR202509ra0300-7" numbering="7">
+<contrib-group>
+<contrib>
+<name><surname>Sevy Majers</surname><given-names>J</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Warshawsky</surname><given-names>N</given-names></name>
+</contrib>
+</contrib-group><ti>Evidence-based decision-making for nurse leaders</ti>
+<journal-title>Nurse Lead</journal-title>
+<date><year>2020</year></date>
+<volume>18</volume>
+<issue>05</issue>
+<fpage>471</fpage>
+<lpage>475</lpage>
+</jnref>
+<jnref id="JR202509ra0300-8" numbering="8">
+<contrib-group>
+<contrib>
+<name><surname>Kaihlanen</surname><given-names>A</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Elovainio</surname><given-names>M</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Virtanen</surname><given-names>L</given-names></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>Nursing informatics competence profiles and perceptions of health information system usefulness among registered nurses: A latent profile analysis</ti>
+<journal-title>J Adv Nurs</journal-title>
+<date><year>2023</year></date>
+<volume>79</volume>
+<issue>10</issue>
+<fpage>4022</fpage>
+<lpage>4033</lpage>
+</jnref>
+<jnref id="JR202509ra0300-9" numbering="9">
+<contrib-group>
+<contrib>
+<name><surname>Zareshahi</surname><given-names>M</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Mirzaei</surname><given-names>S</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Nasiriani</surname><given-names>K</given-names></name>
+</contrib>
+</contrib-group><ti>Nursing informatics competencies in critical care unit</ti>
+<journal-title>Health Informatics J</journal-title>
+<date><year>2022</year></date>
+<volume>28</volume>
+<issue>01</issue><txt>&#x0029;:14604582221083843</txt>
+</jnref>
+<jnref id="JR202509ra0300-10" numbering="10">
+<contrib-group>
+<contrib>
+<name><surname>Kleib</surname><given-names>M</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Nagle</surname><given-names>L</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Furlong</surname><given-names>K</given-names><middle-name>E</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Paul</surname><given-names>P</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Duarte Wisnesky</surname><given-names>U</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Ali</surname><given-names>S</given-names></name>
+</contrib>
+</contrib-group><ti>Are future nurses ready for digital health&#x003F; Informatics competency baseline assessment</ti>
+<journal-title>Nurse Educ</journal-title>
+<date><year>2022</year></date>
+<volume>47</volume>
+<issue>05</issue>
+<fpage>E98</fpage>
+<lpage>E104</lpage>
+</jnref>
+<jnref id="JR202509ra0300-11" numbering="11">
+<contrib-group>
+<contrib>
+<name><surname>Thapa</surname><given-names>S</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Nielsen</surname><given-names>J</given-names><middle-name>B</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Aldahmash</surname><given-names>A</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Qadri</surname><given-names>F</given-names><middle-name>R</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Leppin</surname><given-names>A</given-names></name>
+</contrib>
+</contrib-group><ti>Willingness to use digital health tools in patient care among health care professionals and students at a university hospital in Saudi Arabia: Quantitative cross-sectional survey</ti>
+<journal-title>JMIR Med Educ</journal-title>
+<date><year>2021</year></date>
+<volume>7</volume>
+<issue>01</issue>
+<fpage>e18590</fpage>
+</jnref>
+<jnref id="JR202509ra0300-12" numbering="12">
+<contrib-group>
+<contrib>
+<name><surname>Alboliteeh</surname><given-names>M</given-names></name>
+</contrib>
+</contrib-group><ti>A cross-sectional study of nurses&#x0027; perception toward utilization and barriers of electronic health record</ti>
+<journal-title>Makara J Health Res</journal-title>
+<date><year>2022</year></date>
+<volume>26</volume>
+<fpage>153</fpage>
+<lpage>158</lpage>
+</jnref>
+<jnref id="JR202509ra0300-13" numbering="13">
+<contrib-group>
+<contrib>
+<name><surname>Alzhrani</surname><given-names>H</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Alyoubi</surname><given-names>B</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Assiri</surname><given-names>M</given-names></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>Implication of health informatics on the healthcare workers&#x0027; activities in hospitals in Jeddah, Saudi Arabia</ti>
+<journal-title>J Namib Stud Hist Polit Cult</journal-title>
+<date><year>2022</year></date>
+<volume>32</volume>
+<fpage>2389</fpage>
+<lpage>2412</lpage>
+</jnref>
+<jnref id="JR202509ra0300-14" numbering="14">
+<contrib-group>
+<contrib>
+<name><surname>Kinnunen</surname><given-names>U</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Kuusisto</surname><given-names>A</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Koponen</surname><given-names>S</given-names></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>Nurses&#x0027; informatics competency assessment of health information system usage: A cross-sectional survey</ti>
+<journal-title>Comput Inform Nurs</journal-title>
+<date><year>2023</year></date>
+<volume>41</volume>
+<issue>11</issue>
+<fpage>869</fpage>
+<lpage>876</lpage>
+</jnref>
+<jnref id="JR202509ra0300-15" numbering="15">
+<contrib-group>
+<contrib>
+<name><surname>Farzandipour</surname><given-names>M</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Mohamadian</surname><given-names>H</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Akbari</surname><given-names>H</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Safari</surname><given-names>S</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Sharif</surname><given-names>R</given-names></name>
+</contrib>
+</contrib-group><ti>Designing a national model for assessment of nursing informatics competency</ti>
+<journal-title>BMC Med Inform Decis Mak</journal-title>
+<date><year>2021</year></date>
+<volume>21</volume>
+<issue>01</issue>
+<fpage>35</fpage>
+</jnref>
+<otherref id="OR202509ra0300-16" numbering="16">
+<contrib-group>
+<collab>
+<collab-name>Ministry of Health</collab-name></collab></contrib-group><ti>Statistical Yearbook 2021</ti>
+<date><year>2021</year></date><txt>. Accessed March 27, 2024 at: </txt>
+<uri href="https://www.moh.gov.sa/en/Ministry/Statistics/book/Documents/Statistical-Yearbook-2021.pdf">https://www.moh.gov.sa/en/Ministry/Statistics/book/Documents/Statistical-Yearbook-2021.pdf</uri></otherref>
+<otherref id="OR202509ra0300-17" numbering="17"><!--AU: Please provide the URL and the date &#x0028;day, month, and year&#x0029; on which the URL in reference &#x2018;17&#x2019; was accessed.--><!--End query-->
+<contrib-group>
+<contrib>
+<name><surname>Rahman</surname><given-names>A</given-names></name>
+</contrib>
+</contrib-group><ti>Development of a Nursing Informatics Competency Assessment Tool &#x0028;NICAT&#x0029; [dissertation]</ti>
+<date><year>2015</year></date><txt>:pp. </txt>
+<fpage>1</fpage>
+<lpage>100</lpage></otherref>
+<jnref id="JR202509ra0300-18" numbering="18">
+<contrib-group>
+<contrib>
+<name><surname>Jenkins</surname><given-names>H</given-names><middle-name>M</middle-name></name>
+</contrib>
+</contrib-group><ti>A research tool for measuring perceptions of clinical decision making</ti>
+<journal-title>J Prof Nurs</journal-title>
+<date><year>1985</year></date>
+<volume>1</volume>
+<issue>04</issue>
+<fpage>221</fpage>
+<lpage>229</lpage>
+</jnref>
+<jnref id="JR202509ra0300-19" numbering="19">
+<contrib-group>
+<contrib>
+<name><surname>Canova</surname><given-names>C</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Giorgi</surname><given-names>I</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Pasqualini</surname><given-names>O</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Palese</surname><given-names>A</given-names></name>
+</contrib>
+</contrib-group><ti>Validation of the clinical decision-making in nursing scale in a sample of Italian nurses</ti>
+<journal-title>J Nurs Meas</journal-title>
+<date><year>2016</year></date>
+<volume>24</volume>
+<issue>01</issue>
+<fpage>78</fpage>
+<lpage>93</lpage>
+</jnref>
+<jnref id="JR202509ra0300-20" numbering="20">
+<contrib-group>
+<contrib>
+<name><surname>Al-Qudah</surname><given-names>M</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Oweidat</surname><given-names>I</given-names><middle-name>A</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Omar</surname><given-names>S</given-names><middle-name>A</middle-name></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>The relationship between nursing informatics competencies and clinical decision-making among registered nurses working at tertiary hospitals</ti>
+<journal-title>Digit Health</journal-title>
+<date><year>2025</year></date>
+<volume>11</volume><txt>:20552076251346015</txt>
+</jnref>
+<jnref id="JR202509ra0300-21" numbering="21">
+<contrib-group>
+<contrib>
+<name><surname>Raghunathan</surname><given-names>K</given-names></name>
+</contrib>
+<contrib>
+<name><surname>McKenna</surname><given-names>L</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Peddle</surname><given-names>M</given-names></name>
+</contrib>
+</contrib-group><ti>Baseline evaluation of nursing students&#x0027; informatics competency for digital health practice: A descriptive exploratory study</ti>
+<journal-title>Digit Health</journal-title>
+<date><year>2023</year></date>
+<volume>9</volume><txt>:20552076231179051</txt>
+</jnref>
+<jnref id="JR202509ra0300-22" numbering="22">
+<contrib-group>
+<contrib>
+<name><surname>Batran</surname><given-names>A</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Al-Humran</surname><given-names>S</given-names><middle-name>M</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Malak</surname><given-names>M</given-names><middle-name>Z</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Ayed</surname><given-names>A</given-names></name>
+</contrib>
+</contrib-group><ti>The relationship between nursing informatics competency and clinical decision-making among nurses in West Bank, Palestine</ti>
+<journal-title>Comput Inform Nurs</journal-title>
+<date><year>2022</year></date>
+<volume>40</volume>
+<issue>08</issue>
+<fpage>547</fpage>
+<lpage>553</lpage>
+</jnref>
+<jnref id="JR202509ra0300-23" numbering="23">
+<contrib-group>
+<contrib>
+<name><surname>D&#x0027;Agostino</surname><given-names>F</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Erba</surname><given-names>I</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Ammenwerth</surname><given-names>E</given-names></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>Measurement properties of instruments assessing digital competence in nursing: a systematic review</ti>
+<journal-title>Appl Clin Inform</journal-title>
+<date><year>2026</year></date>
+<volume>17</volume>
+<issue>01</issue>
+<fpage>1</fpage>
+<lpage>18</lpage>
+</jnref>
+<jnref id="JR202509ra0300-24" numbering="24">
+<contrib-group>
+<contrib>
+<name><surname>Chu</surname><given-names>C</given-names><middle-name>H</middle-name></name>
+</contrib>
+<contrib>
+<name><surname>Siganevich</surname><given-names>Y</given-names></name>
+</contrib>
+<contrib>
+<name><surname>Donato-Woodger</surname><given-names>S</given-names></name>
+</contrib>
+<txt>et al.</txt></contrib-group><ti>Teaching informatics competencies within nursing education: a scoping review of teaching strategies</ti>
+<journal-title>Appl Clin Inform</journal-title>
+<date><year>2025</year></date>
+<volume>16</volume>
+<issue>04</issue>
+<fpage>911</fpage>
+<lpage>929</lpage>
+</jnref>
+</ref-list>
+</back>
+</article>
