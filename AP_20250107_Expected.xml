@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//EDP//DTD EDP Publishing JATS v1.0 20130606//EN" "JATS-edppublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" article-type="research-article" dtd-version="1.0" xml:lang="en">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">epjap</journal-id>
+<journal-title-group>
+<journal-title>The European Physical Journal Applied Physics</journal-title>
+<abbrev-journal-title abbrev-type="publisher">Eur. Phys. J. Appl. Phys.</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="ppub">1286-0042</issn>
+<issn pub-type="epub">1286-0050</issn>
+<publisher><publisher-name>EDP Sciences</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">*</article-id>
+<article-id pub-id-type="publisher-id">ap20250107</article-id>
+<article-categories>
+<subj-group subj-group-type="topic" xml:lang="en">
+<subject>*</subject>
+</subj-group>
+<subj-group subj-group-type="heading">
+<subject>Original Article</subject>
+</subj-group></article-categories>
+<title-group>
+<article-title xml:lang="en">Cellulose-based metal&#x2013;semiconductor field-effect transistors for paper electronics</article-title>
+</title-group>
+<contrib-group content-type="authors">
+<contrib contrib-type="author" corresp="yes">
+<name><surname>Fukuhara</surname><given-names>Mikio</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+<xref ref-type="corresp" rid="FN1">&#x002A;</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Samoto</surname><given-names>Tetsuo</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Sakakibara</surname><given-names>Keita</given-names></name>
+<xref rid="AFF2" ref-type="aff">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Hashida</surname><given-names>Toshiyuki</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+</contrib-group>
+<aff id="AFF1"><label>1</label><addr-line><institution>New Industry Creation Hatchery Center, Tohoku University</institution>, <named-content content-type="city">Aoba</named-content>, <named-content content-type="postcode">Sendai 980-8579</named-content>, <country>Japan</country>.</addr-line></aff>
+<aff id="AFF2"><label>2</label><addr-line><institution>Research Institute for Sustainable Chemistry, Department of Materials and Chemistry, National Institute of Advanced Industrial Science and Technology</institution>, <named-content content-type="city">Higashihiroshima</named-content>, <named-content content-type="postcode">Hiroshima 739-0046</named-content>, <country>Japan</country></addr-line></aff>
+<author-notes>
+<corresp id="FN1"><label>&#x002A;</label> e-mail: <email>mikio.fukuhara.b2@tohoku.ac.jp</email></corresp>
+</author-notes>
+<pub-date date-type="collection" publication-format="electronic"><year>2026</year></pub-date><volume>0</volume><issue>0</issue>
+<permissions><copyright-statement>&#x00A9; M. Fukuhara et al., Published by EDP Sciences, 2026</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>M. Fukuhara et al., Published by EDP Sciences</copyright-holder><license license-type="open-access"><license-p>This article is distributed under the terms of the Creative Commons Attribution License <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0">https://creativecommons.org/licenses/by/4.0</ext-link> which permits unrestricted use, distribution, and reproduction in any medium, provided the original author(s) and source are credited.</license-p></license></permissions>
+<abstract xml:lang="en">
+<p>Despite the interest in cellulose nanofibers for bioelectronic applications, limited research on transistors has been reported. In this study, we introduce n-type cellulose metalsemiconductor field-effect transistors (MESFETs) based on the Schottky junction effect using cellulose nanofibers from kenaf and broadleaf. In comparison with conventional highly &#x03C0;&#x2013;extended aromatic organic semiconductors, the Hall effect of kenaf and broadleaf revealed carrier mobilities of 55.1 and 15.6 cm<sup>2</sup>/Vs, respectively, which are two orders of magnitude higher. Their electrical resistivities of 5.80 &#x00D7; 10<sup>7</sup> and 6.71 &#x00D7; 10<sup>7</sup> &#x03A9; cm, which are two and ten orders of magnitude lower, respectively. The cellulose MESFET exhibits advantageous properties for significant amplification under negative gate voltages and a high on/off ratio under positive gate voltages. At <italic>V</italic>g = 3 V, the on/off ratio reached 1.825, which is relatively favorable compared to that of ferroelectric polymer semiconductor devices<!--<query id="Q1">AU: Kindly check the edits made to this sentence are correct and amend if required.</query>-->. The proposed MESFET shows substantial potential for future applications in flexible and sustainable paper-based electronic devices.</p>
+</abstract>
+<kwd-group xml:lang="en">
+<title>Key words</title>
+<kwd>metal&#x2013;semiconductor field-effect transistors</kwd>
+<kwd>cellulose</kwd>
+<kwd>paper electronics</kwd>
+<kwd>Schottky junction effect</kwd>
+<kwd>Hall effect</kwd>
+<kwd>on/off ratio</kwd>
+</kwd-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="3"/>
+<equation-count count="0"/>
+<ref-count count="36"/>
+<page-count count="20"/>
+</counts>
+<custom-meta-group>
+<custom-meta>
+<meta-name>idline</meta-name>
+<meta-value>Eur. Phys. J. Appl. Phys. <bold>0</bold>, 0 (2026)</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>cover_date</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>first_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>last_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="S1" sec-type="intro">
+<label>1</label>
+<title>Introduction</title>
+<p>N-type semiconductor properties have been reported in vegetable cellulose [<xref ref-type="bibr" rid="R1">1</xref>], the most produced natural terrestrial plant [<xref ref-type="bibr" rid="R2">2</xref>]. Additionally, they have also been observed in chitosan [<xref ref-type="bibr" rid="R3">3</xref>, <xref ref-type="bibr" rid="R4">4</xref>], the second most abundantly produced marine-derived polymer [<xref ref-type="bibr" rid="R5">5</xref>]. Radical electrons supporting these bio-semiconductors were identified from cellulose and chitosan through electron spin resonance (ESR) analyses [<xref ref-type="bibr" rid="R6">6</xref>, <xref ref-type="bibr" rid="R7">7</xref>]. Transistor effects of a metal-semiconductor field-effect transistor (MESFET) based on the Schottky junction effect [<xref ref-type="bibr" rid="R8">8</xref>] have been discovered in cellulose [<xref ref-type="bibr" rid="R9">9</xref>] and chitosan [<xref ref-type="bibr" rid="R4">4</xref>]. This MESFET employs n-type kenaf and chitosan semiconducting cellulose and chitosan nanoparticles (CNPs and ChNPs) with a band-gap energy of 4.56 and 5.21 eV and a particle size of 11 and 7 nm, respectively, following similar effects observed in artificial materials such as Si and various inorganic and organic compounds. Unlike metal-oxide-semiconductor field-effect transistors (MOSFETs), which are the most commonly used type of large-scale integration [<xref ref-type="bibr" rid="R10">10</xref>], MESFETs have small capacitances suitable for high-speed operation due to the absence of a gate insulating layer. MESFETs are currently utilized in high-performance semiconductors such as GaAs [<xref ref-type="bibr" rid="R11">11</xref>, <xref ref-type="bibr" rid="R12">12</xref>], GaN [<xref ref-type="bibr" rid="R13">13</xref>], and SiC [<xref ref-type="bibr" rid="R14">14</xref>]. Being unipolar devices with a conduction process involving predominantly one type of carrier, MESFETs do not suffer from the minority-carrier effect, offering advantages in switching speeds and operating frequencies over bipolar transistors [<xref ref-type="bibr" rid="R15">15</xref>]. This study investigates the semiconductor effects of MESFET using kenaf and broadleaf cellulose nanofibers (CNFs) with small aspect ratios from different regions. Research on naturally occurring bio-semiconductors is limited [<xref ref-type="bibr" rid="R16">16</xref>]. The widespread development of renewable papers made from natural plant products could revolutionize paper electronics applications such as handheld electronic devices, transportation, and renewable energy storage for power grids.</p>
+</sec>
+<sec id="S2">
+<label>2</label>
+<title>Materials and methods</title>
+<sec id="S21">
+<label>2.1</label>
+<title>Materials</title>
+<p>Kenaf CNFs measuring 43 nm in diameter were supplied by the National Institute of Advanced Industrial Science and Technology (see Supplementary Material). ELLEX-SH, a hardwood CNF produced by Daio Paper Co., Ltd. using Half (hardwood bleached kraft pulp with a 3.0% mass concentration) as the raw material, underwent a refiner treatment as a pretreatment to enhance defibrillation. Subsequently, a high-pressure homogenizer was used for the defibration (refining) treatment. The cellulose with 6-18 wt% water is fixed as a quasi-solid layer of single molecules on the hydrophilic surface surrounding the nanofibrils and behaves as a solid electron conductor, exhibiting a rectifying effect [<xref ref-type="bibr" rid="R17">17</xref>]. As long as it is not under reduced pressure or high temperature, the potential characteristics of cellulose have a stable region against repetition within 4.5 V and 0.5 mA for kenaf and within 4 V and 0.2 mA for hardwood at room temperature [<xref ref-type="bibr" rid="R18">18</xref>].</p>
+</sec>
+<sec id="S22">
+<label>2.2</label>
+<title>ESR and Hall measurements</title>
+<p>An aqueous dispersion of CNF (3.0% mass concentration) was prepared. ESR measurements were conducted in air using 0.2 g of the sample in a light-blocked tube, using a Q&#x2013;band ESR spectrometer (JES-X330, JEOL) [Power: 10 mW, modulation width: 2.0 mT, timer constant: 0.1 s, sweep time: 60 s] at 295 K. The Land&#x00E9; <italic>g</italic> values were determined relative to the fourth signal from the magnetic field (<italic>g</italic> = 1.981) of Mn<sup>2+</sup> in MgO. Hall measurements were performed twice in an AC magnetic field of 2.5 Tpk-pk with magnetic rotation speeds of 1 or 2 rpm for 10 V at 298 K using the conventional van der Pauw technique on a glass substrate. These measurements were conducted using a Hall effect measurement system (PDL-1000, SEMILAB). Surface morphologies were examined using atomic force microscopy (NanoScope V/Dimension Icon, Bruker AXS).</p>
+</sec>
+<sec id="S23">
+<label>2.3</label>
+<title>Current&#x2013;voltage characteristics and MESFET analysis</title>
+<p>Current&#x2013;voltage (<italic>I</italic>&#x2013;<italic>V</italic>) diode characteristics, based on a Schottky coupling between carbon and CNF specimens [<xref ref-type="bibr" rid="R6">6</xref>], were measured within 30 min after sample preparation to avoid moisture evaporation fluctuations. The measurements were conducted under direct current (DC) voltages ranging from -200 to +200 V in air at a sweep rate of 1.24 V/s using a Precision Source/Measure Unit (B2911A, Agilent). A three-electrode MESFET (<xref ref-type="fig" rid="F1">Fig. 1d</xref>) was fabricated by mechanically attaching an Au electrode to a dense cellulose specimen, which was placed between the Al electrodes as a recess gate structure [<xref ref-type="bibr" rid="R9">9</xref>]. The transistor characteristics were measured at 298 K using a Keithley semiconductor parameter analyzer (4200A-SCS) in a dark box.</p>
+</sec>
+</sec>
+<sec id="S3">
+<label>3</label>
+<title>Results</title>
+<sec id="S31">
+<label>3.1</label>
+<title>Some characteristics of kenaf and broadleaf</title>
+<p>The average diameter, length, width, and specific surface area of kenaf and broadleaf fibers utilized in this study are detailed in <xref ref-type="table" rid="T1">Table 1</xref> (see Supplementary Figs. S1&#x2013;S4). Kenaf fibers exhibit smaller dimensions compared to broadleaf fibers.</p>
+<table-wrap id="T1" position="float">
+<label>Table 1.</label>
+<caption><p>Characteristic data of kenaf and broadleaf CNFs used in this study.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="left">Specimens</th>
+<th align="center">Fiber length (nm)</th>
+<th align="center">Fiber width (nm)</th>
+<th align="center">Specific surface area</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="left"></th>
+<th align="left"></th>
+<th align="center">(m<sup>2</sup>/g)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Kenaf</td>
+<td align="center">43 &#x00B1; 7.8</td>
+<td align="center">1.6 &#x00B1; 1.1</td>
+<td align="center">194.4</td>
+</tr>
+<tr>
+<td align="left">Broadleaf</td>
+<td align="center">1.260</td>
+<td align="center">4.90</td>
+<td align="center">148.5</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="S32">
+<label>3.2</label>
+<title>Electronic properties of kenaf and broadleaf</title>
+<p>To analyze the electronic differences between kenaf and other land plant celluloses in this study, we initially asserted the Hall effect using two types of broadleaf and kenaf sourced from different production areas. The results are presented in <xref ref-type="table" rid="T2">Table 2</xref>, alongside the figures for transitional synthetic polymer semiconductors. When compared to the polymers [<xref ref-type="bibr" rid="R21">21</xref>&#x2013;<xref ref-type="bibr" rid="R26">26</xref>], the carrier mobilities of kenaf and broadleaf are significantly higher by two orders of magnitude. Notably, the value of 55.1 cm<sup>2</sup>/Vs from kenaf surpasses the maximum of 40.8 cm<sup>2</sup>/Vs achieved by Farca et al. using p-doped polyethylene (3,4-dioxythiophene) (PEDOT: sulfate) [<xref ref-type="bibr" rid="R24">24</xref>]. On the other hand, although their carrier density is 4 to 7 orders of magnitude higher than that of biomaterials, the mobile bodies of artificial polymers are mainly holes, making it difficult to compare the characteristics of transistors. The electrical conductivities in this study are both in the order of seven orders of magnitude, which is a big difference from artificial polymers, which have a wide range of conductivity [<xref ref-type="bibr" rid="R25">25</xref>, <xref ref-type="bibr" rid="R26">26</xref>].</p>
+<table-wrap id="T2" position="float">
+<label>Table 2.</label>
+<caption><p>Selected properties derived from Hall effect measurements.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="left">Specimens</th>
+<th align="left">Carrier type</th>
+<th align="left">Carrier mobility (cm<sup>2</sup>/Vs)</th>
+<th align="left">Electric resistivity (&#x03A9; cm)</th>
+<th align="left">Carrier density (1/cm<sup>3</sup>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Kenaf</td>
+<td align="right">n</td>
+<td align="left">55.1</td>
+<td align="left">5.80 &#x00D7; 10<sup>7</sup></td>
+<td align="left">1.95 &#x00D7; 10<sup>9</sup></td>
+</tr>
+<tr>
+<td align="left">Broad leaf</td>
+<td align="right">n</td>
+<td align="left">15.6</td>
+<td align="left">6.71 &#x00D7; 10<sup>7</sup></td>
+<td align="left">6.28 &#x00D7; 10<sup>9</sup></td>
+</tr>
+<tr>
+<td align="left">Organic</td>
+<td align="left"></td>
+<td align="left">&#x223C;10<sup>&#x2212;4</sup> [<xref ref-type="bibr" rid="R19">19</xref>], &#x223C;10<sup>&#x2212;2</sup> [<xref ref-type="bibr" rid="R20">20</xref>],</td>
+<td align="left">3.03 &#x00D7; 10<sup>&#x2212;4</sup> [<xref ref-type="bibr" rid="R24">24</xref>]</td>
+<td align="left">5.1 &#x00D7; 10<sup>20</sup> [<xref ref-type="bibr" rid="R24">24</xref>]</td>
+</tr>
+<tr>
+<td align="left">semiconductors</td>
+<td align="right">p</td>
+<td align="left">1&#x2013;2.5 [<xref ref-type="bibr" rid="R21">21</xref>, <xref ref-type="bibr" rid="R22">22</xref>]</td>
+<td align="left">10<sup>10</sup>&#x2013;10<sup>17</sup> [<xref ref-type="bibr" rid="R25">25</xref>]</td>
+<td align="left">10<sup>14</sup>&#x2013;10<sup>16</sup> [<xref ref-type="bibr" rid="R26">26</xref>]</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x223C;40 [<xref ref-type="bibr" rid="R23">23</xref>], 40.8 [<xref ref-type="bibr" rid="R24">24</xref>]</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="S33">
+<label>3.3</label>
+<title>ESR analysis and current&#x2013;voltage characteristics of kenaf and broadleaf specimens</title>
+<p>To compare the radical electron intensity of kenaf and broadleaf specimens non-destructively, we conducted the ESR measurements from 329 to 344 mT at 298 K. <xref ref-type="fig" rid="F1">Figure 1a</xref> illustrates symmetrical singlet ESR signals for kenaf and broadleaf. The peak intensity of kenaf surpasses that of broadleaf, although their g values are similar, with values of 2.0045 and 2.0049 attributed to C<sub>1</sub>-O<sub>1</sub>-C<sub>4</sub> radicals with glycoside bonds [<xref ref-type="bibr" rid="R7">7</xref>]. To evaluate the rectification effect of both specimens, we analyzed the <italic>I</italic>-<italic>V</italic> characteristics of a Schottky junction diode bonded to carbon with an electron affinity of 5. The results depicted in <xref ref-type="fig" rid="F1">Figure 1b</xref> and <xref ref-type="fig" rid="F1">1c</xref> for kenaf and broadleaf, respectively, demonstrate a distinct rectifying effect. Consequently, both specimens exhibit n-type semiconductor behavior with electron carriers. Subsequently, we investigated the transistor effect using a cellulose MESFET constructed using a gold gate electrode and aluminum source and drain electrodes, as shown in <xref ref-type="fig" rid="F1">Figure 1d</xref>.</p>
+</sec>
+<sec id="S34">
+<label>3.4</label>
+<title>Electronic behaviors of the cellulose-based MESFET</title>
+<p>First, we calculated a channel conductance <italic>g</italic><sub>d</sub>, obtained by differentiating the drain-source current with respect to the drain-source voltage while maintaining the gate-source voltage constant [<xref ref-type="bibr" rid="R27">27</xref>, <xref ref-type="bibr" rid="R28">28</xref>].
+<disp-formula id="FD1">
+<label>(1)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq2" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msub><mml:mi>g</mml:mi><mml:mi>d</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:mi>d</mml:mi><mml:msub><mml:mi>I</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">d</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:mi>d</mml:mi><mml:msub><mml:mi>V</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">d</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow></mml:mfrac><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo>/</mml:mo></mml:mrow><mml:msub><mml:mi>V</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">g</mml:mi></mml:mrow></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mtext>&#xA0;constant.&#xA0;</mml:mtext></mml:math>
+<inline-graphic id="img_eq2" mime-subtype="png" mimetype="image" xlink:href="ap20250107-eq1" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p><xref ref-type="fig" rid="F2">Figure 2a</xref> shows a logarithmic plot of <italic>g</italic><sub>d</sub> for <italic>V</italic><sub>g</sub> ranging from &#x2212;0.8 to +0.8 V. The <italic>g</italic><sub>d</sub> exhibited a linear decrease with rising drain-source voltage across all <italic>V</italic><sub>g</sub> values, converging to approximately 0.001 &#x03BC;/&#x03A9; at 4 V. This suggests a more pronounced amplification effect at significantly negative voltages. In <xref ref-type="fig" rid="F2">Figure 2b</xref>, the plot illustrates the kenaf <italic>I</italic><sub>d</sub>/<italic>mm</italic>-<italic>V</italic><sub>d</sub> output characteristics of drain current (<italic>I</italic><sub>d</sub>/<italic>mm</italic>) concerning drain voltage (<italic>V</italic><sub>d</sub>) under a negative gate voltage. Amplification characteristics were observed between the source and drain, showcasing an amplification property operating as an n-channel &#x201C;normally on&#x201D; (depletion mode) MESFET under negative gate voltages. Application of a positive charge to the gate results in the Schottky junction becoming forward-biased, as shown in <xref ref-type="fig" rid="F2">Figure 2c</xref>. This leads to a substantial current flow and an enhancement mode referred to as &#x2018;normally off.&#x2019; Thus, the appearance of two prominent modes, depletion and enhancement modes, is considered to be related to the formation of a monolayer pseudo-solid electric double layer formed between the CNF and the electrode [<xref ref-type="bibr" rid="R6">6</xref>, <xref ref-type="bibr" rid="R7">7</xref>, <xref ref-type="bibr" rid="R17">17</xref>]. <xref ref-type="fig" rid="F2">Figure 2d</xref> displays the kenaf <italic>I</italic><sub>d</sub>/<italic>mm</italic>-<italic>V</italic><sub>d</sub> transfer characteristics of drain current (<italic>I</italic><sub>d</sub>/<italic>mm</italic>) concerning drain voltage (<italic>V</italic><sub>d</sub>). The <italic>I</italic><sub>ds</sub> increased with a rise in drain-source voltage across all <italic>V</italic><sub>g</sub> values, stabilizing at approximately 2 mA/mm.</p>
+<p>Electronic behaviors of the broadleaf cellulose MESFET are shown in <xref ref-type="fig" rid="F3">Figure 3</xref>: <italic>I</italic><sub>d</sub>/<italic>mm</italic>-<italic>V</italic><sub>d</sub> output characteristics at negative (<xref ref-type="fig" rid="F3">Fig. 3a</xref>) and positive (<xref ref-type="fig" rid="F3">Fig. 3b</xref>) voltages, and <italic>I</italic><sub>d</sub>/<italic>mm</italic>-<italic>V</italic><sub>g</sub> characteristics (<xref ref-type="fig" rid="F3">Fig. 3c</xref>). While the electronic behaviors in <xref ref-type="fig" rid="F3">Figure 3</xref> resemble those in <xref ref-type="fig" rid="F2">Figure 2</xref>, the <italic>I</italic><sub>d</sub> values in <xref ref-type="fig" rid="F3">Figure 3</xref> are smaller. This difference can be attributed to the lower densities of the broadleaf specimen, as evident from the data in <xref ref-type="table" rid="T2">Table 2</xref>. Creating dense and compact cellulose MESFETs using CNFs would yield similar characteristics regardless of the plant or wood types. Given that the on/off ratio is a critical parameter for the non-volatile memory effect in power electronics [<xref ref-type="bibr" rid="R29">29</xref>, <xref ref-type="bibr" rid="R30">30</xref>], we evaluated the <italic>V</italic><sub>g</sub> dependence of <italic>I</italic><sub>d</sub> at <italic>V</italic><sub>d</sub> = 1.4 V using kenaf celluloses with higher energy gaps and breakdown electric fields [<xref ref-type="bibr" rid="R28">28</xref>] to calculate the on/off ratio, as shown in <xref ref-type="fig" rid="F3">Figure 3d</xref>. The ratio was 1.825 at <italic>V</italic><sub>g</sub> = 3 V. An on/off ratio of 2 &#x00D7; 10<sup>0</sup>&#x2212;10<sup>7</sup> has been reported for polyvinylidene fluoride (PVDF)-based two-terminal memory devices [<xref ref-type="bibr" rid="R31">31</xref>]. The threshold voltage <italic>V</italic><sub>th</sub>, representing the limit gate voltage at which drain current flows, is shown in <xref ref-type="fig" rid="F4">Figure 4a</xref>. <italic>V</italic><sub>th</sub> increased linearly with <italic>V</italic><sub>d</sub>. <xref ref-type="fig" rid="F4">Figure 4b</xref> displays the curve with the highest current value from <xref ref-type="fig" rid="F2">Figure 2d</xref>. At <italic>V</italic><sub>d</sub> = 4 V, <italic>I</italic><sub>d</sub> of 1.1 A flows, enabling the calculation of the electrical resistivity of electrons traversing a channel between the source and drain as 9.4 &#x00D7; 10<sup>&#x2212;3</sup> &#x03A9; cm. This value corresponds to the resistivity of Co<sub>72</sub>Fe<sub>8</sub>B<sub>20</sub> with 17.3 at% O [<xref ref-type="bibr" rid="R32">32</xref>].</p>
+<fig id="F1" position="float">
+<label>Fig. 1</label>
+<caption><p>(a) Singlet symmetrical ESR spectra of kenaf and broadleaf. (b, c) Voltagecontrolled <italic>I</italic>-<italic>V</italic> characteristics of kenaf and broadleaf, respectively. (d) Schematics of the cellulose MESFET with a recessed gate structure.</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="ap20250107-fig1.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="ap20250107-fig1.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="ap20250107-fig1_small.jpg"/></alternatives>
+</fig>
+<fig id="F2" position="float">
+<label>Fig. 2</label>
+<caption><p><!--<query id="Q2">Provide caption</query>--></p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="ap20250107-fig2.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="ap20250107-fig2.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="ap20250107-fig2_small.jpg"/></alternatives>
+</fig>
+<fig id="F3" position="float">
+<label>Fig. 3</label>
+<caption><p>Electronic behaviors of the broad-leaf semiconductor MESFET. <italic>I</italic><sub>d</sub>/<italic>mm</italic>-<italic>V</italic><sub>d</sub> characteristics of the MESFET at (a) negative and (b) positive gate voltages. (c) <italic>I</italic><sub>d</sub>/<italic>mm</italic>-<italic>V</italic><sub>g</sub> characteristics of the MESFET at positive drain voltages. (d) <italic>I</italic><sub>d</sub>-<italic>V</italic><sub>g</sub> characteristics of the MESFET.</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="ap20250107-fig3.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="ap20250107-fig3.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="ap20250107-fig3_small.jpg"/></alternatives>
+</fig>
+<fig id="F4" position="float">
+<label>Fig. 4</label>
+<caption><p>(a) Gate voltage threshold curve versus drain voltage. (b) <italic>I</italic><sub>d</sub>-<italic>V</italic><sub>g</sub> curve of cellulose MESFET at <italic>V</italic><sub>d</sub> = 1.4 V.</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="ap20250107-fig4.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="ap20250107-fig4.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="ap20250107-fig4_small.jpg"/></alternatives>
+</fig>
+</sec>
+</sec>
+<sec id="S4">
+<label>4.</label>
+<title>Discussion</title>
+<p>GaAs is under extensive investigation for the development of MESFETs due to their higher bandgap energies and breakdown electric fields [<xref ref-type="bibr" rid="R33">33</xref>, <xref ref-type="bibr" rid="R34">34</xref>]. Cellulose nanofibers, with similar high energy gap (4.56 eV) and large dielectric breakdown electric field (1.5 GV/cm) [<xref ref-type="bibr" rid="R35">35</xref>], were compared for potential future applications.</p>
+<p>The on/off switching speed (1/<italic>&#x03C4;</italic> in s<sup>-1</sup>) of the MESFET depends on the travel time (<italic>&#x03C4;</italic> = <italic>W</italic>/<italic>V</italic><sub>d</sub>, where <italic>V</italic><sub>d</sub> is the drift speed) needed for electrons to move directly beneath the gate of length <italic>W</italic>. A smaller gate length and higher drift speed result in faster switching. At low energies, <italic>V</italic><sub>d</sub> = <italic>&#x03BC;</italic><sub>e</sub><italic>E</italic> and <italic>&#x03C4;</italic> = <italic>W</italic>/<italic>&#x03BC;</italic><sub>e</sub><italic>E</italic> = <italic>W</italic><sup>2</sup>/<italic>&#x03BC;</italic><sub>e</sub><italic>V</italic><sub>d</sub> [<xref ref-type="bibr" rid="R36">36</xref>]. For <italic>V</italic><sub>ds</sub> = 1 V, with electron mobility <italic>&#x03BC;</italic><sub>e</sub> = 55.1 cm<sup>2</sup>/Vs (<xref ref-type="table" rid="T2">Table 2</xref>) and <italic>W</italic> = 0.5 mm, <italic>V</italic><sub>d</sub> = 55.1 cm/s and <italic>&#x03C4;</italic> = 18.15 &#x03BC;s. If a device with <italic>W</italic> = 1&#x03BC;m is fabricated using the nanoelectromechanical system method, <italic>V</italic><sub>d</sub> and <italic>&#x03C4;</italic> can be determined. <xref ref-type="table" rid="T3">Table 3</xref> provides a comparison of values for GaAs and Si [<xref ref-type="bibr" rid="R36">36</xref>]. As shown in <xref ref-type="table" rid="T1">Table 1</xref>, kenaf CNFs show potential as an electronic material. If hardwood CNFs can be transformed into a high-density material with fine particles, they may also likely hold promise as MESFETs in the future, similar to kenaf CNFs.</p>
+<table-wrap id="T3" position="float">
+<label>Table 3.</label>
+<caption><p>Comparison of the characteristics of kenaf, GaAs, and Si.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">Energy gap (eV)</th>
+<th align="left">Breakdown voltage (V/cm)</th>
+<th align="left">Electron mobility (cm<sup>2</sup>/Vs)</th>
+<th align="left"><italic>V</italic><sub><italic>d</italic></sub> (cm/s)</th>
+<th align="left"><italic>&#x03C4;</italic> (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">kenaf</td>
+<td align="left">4.56</td>
+<td align="left">1.5 G</td>
+<td align="left">55.1</td>
+<td align="left">5.51 &#x00D7; 10<sup>5</sup></td>
+<td align="left">180 ps</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">(<xref ref-type="fig" rid="F1">Fig. 1b</xref>)</td>
+<td align="left">[<xref ref-type="bibr" rid="R35">35</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R23">23</xref>]</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">GaAs</td>
+<td align="left">1.43</td>
+<td align="left">300 k</td>
+<td align="left">5000</td>
+<td align="left">&#x223C;2 &#x00D7; 10<sup>7</sup></td>
+<td align="left">10&#x223C;100 ps</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">[<xref ref-type="bibr" rid="R33">33</xref>, <xref ref-type="bibr" rid="R35">35</xref>, <xref ref-type="bibr" rid="R36">36</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R36">36</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R36">36</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R36">36</xref>]</td>
+</tr>
+<tr>
+<td align="left">Si</td>
+<td align="left">1.12</td>
+<td align="left">300 k</td>
+<td align="left">&#x223C;1500</td>
+<td align="left">&#x223C;1 &#x00D7; 10<sup>7</sup></td>
+<td align="left">5 ns</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">[<xref ref-type="bibr" rid="R33">33</xref>, <xref ref-type="bibr" rid="R35">35</xref>, <xref ref-type="bibr" rid="R36">36</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R36">36</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R36">36</xref>]</td>
+<td align="left">[<xref ref-type="bibr" rid="R36">36</xref>]</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="S5">
+<label>5.</label>
+<title>Conclusions</title>
+<p>In this study, we measured higher carrier mobilities of 55.1 and 15.6 cm<sup>2</sup>/Vs for kenaf and broadleaf, respectively, using the Hall effect. We observed notable amplification and a higher on/off ratio in cellulose MESFETs based on the Schottky junction effect. Our results show that the CNFs can serve as a novel biomaterial FET for application in carbon-neutral electronic paper devices.</p>
+</sec></body>
+<back>
+<ack>
+<title>Acknowledgment</title>
+<p>We acknowledge Editage (<ext-link ext-link-type="uri" xlink:href="https://www.editage.jp">www.editage.jp</ext-link>) for providing English language editing services.</p>
+</ack>
+<sec sec-type="funding-statement">
+<title>Funding</title>
+<p>This work study received support from the research project &#x201C;Cellulose Nanofiber Semiconducting Materials&#x201D; under the Feasibility Study Program of the New Energy and Industrial Technology Development Organization (NEDO, 23200255-0).</p>
+</sec>
+<sec sec-type="coi-statement">
+<title>Conflicts of Interest</title>
+<p>The authors declare no competing interests.</p>
+</sec>
+<sec sec-type="data-availability">
+<title>Data availability statement</title>
+<p>The data supporting the findings of this study are available from the corresponding author upon request.</p>
+</sec>
+<sec sec-type="author-contribution">
+<title>Author Contributions</title>
+<p>M.F. conducted the FET analysis and authored the manuscript. T. Samoto conducted the electrical measurements. K. Sakakibara synthesized kenaf CNFs. T.H. revised the paper. All authors participated in result discussions and manuscript feedback. M.F. supervised the project.</p>
+</sec>
+<sec sec-type="supplementary-material">
+<title>Supplementary Material</title>
+<p>Supplementary Material is provided by the author.</p>
+<p>The Supplementary material is available at <ext-link ext-link-type="uri" xlink:href="https://www.epj-ap.org/10.1051/epjap/">https://www.epj-ap.org/10.1051/epjap/</ext-link>.</p>
+</sec>
+<ref-list>
+<title>References</title>
+<ref id="R1"><label>1.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <string-name><given-names>F.</given-names> <surname>Ogawa</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Sakamoto</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Takeda</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Arai</surname></string-name>, <article-title>A novel-n-typed semiconducting biomaterial</article-title>, <source>Sci. Rep.</source> <volume>12</volume>, <fpage>21899</fpage> (<year>2022</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/s41598-022-26582-4">10.1038/s41598-022-26582-4</ext-link>.</mixed-citation></ref>
+<ref id="R2"><label>2.</label><mixed-citation publication-type="journal"><string-name><given-names>D.</given-names> <surname>Klemm</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Heublein</surname></string-name>, <string-name><given-names>H.-P.</given-names> <surname>Fink</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Bohn</surname></string-name>, <article-title>Cellulose: fascinating biopolymer and sustainable raw material</article-title>, <source>Angew. Chem. Int. Ed. Engl.</source> <volume>44</volume>, <fpage>3358</fpage>&#x2013;<lpage>3393</lpage> (<year>2005</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1002/anie.200460587">10.1002/anie.200460587</ext-link>.</mixed-citation></ref>
+<ref id="R3"><label>3.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Kayamori</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Isogai</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <article-title>n-Type semiconductor with energy storage made from chitosan</article-title>, <source>AIP Advances</source>, <volume>14</volume>, <fpage>035103</fpage> (<year>2024</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1063/5.0188917">10.1063/5.0188917</ext-link>.</mixed-citation></ref>
+<ref id="R4"><label>4.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>N.</given-names> <surname>Kobayashi</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Kumadaki</surname></string-name>, <string-name><given-names>N.</given-names> <surname>Fujima</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <article-title>Schottky-gated transistors using chitosan extracted from marine crab</article-title>, <source>Sci. Rep.</source> <volume>16</volume>, <fpage>1972</fpage> (<year>2026</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/s41598-025-327906-z">10.1038/s41598-025-327906-z</ext-link>.</mixed-citation></ref>
+<ref id="R5"><label>5.</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Seo</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Matsumoto</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Hara</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Minagawa</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Tanioka</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Yako</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Yamagata</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Inoue</surname></string-name>, <article-title>Preparation of polysaccharide nanofiber fabrics by electrospray deposition: additive effects of poly(ethylene oxide)</article-title>, <source>Polym. J.</source> <volume>37/6</volume>, <fpage>391</fpage>&#x2013;<lpage>398</lpage> (<year>2005</year>).</mixed-citation></ref>
+<ref id="R6"><label>6.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Samoto</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Kumadaki</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Takeda</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <article-title>Radical electron-induced cellulose-semiconductors</article-title>, <source>Sci. Rep.</source> <volume>14</volume>. <fpage>8692</fpage> (<year>2024</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/s41598-024-59499-1">10.1038/s41598-024-59499-1</ext-link>.</mixed-citation></ref>
+<ref id="R7"><label>7.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Samoto</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Saito</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <article-title>Electronic role of biosemiconductors with C=O bonds</article-title>, <source>AIP Adv.</source> <volume>15</volume>, <fpage>015010</fpage> (<year>2025</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1063/5.0235319">10.1063/5.0235319</ext-link></mixed-citation></ref>
+<ref id="R8"><label>8.</label><mixed-citation publication-type="book"><string-name><given-names>S. M.</given-names> <surname>Sze</surname></string-name>, <source>Physics of Semiconductor Devices</source>, <edition>2nd ed.</edition> (<publisher-name>John Wiley &#x0026; Sons</publisher-name>, <publisher-loc>New York</publisher-loc>, <year>1981</year>), Chap. 5. ISBN 047109837X.</mixed-citation></ref>
+<ref id="R9"><label>9.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Samoto</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Ono</surname></string-name>, <string-name><given-names>N.</given-names> <surname>Fujima</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <article-title>Characteristics of Schottky-gated field-effect transistors utilizing cellulose nano particles</article-title>, <source>AIP Adv.</source> <volume>15</volume>, <fpage>075047</fpage> (<year>2025</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1063/5.0279007">10.1063/5.0279007</ext-link>.</mixed-citation></ref>
+<ref id="R10"><label>10.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Lundstrom</surname></string-name>, <source>Physics of Nanoscale MOSFET</source> (<year>2008</year>). Available at: <ext-link ext-link-type="uri" xlink:href="https://nanohub.org/resources/5306">https://nanohub.org/resources/5306</ext-link>.</mixed-citation></ref>
+<ref id="R11"><label>11.</label><mixed-citation publication-type="book"><string-name><given-names>J. G.</given-names> <surname>von Hassel</surname></string-name>, <source>Dry Processing of GaAs-based MESFETs and Pseudomorphic HFETs</source> (<publisher-name>Eindhoven University of Technology</publisher-name>, <publisher-loc>Eindhoven, The Netherlands</publisher-loc>, <year>1995</year>). DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.6100/IR435811">10.6100/IR435811</ext-link></mixed-citation></ref>
+<ref id="R12"><label>12.</label><mixed-citation publication-type="journal"><string-name><given-names>Z.</given-names> <surname>Fares</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Saidi</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Aliouat</surname></string-name>, <article-title>Effect of temperature on (I&#x2013;V) statics characteristics of GaAs MESFET</article-title>, <source>J. Phys. Conf. Ser.</source> <volume>758</volume>, <fpage>012011</fpage> (<year>2016</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1088/17426596/758/1/012011">10.1088/17426596/758/1/012011</ext-link>.</mixed-citation></ref>
+<ref id="R13"><label>13.</label><mixed-citation publication-type="journal"><string-name><given-names>N.</given-names> <surname>Soni</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Cecil</surname></string-name>, <article-title>Comparative study of GaN and GaAs MESFET</article-title>, <source>Int. J. Elec. Electr. Eng. Telecom.</source> <volume>3</volume>, <fpage>2319</fpage>&#x2013;<lpage>2518</lpage> (<year>2014</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.3390/en12142663">10.3390/en12142663</ext-link>.</mixed-citation></ref>
+<ref id="R14"><label>14.</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Allen</surname></string-name>, <string-name><given-names>R.S.</given-names> <surname>Dadler</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Alcorn</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Sumakeris</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Glass</surname></string-name>, <string-name><given-names>C.H.</given-names> <surname>Carter</surname></string-name>, <string-name><given-names>Jr. J.</given-names> <surname>Palmour</surname></string-name>, <article-title>Silicon carbide MESFET&#x2019;s for high-power S-band applications</article-title>, <source>Mater. Sci. Forum</source> <volume>264-268</volume>, <fpage>953</fpage>&#x2013;<lpage>956</lpage> (<year>1998</year>).</mixed-citation></ref>
+<ref id="R15"><label>15.</label><mixed-citation publication-type="journal"><source>Semiconductor device, Encyclopedia Britannica</source>, (08 September 2024), available at: <ext-link ext-link-type="uri" xlink:href="https://britannica.com/technology/semiconductor-device">https://britannica.com/technology/semiconductor-device</ext-link></mixed-citation></ref>
+<ref id="R16"><label>16.</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Coskun</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Aljabour</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Sch&#x00F6;fberger</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Hinterreiter</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Stifter</surname></string-name>, <string-name><given-names>N.S.</given-names> <surname>Sariciftci</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Stadleret</surname></string-name>. <article-title>Cofunction of protons as dopant and reactant activates the electrocatalytic hydrogen evolution in emeraldine-polyguanine</article-title>, <source>Adv. Mater. Interfaces</source> <volume>7</volume>, <fpage>1901364</fpage> (<year>2020</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1002/admi.201901364">10.1002/admi.201901364</ext-link>.</mixed-citation></ref>
+<ref id="R17"><label>17.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Samoto</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Sakakibara</surname></string-name>, <string-name><given-names>N.</given-names> <surname>Fujima</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Hashida</surname></string-name>, <article-title>Electronic conduction in water-absorbed kenaf cellulose</article-title>, <source>Sci. Rep.</source> <volume>16</volume>, <fpage>1971</fpage> (<year>2026</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/s41598-025-33249-3">10.1038/s41598-025-33249-3</ext-link>.</mixed-citation></ref>
+<ref id="R18"><label>18.</label><mixed-citation publication-type="journal"><string-name><given-names>T.</given-names> <surname>Samoto</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Yokotsuka</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, <article-title>3rd Research and Development Promotion Committee</article-title>, <source>Cellulose Nanofiber Semiconducting Materials</source>, under the Feasibility Study Program of the New Energy and Industrial Technology Development Organization (NEDO, 23200255-0), 11 March 2025.</mixed-citation></ref>
+<ref id="R19"><label>19.</label><mixed-citation publication-type="journal"><string-name><given-names>A.</given-names> <surname>Kokil</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Yang</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Kumar</surname></string-name>, <article-title>Techniques for characterization of charge carrier mobility in organic semiconductors</article-title>, <source>J. Poly. Sci, Pt. B. Polym. Phys.</source>, <volume>50</volume>, <fpage>1130</fpage>&#x2013;<lpage>1144</lpage> (<year>2012</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1002/polb.23103">10.1002/polb.23103</ext-link>.</mixed-citation></ref>
+<ref id="R20"><label>20.</label><mixed-citation publication-type="journal"><string-name><given-names>L.</given-names> <surname>Kinder</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Kanicki</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Petroff</surname></string-name>, <article-title>Structural ordering and enhanced carrier mobility in organic polymer thin film transistors</article-title>, <source>Synth. Met.</source> <volume>146</volume>, <fpage>181</fpage>&#x2013;<lpage>185</lpage> (<year>2004</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.synthmet.2004.06.024">10.1016/j.synthmet.2004.06.024</ext-link>.</mixed-citation></ref>
+<ref id="R21"><label>21.</label><mixed-citation publication-type="journal"><string-name><given-names>T.</given-names> <surname>Mikie</surname></string-name>, et al., <article-title>Extended <italic>&#x03C0;</italic>-electron delocalization in quinoid-based conjugated polymers boosts intrachain charge carrier transport</article-title>, <source>Chem. Mater.</source> <volume>33</volume>, <fpage>8183</fpage>&#x2013;<lpage>8193</lpage> (<year>2021</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1021/acs.chemmater.1c0272">10.1021/acs.chemmater.1c0272</ext-link>.</mixed-citation></ref>
+<ref id="R22"><label>22.</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Ebata</surname></string-name>, et al., <article-title>Highly soluble [1]benzothieno[3,2-b]benzothiophene (BTBT) derivatives for high-performance, solution-processed organic field-effect transistors</article-title>, <source>J. Am. Chem. Soc.</source> <volume>129</volume>, <fpage>15732</fpage>&#x2013;<lpage>15733</lpage> (<year>2007</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1021/ja074841i">doi.org/10.1021/ja074841i</ext-link></mixed-citation></ref>
+<ref id="R23"><label>23.</label><mixed-citation publication-type="journal"><string-name><given-names>J.</given-names> <surname>Takeya</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Yamagishi</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Tominari</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Hirahara</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Nakazawa</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Nishikawa</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Kawase</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Shimoda</surname></string-name>, <article-title>Very high-mobility organic single-crystal transistors withincrystal conduction channels</article-title>, <source>Appl. Phys. Lett.</source> <volume>90</volume>, <fpage>102120</fpage> (<year>2007</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1063/1.2711393">10.1063/1.2711393</ext-link>.</mixed-citation></ref>
+<ref id="R24"><label>24.</label><mixed-citation publication-type="journal"><string-name><given-names>D.</given-names> <surname>Farka</surname></string-name>, et al., <article-title>Anderson-localization and the Mott-Ioffe-Regel limit in glassymetallic PEDOT</article-title>. <source>Adv. Electron. Mater.</source> <volume>3</volume>, <fpage>1700050</fpage> (<year>2017</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1002/aelm.201700050">10.1002/aelm.201700050</ext-link>.</mixed-citation></ref>
+<ref id="R25"><label>25.</label><mixed-citation publication-type="journal"><string-name><given-names>Y.</given-names> <surname>Iwasa</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Takenobu</surname></string-name>, <source>Organic Transistors, Ouyoubuturi</source>. <volume>77</volume>, <fpage>432</fpage>&#x2013;<lpage>437</lpage> (<year>2008</year>).</mixed-citation></ref>
+<ref id="R26"><label>26.</label><mixed-citation publication-type="journal"><string-name><given-names>J.V.</given-names> <surname>Li</surname></string-name>, <string-name><given-names>A.M.</given-names> <surname>Nardes</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Liang</surname></string-name>, <string-name><given-names>S.E.</given-names> <surname>Shaheen</surname></string-name>, <string-name><given-names>B.A.</given-names> <surname>Gregg</surname></string-name>, <string-name><given-names>D.H.</given-names> <surname>Lev</surname></string-name>, <article-title>Simultaneous measurement of carrier density and mobility of organic semiconductors using capacitance techniques</article-title>, <source>Org. Electro.</source> <volume>12</volume>, <fpage>1879</fpage>&#x2013;<lpage>1885</lpage> (<year>2011</year>).</mixed-citation></ref>
+<ref id="R27"><label>27.</label><mixed-citation publication-type="journal"><string-name><given-names>S.-H.</given-names> <surname>Lo</surname></string-name>, <string-name><given-names>V.-P.</given-names> <surname>Lee</surname></string-name>, <article-title>Numerical analysis of the photoeffects in GaAs MEMFET&#x2019;s</article-title>, <source>IEEE Trans. Electron Dev.</source> <volume>39</volume>, <fpage>1564</fpage>&#x2013;<lpage>1570</lpage> (<year>1992</year>).</mixed-citation></ref>
+<ref id="R28"><label>28.</label><mixed-citation publication-type="journal"><string-name><given-names>T.</given-names> <surname>Jaya</surname></string-name>, <string-name><given-names>V.</given-names> <surname>Kannan</surname></string-name>, <article-title>Analytical model for I-V characteristics of buried gate MESFET</article-title>, <source>Int. J. Adv. Sci. Technol.</source> <volume>17</volume>, <fpage>1</fpage>&#x2013;<lpage>322</lpage> (<year>2010</year>).</mixed-citation></ref>
+<ref id="R29"><label>29.</label><mixed-citation publication-type="journal"><string-name><given-names>C.</given-names> <surname>Ban</surname></string-name>, et al., <article-title>A universal strategy for stretchable polymer nonvolatile memory via tailoring nanostructured surfaces</article-title>, <source>Sci. Rep.</source> <volume>9</volume>, <fpage>10337</fpage> (<year>2019</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/s41598-019-46884-4">10.1038/s41598-019-46884-4</ext-link>.</mixed-citation></ref>
+<ref id="R30"><label>30.</label><mixed-citation publication-type="journal"><string-name><given-names>I.</given-names> <surname>Katsouras</surname></string-name>, et al., <article-title>Controlling the on/off current ratio of ferroelectric field-effect transistors</article-title>, <source>Sci. Rep.</source> <volume>5</volume>, <fpage>12094</fpage> (<year>2015</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/srep12094">10.1038/srep12094</ext-link> (2015).</mixed-citation></ref>
+<ref id="R31"><label>31.</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Li</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Wang</surname></string-name>, <string-name><given-names>S.-T.</given-names> <surname>Han</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Zhou</surname></string-name>, <article-title>Ferroelectric polymers for non-volatile memory devices: a review</article-title>, <source>Polym. Int.</source> <volume>69</volume>, <fpage>533</fpage>&#x2013;<lpage>544</lpage> (<year>2020</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1002/pi.5980">10.1002/pi.5980</ext-link>.</mixed-citation></ref>
+<ref id="R32"><label>32.</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Fujimori</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Mitani</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Ikeda</surname></string-name>, <article-title>High electrical resistivity and permeability of soft magnetic granular alloys</article-title>, <source>IEEE Trans. Mag.</source> <volume>30</volume>, <fpage>4779</fpage>&#x2013;<lpage>4781</lpage> (<year>1994</year>).</mixed-citation></ref>
+<ref id="R33"><label>33.</label><mixed-citation publication-type="journal"><string-name><given-names>N.</given-names> <surname>Soni</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Cecil</surname></string-name>, <article-title>Comparative study of GaN and GaAs MESFET</article-title>, <source>Int. J. Elec. Electr. Eng. Telecom.</source> <volume>3</volume>, <fpage>2319</fpage>&#x2013;<lpage>2518</lpage> (<year>2014</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.3390/en12142663">10.3390/en12142663</ext-link>.</mixed-citation></ref>
+<ref id="R34"><label>34.</label><mixed-citation publication-type="journal"><string-name><given-names>V.</given-names> <surname>Pala</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Peng</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Wright</surname></string-name>, <string-name><given-names>M.M.</given-names> <surname>Hella</surname></string-name>, <string-name><given-names>T.P.</given-names> <surname>Chow</surname></string-name>, <article-title>Integrated high-frequency power converters based on GaAs pHEMT: Technology characterization and design examples</article-title>, <source>Pow. Electr. (Trans. IEEE)</source> <volume>27</volume>, <fpage>2644</fpage>&#x2013;<lpage>2656</lpage> (<year>2012</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1109/TPEL.2011.2174803">10.1109/TPEL.2011.2174803</ext-link>.</mixed-citation></ref>
+<ref id="R35"><label>35.</label><mixed-citation publication-type="journal"><string-name><given-names>M.</given-names> <surname>Fukuhara</surname></string-name>, et al., <article-title>Amorphous cellulose nanofiber supercapacitors with voltagecharging performance</article-title>, <source>Sci. Rep.</source> <volume>12</volume>, <fpage>5619</fpage> (<year>2022</year>). <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1038/s41598-022-09649-0">10.1038/s41598-022-09649-0</ext-link>.</mixed-citation></ref>
+<ref id="R36"><label>36.</label><mixed-citation publication-type="journal"><string-name><given-names>H.</given-names> <surname>Hasegawa</surname></string-name>, <article-title>Present status and future of GaAs high-speed device and integrated circuit technology</article-title>, <source>Jyohoushori</source> <volume>25</volume>, <fpage>37</fpage>&#x2013;<lpage>46</lpage> (<year>1984</year>).</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

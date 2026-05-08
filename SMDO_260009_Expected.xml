@@ -1,0 +1,2553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//EDP//DTD EDP Publishing JATS v1.0 20130606//EN" "JATS-edppublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" article-type="research-article" dtd-version="1.0" xml:lang="en">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">smdo</journal-id>
+<journal-title-group>
+<journal-title>International Journal for Simulation and Multidisciplinary Design Optimization</journal-title>
+<abbrev-journal-title abbrev-type="publisher">Int. J. Simul. Multidisci. Des. Optim.</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">1779-6288</issn>
+<publisher><publisher-name>EDP Sciences</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">*</article-id>
+<article-id pub-id-type="publisher-id">smdo260009</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Research Article</subject>
+</subj-group></article-categories>
+<title-group>
+<article-title xml:lang="en">Engineering-objective-driven optimization modeling and decision analysis of cable force adjustment</article-title>
+</title-group>
+<contrib-group content-type="authors">
+<contrib contrib-type="author" corresp="yes">
+<name><surname>Xu</surname><given-names>Yufeng</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+<xref ref-type="corresp" rid="FN1">&#x002A;</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Liu</surname><given-names>Ao</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Wang</surname><given-names>Qilong</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Cherouat</surname><given-names>Abdelhakim</given-names></name>
+<xref rid="AFF2" ref-type="aff">2</xref>
+</contrib>
+</contrib-group>
+<aff id="AFF1"><label>1</label><addr-line><institution>School of Civil Engineering and Transportation, South China University of Technology</institution>, <named-content content-type="city">Guangzhou</named-content> <named-content content-type="postcode">510630</named-content>, <named-content content-type="state">Guangdong</named-content>, <country>PR China</country></addr-line></aff>
+<aff id="AFF2"><label>2</label><addr-line><institution>Charles Delaunay Institute, University of Technology of Troyes</institution>, <named-content content-type="street">12 rue Marie Curie</named-content>, <named-content content-type="postbox">BP 2060-10010</named-content> <named-content content-type="city">Troyes</named-content>, <country>France</country></addr-line></aff>
+<author-notes>
+<corresp id="FN1"><label>&#x002A;</label> e-mail: <email>xuyf@scut.edu.cn</email></corresp>
+</author-notes>
+<pub-date date-type="collection" publication-format="electronic"><year>2025</year></pub-date><volume>0</volume><issue>0</issue>
+<permissions>
+<copyright-statement>&#x00A9; Y. Xu, Published by EDP Sciences, 2026</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>Y. Xu, published by EDP Sciences</copyright-holder><license license-type="open-access"><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0">https://creativecommons.org/licenses/by/4.0</ext-link>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>
+<abstract xml:lang="en">
+<p>Cable force adjustment in cable-stayed bridges is a multivariable engineering decision problem constrained by both structural accuracy and construction efficiency. Existing studies often adopt fixed optimization paradigms, overlooking the influence of engineering objectives on the structure of optimization models. This study establishes a unified physical mapping between cable force adjustments and structural responses using an influence matrix and proposes an engineering-objective-driven optimization modeling framework. Under the same physical model, accuracy-oriented continuous optimization and efficiency-oriented discrete optimization formulations are clearly distinguished. The former minimizes overall response deviations, while the latter minimizes the number of adjusted cables within allowable error limits. Case studies demonstrate that the two formulations induce dense and sparse optimal solution structures, respectively, due to fundamental differences in decision variables, objective functions, and feasible regions driven by engineering objectives. The results indicate that cable force adjustment should be modeled as an engineering-objective-driven optimization problem, with the optimization paradigm selected at the modeling stage in accordance with engineering intent.</p>
+</abstract>
+<kwd-group xml:lang="en">
+<title>Keywords</title>
+<kwd>Cable force adjustment</kwd>
+<kwd>influence matrix</kwd>
+<kwd>continuous optimization</kwd>
+<kwd>discrete optimization</kwd>
+</kwd-group>
+<counts>
+<fig-count count="14"/>
+<table-count count="7"/>
+<equation-count count="24"/>
+<ref-count count="22"/>
+<page-count count="34"/>
+</counts>
+<custom-meta-group>
+<custom-meta>
+<meta-name>idline</meta-name>
+<meta-value>Int. J. Simul. Multidisci. Des. Optim. <bold>0</bold>, 0 (2026)</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>cover_date</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>first_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>last_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="S1" sec-type="intro">
+<label>1.</label>
+<title>Introduction</title>
+<p>In complex engineering systems, translating practical requirements into solvable optimization problems is a crucial step. It connects structural analysis models, construction constraints, and engineering decisions. Unlike iterative parameter tuning based on experience, optimization modeling clearly defines decision variables, objective functions, and constraints. This approach frames engineering problems within a clear mathematical framework. It also helps in selecting suitable optimization paradigms and solution strategies [<xref ref-type="bibr" rid="R1">1</xref>&#x2013;<xref ref-type="bibr" rid="R5">5</xref>]. Advances continue in multidisciplinary coupled analysis, high-fidelity simulation, and surrogate modeling techniques. The focus of engineering optimization is gradually shifting. Previously, it centered mainly on algorithms. Now, it emphasizes a modeling-driven perspective. This new approach prioritizes consistency between a problem&#x2019;s structure and its decision semantics.</p>
+<p>In bridge engineering, cable force adjustment in cable-stayed bridges provides a representative application of optimization modeling. By tensioning or releasing selected stay cables, the internal force distribution of the cable system is modified to control girder geometry, pylon&#x2013;girder force states, and the target completed-bridge configuration. Owing to strong cable&#x2013;structure coupling, local cable adjustments often induce global structural responses, making cable force adjustment a highly system-dependent problem. Moreover, during construction, cable adjustment is constrained by limited working windows, tensioning increments, equipment capacity, and construction costs, which renders it an implementation-oriented optimization decision problem rather than a purely structural inverse analysis [<xref ref-type="bibr" rid="R6">6</xref>,<xref ref-type="bibr" rid="R7">7</xref>].</p>
+<p>Early studies mainly employed influence matrix or sensitivity analysis methods to establish approximately linear relationships between cable force variations and structural responses and to determine adjustment schemes through inverse or iterative procedures. These methods are computationally efficient, physically interpretable, and provide a unified physical mapping basis for subsequent optimization modeling [<xref ref-type="bibr" rid="R6">6</xref>,<xref ref-type="bibr" rid="R8">8</xref>,<xref ref-type="bibr" rid="R9">9</xref>]. However, they typically rely on idealized assumptions such as continuously adjustable cable forces and negligible adjustment costs, which limits their ability to represent practical engineering decision preferences when construction organization, schedule control, and risk management become dominant considerations.</p>
+<p>Recent bridge studies further indicate that relying solely on a single deterministic model is often insufficient to represent uncertainty and scenario variability in practical engineering. Some researchers have therefore constructed populations of perturbed bridge models and combined them with transfer learning to improve the transferability and generalization of learned structural mappings across numerical, experimental, and real bridge cases [<xref ref-type="bibr" rid="R10">10</xref>, <xref ref-type="bibr" rid="R11">11</xref>]. Although these studies mainly focus on structural identification and damage detection, they convey a common methodological implication: the effectiveness of solving engineering problems depends not only on the optimization algorithm itself but also on whether the underlying physical mapping model can accommodate complex scenarios and practical demands. This insight is equally relevant to cable force adjustment in cable-stayed bridges.</p>
+<p>With the development of optimization theory and computational techniques, cable force adjustment problems have increasingly been formulated as continuous optimization models that account for geometric nonlinearity, construction stage effects, and time-dependent material behavior, with the minimization of geometric or internal force deviations as the primary objective [<xref ref-type="bibr" rid="R12">12</xref>&#x2013;<xref ref-type="bibr" rid="R16">16</xref>]. While such approaches can significantly improve the accuracy of the target completed-bridge state [<xref ref-type="bibr" rid="R14">14</xref>,<xref ref-type="bibr" rid="R16">16</xref>], they often yield solutions involving small adjustments applied to many cables, which, although mathematically favorable, may increase construction complexity and reduce implementation efficiency in practice [<xref ref-type="bibr" rid="R17">17</xref>&#x2013;<xref ref-type="bibr" rid="R19">19</xref>].</p>
+<p>To address this limitation, recent studies have integrated engineering feasibility into optimization modeling. Specific methods include introducing construction costs, adjustment frequency, and sparsity constraints. Some also discretize adjustment actions within the influence matrix framework [<xref ref-type="bibr" rid="R4">4</xref>,<xref ref-type="bibr" rid="R5">5</xref>,<xref ref-type="bibr" rid="R20">20</xref>]. Within allowable structural response deviations, these approaches achieve a better balance between completed-bridge accuracy and construction efficiency [<xref ref-type="bibr" rid="R20">20</xref>,<xref ref-type="bibr" rid="R21">21</xref>]. This clearly shows that different engineering objectives directly shape the structure of optimization models and the nature of their optimal solutions. A similar trend can also be observed in recent cable-related studies. Some researchers have pointed out that conventional vibration-based cable force identification often requires repeated iterations and finite element analyses in practice. To improve efficiency and applicability, digital twin and transfer learning strategies have been introduced, where large numerical datasets are used for pre-training and a small amount of field data is then used for calibration [<xref ref-type="bibr" rid="R22">22</xref>]. Although this line of research does not directly address cable force adjustment optimization, it still suggests that once the engineering goal shifts from theoretical inversion to robust field-oriented decision support, the way the model is constructed becomes a key factor influencing the final outcome.</p>
+<p>Cable force adjustment in cable-stayed bridges should therefore be regarded as an optimization-based engineering decision problem under a unified physical mapping framework. It is not merely an inverse structural analysis task. Engineering priorities, such as accuracy control, construction efficiency, and implementability, directly affect the modeling of decision variables, objective functions, and constraints. As a result, cable force adjustment problems may exhibit distinct mathematical structures at the optimization level.</p>
+<p>However, existing studies mainly focus on specific algorithms or individual engineering cases, while systematic investigations into objective-driven modeling transformations remain limited. To address this gap, this study makes three main contributions within a unified influence-matrix framework. First, cable force adjustment is reinterpreted as an engineering-objective-driven optimization decision problem rather than a purely inverse structural analysis task. Second, two fundamentally different formulations are systematically established and compared under the same physical mapping, namely an accuracy-oriented continuous optimization model and an efficiency-oriented discrete optimization model, which clarifies the distinction of the present work from existing continuous, sparse, and mixed-integer optimization approaches at the modeling level. Third, through representative engineering case studies, the study reveals how different engineering objectives govern model structure, solution characteristics, and practical decision outcomes. These findings provide modeling-based guidance for rational cable force adjustment decisions under complex construction constraints.</p>
+<p>The remainder of this paper is organized as follows. <xref ref-type="sec" rid="S2">Section 2</xref> establishes a unified cable force&#x2013;structural response influence matrix model. Based on this physical mapping, the accuracy-oriented continuous optimization model and the efficiency-oriented discrete optimization model are formulated, including their objective functions, constraints, and solution methods. <xref ref-type="sec" rid="S3">Section 3</xref> presents engineering case studies and compares the two optimization models in terms of accuracy, adjustment scale, and practical implementability. <xref ref-type="sec" rid="S4">Section 4</xref> discusses the applicability and engineering implications of the two optimization models. Finally, the main conclusions are summarized, and future research directions are outlined.</p>
+</sec>
+<sec id="S2">
+<label>2.</label>
+<title>Methodology</title>
+<sec id="S21">
+<label>2.1.</label>
+<title>Unified modeling framework based on the influence matrix</title>
+<p>Cable force adjustment is typically carried out during the construction phase or the completed-bridge control stage. At this point, the structural state is already close to the target configuration. Under these conditions, cable force variations remain relatively small. Therefore, the structural response can be reasonably approximated using a first-order linear mapping around the current equilibrium state [<xref ref-type="bibr" rid="R7">7</xref>, <xref ref-type="bibr" rid="R14">14</xref>, <xref ref-type="bibr" rid="R15">15</xref>]. Based on this engineering assumption, a unified physical relationship between cable force adjustment and structural response can be established.</p>
+<p>The linearized relationship is expressed as:
+<disp-formula id="FD1">
+<label>(1)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq1" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mo>=</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq1" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq1.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where &#x0394;<italic><bold>T</bold></italic> denotes the cable force adjustment vector, &#x0394;<italic><bold>R</bold></italic> represents the corresponding structural response variation, and <italic>J</italic> is the cable force&#x2013;structural response influence matrix. The (<italic>j</italic>, <italic>i</italic>)<sub><italic>th</italic></sub> element of <bold><italic>J</italic></bold> quantifies the linearized influence of a unit force variation in the <italic>i</italic>th cable on the <italic>j</italic>th structural response component, which can be obtained using the unit perturbation method or sensitivity analysis within a finite element model [<xref ref-type="bibr" rid="R7">7</xref>,<xref ref-type="bibr" rid="R13">13</xref>].</p>
+<p>From an optimization modeling perspective, Equation <xref ref-type="disp-formula" rid="FD1">(1)</xref> serves as a unified physical mapping layer for different cable force adjustment optimization models. In subsequent formulations, the physical model remains unchanged, while differences among optimization problems arise solely from the definition of decision variable attributes, objective functions, and constraints.</p>
+</sec>
+<sec id="S22">
+<label>2.2.</label>
+<title>Definition of decision variables and response space</title>
+<p>Within the unified influence matrix framework, the cable force adjustment problem can be naturally formulated as an optimization problem. The cable force increment &#x0394;<bold><italic>T</italic></bold> defines the decision space, while the structural response deviation defines the response space. Let <bold><italic>R</italic></bold><sub>0</sub> denote the current structural response vector and <bold><italic>R</italic></bold><sub><italic>t</italic></sub> the target structural response vector. The response deviation after cable adjustment can be expressed as:
+<disp-formula id="FD2">
+<label>(2)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq2" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">e</mml:mi></mml:mrow><mml:mo>=</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mi>t</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mi>t</mml:mi></mml:msub><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq2" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq2.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula>
+<disp-formula id="FD3">
+<label>(3)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq3" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi>e</mml:mi><mml:mo>=</mml:mo><mml:msup><mml:mrow><mml:mo>[</mml:mo><mml:msub><mml:mi>e</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:msub><mml:mi>e</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>&#x22EF;</mml:mo><mml:msub><mml:mi>e</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>]</mml:mo></mml:mrow><mml:mi>T</mml:mi></mml:msup><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq3" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq3.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>This formulation directly connects optimization decision variables to engineering control indicators. It allows cable force adjustment to be described within a unified mathematical framework. By appropriately selecting response components, the model can be applied to girder geometry control, cable force deviation control, or multi-response coupled control.</p>
+<p>It is important to note that this response representation applies to both continuous and discrete decision formulations. Differences in optimization paradigms do not originate from the physical mapping itself. Instead, they arise from the modeling of decision variables. In this sense, the proposed framework decouples the physical system from the optimization model at the mathematical-structure level. This provides a consistent basis for the unified description and comparative analysis of cable force adjustment problems under different engineering objectives.</p>
+</sec>
+<sec id="S23">
+<label>2.3.</label>
+<title>Accuracy-oriented continuous optimization model</title>
+<sec id="S231">
+<label>2.3.1.</label>
+<title>Objective function definition</title>
+<p>Under accuracy-oriented engineering conditions, the main goal of cable force adjustment is to minimize the overall deviation of structural responses from the target state. Here, cable force increments are treated as continuous decision variables. This allows multiple cables to be adjusted simultaneously in a coordinated manner.</p>
+<p>The objective function of an accuracy-oriented cable force adjustment problem is formulated in the structural response deviation space. A commonly adopted form is the minimization of the overall deviation [<xref ref-type="bibr" rid="R14">14</xref>], expressed as
+<disp-formula id="FD4">
+<label>(4)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq4" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msub><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo movablelimits="true" form="prefix">min</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">&#x0394;</mml:mi></mml:mrow><mml:mi>T</mml:mi></mml:mrow></mml:msub><mml:msub><mml:mi>f</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">&#x0394;</mml:mi></mml:mrow><mml:mi>T</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:munderover><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo>&#x2211;</mml:mo></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:munderover><mml:mo>&#x2061;</mml:mo><mml:mrow><mml:mo>|</mml:mo><mml:msub><mml:mi>e</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq4" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq4.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>e</italic><sub><italic>i</italic></sub> denotes the deviation of the <italic>i</italic><sub><italic>th</italic></sub> structural response component. This objective effectively reduces the global error level and has a clear physical interpretation in engineering practice. When different structural response components exhibit different engineering priorities, a weighted objective function is commonly employed to reflect their relative importance [<xref ref-type="bibr" rid="R7">7</xref>, <xref ref-type="bibr" rid="R17">17</xref>]:
+<disp-formula id="FD5">
+<label>(5)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq5" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:msubsup><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo>&#x2211;</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:msubsup><mml:msub><mml:mi>&#x03C9;</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mrow><mml:mo>|</mml:mo><mml:msub><mml:mi>e</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq5" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq5.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>&#x03C9;</italic><sub><italic>i</italic></sub> is the weighting coefficient representing the engineering priority of the <italic>i</italic><sub><italic>th</italic></sub> response component. In addition, to suppress localized abnormal responses and improve the overall balance of the structural state, deviation&#x2013;dispersion-based objective functions have been introduced in some studies [<xref ref-type="bibr" rid="R17">17</xref>, <xref ref-type="bibr" rid="R21">21</xref>]. Let the mean deviation be defined as
+<disp-formula id="FD6">
+<label>(6)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq6" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mrow class="MJX-TeXAtom-ORD"><mml:mover><mml:mi>e</mml:mi><mml:mo stretchy="false">&#x00AF;</mml:mo></mml:mover></mml:mrow><mml:mo>=</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mi>n</mml:mi></mml:mfrac><mml:msubsup><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo>&#x2211;</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:msubsup><mml:msub><mml:mi>e</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq6" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq6.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>n</italic> is the number of response components selected. The objective function based on the standard deviation of response deviations is then given by
+<disp-formula id="FD7">
+<label>(7)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq7" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-tex-mathit" mathvariant="italic">&#x0394;</mml:mi></mml:mrow><mml:mi class="MJX-tex-mathit" mathvariant="italic">T</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>3</mml:mn></mml:mrow></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:msqrt><mml:mfrac><mml:mn>1</mml:mn><mml:mi>n</mml:mi></mml:mfrac><mml:msubsup><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo>&#x2211;</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:msubsup><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>e</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mover><mml:mi>e</mml:mi><mml:mo stretchy="false">&#x00AF;</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:msqrt><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq7" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq7.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>This formulation promotes a more uniform adjustment by reducing dispersion among response components, thereby preventing excessive adjustment of certain indicators while others remain insufficiently controlled.</p>
+<p>Although the above objective functions emphasize different control perspectives, they are all continuous and differentiable in mathematical structure. Accordingly, the present accuracy-oriented continuous optimization model is mathematically classified as a constrained continuous optimization problem.</p>
+</sec>
+<sec id="S232">
+<label>2.3.2.</label>
+<title>Constraints and feasible region</title>
+<p>In accuracy-oriented cable force adjustment, constraints mainly arise from structural safety requirements and construction feasibility. From an optimization modeling perspective, these constraints jointly act on the cable force increment vector and define the feasible region of the decision space.</p>
+<p>First, safety and feasibility constraints must be imposed on the cable force state after adjustment. Specifically, the adjusted force of each stay cable should satisfy:
+<disp-formula id="FD8">
+<label>(8)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq8" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow></mml:msubsup><mml:mo>&#x2264;</mml:mo><mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msub><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2264;</mml:mo><mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:msubsup><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>2</mml:mn><mml:mo>,</mml:mo><mml:mo>&#x22EF;</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq8" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq8.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <inline-formula id="FI1"><alternatives><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="mml_eq9">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mi>i</mml:mi><mml:mn>0</mml:mn></mml:msubsup></mml:math>
+<inline-graphic id="img_eq9" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq9.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives></inline-formula> is the initial cable force, and <inline-formula id="FI2"><alternatives><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="mml_eq10">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mi>i</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo movablelimits="true" form="prefix">min</mml:mo></mml:mrow></mml:msubsup></mml:math>
+<inline-graphic id="img_eq10" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq10.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives></inline-formula> and <inline-formula id="FI3"><alternatives><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="mml_eq11">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mi>i</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:msubsup></mml:math>
+<inline-graphic id="img_eq11" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq11.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives></inline-formula> denote the allowable lower and upper bounds, respectively. This constraint prevents force exceedance and ensures compliance with structural and construction safety requirements. In addition, cable forces must remain positive and within material and structural capacity limits throughout the adjustment process.</p>
+<p>To avoid excessive internal force or displacement responses in critical components such as girders and pylons, response constraints can be introduced based on the influence matrix or sensitivity matrix, generally expressed as:
+<disp-formula id="FD9">
+<label>(9)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq12" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi mathvariant="bold-italic">C</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">&#x0394;</mml:mi></mml:mrow><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>&#x2264;</mml:mo><mml:mi mathvariant="bold-italic">d</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq12" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq12.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <bold><italic>J</italic></bold> represents the linear or near-linear mapping between cable force increments and structural responses, while matrix <bold><italic>C</italic></bold> and vector <bold><italic>d</italic></bold> define safety control indicators and their allowable limits.</p>
+<p>Under accuracy-oriented conditions, all constraints are formulated as continuous inequalities within the decision space. They do not change the continuous nature of the decision variables. Instead, these constraints restrict the boundaries of the feasible region. This guides the optimization solution toward domains that are both safe and practical to implement. From a topological perspective, the feasible region therefore remains continuous.</p>
+<p>Based on the formulation above, the accuracy-oriented cable force adjustment problem can be categorized as a constrained continuous optimization problem. Gradient-based algorithms, such as sequential quadratic programming [<xref ref-type="bibr" rid="R14">14</xref>,<xref ref-type="bibr" rid="R16">16</xref>], are particularly suitable for solving this type of problem. They fully utilize the continuous mapping between cable forces and structural responses. This enables them to achieve high-precision control. However, the resulting optimal solutions typically involve small, coordinated adjustments applied to multiple stay cables.</p>
+</sec>
+</sec>
+<sec id="S24">
+<label>2.4.</label>
+<title>Efficiency-oriented discrete optimization model</title>
+<sec id="S241">
+<label>2.4.1.</label>
+<title>Objective function definition</title>
+<p>Under engineering conditions with tight schedules or strict construction constraints, the goal of cable force adjustment changes. The emphasis shifts from achieving the highest accuracy to improving adjustment efficiency.</p>
+<p>In this situation, the key decision is no longer how much each cable should be adjusted. Instead, the main question is which cables should be adjusted [<xref ref-type="bibr" rid="R17">17</xref>, <xref ref-type="bibr" rid="R20">20</xref>]. This shift requires a transition from continuous adjustment modeling to a discrete optimization formulation centered on cable selection.</p>
+<p>To represent this engineering feature, a binary decision variable <italic>x</italic><sub><italic>i</italic></sub> is introduced to indicate whether the <italic>i</italic><sub><italic>th</italic></sub> stay cable participates in adjustment:
+<disp-formula id="FD10">
+<label>(10)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq13" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msub><mml:mi>x</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mrow><mml:mo>{</mml:mo><mml:mtable rowspacing="4pt" columnspacing="1em"><mml:mtr><mml:mtd><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mtext>if the</mml:mtext><mml:mtext>&#xA0;</mml:mtext><mml:msub><mml:mi>i</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mtext>th</mml:mtext></mml:mrow></mml:msub><mml:mtext>&#xA0;</mml:mtext><mml:mtext>cable is adjusted</mml:mtext></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:mn>0</mml:mn><mml:mo>,</mml:mo><mml:mtext>otherwise</mml:mtext></mml:mtd></mml:mtr></mml:mtable><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>2</mml:mn><mml:mo>,</mml:mo><mml:mo>&#x22EF;</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi><mml:mo>.</mml:mo><mml:mo fence="true" stretchy="true"></mml:mo></mml:mrow></mml:math>
+<inline-graphic id="img_eq13" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq13.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>This variable explicitly captures the cable selection behavior seen in engineering practice. It integrates the &#x201C;whether-to-adjust&#x201D; decision directly into the optimization model. In addition, a continuous variable &#x0394;<bold><italic>T</italic></bold><sub><bold><italic>i</italic></bold></sub> is introduced to represent the adjustment magnitude of the selected cable. In this way, the model distinguishes between the discrete decision of cable selection and the continuous decision of adjustment magnitude.</p>
+<p>In practical construction, the discreteness of cable adjustment is mainly reflected in the decision of which cables should be adjusted, whereas the adjustment magnitude of each selected cable is usually restricted within an allowable engineering range. To reflect this implementation feature, the adjustment magnitude of the <italic>i</italic><sub><italic>th</italic></sub> stay cable is represented by &#x0394;<bold><italic>T</italic></bold><sub><bold><italic>i</italic></bold></sub>, while the following coupling constraint is imposed between &#x0394;<bold><italic>T</italic></bold><sub><bold><italic>i</italic></bold></sub> and <italic>x</italic><sub><italic>i</italic></sub>:
+<disp-formula id="FD11">
+<label>(11)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq14" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mo>&#x2212;</mml:mo><mml:mi>&#x03B4;</mml:mi><mml:msub><mml:mi>x</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2264;</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2264;</mml:mo><mml:mi>&#x03B4;</mml:mi><mml:msub><mml:mi>x</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>2</mml:mn><mml:mo>,</mml:mo><mml:mo>&#x22EF;</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi></mml:math>
+<inline-graphic id="img_eq14" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq14.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>&#x03B4;</italic> is a prescribed upper bound on the adjustment magnitude of each selected cable. This means that when <italic>x</italic><sub><italic>i</italic></sub> = 0, no adjustment is allowed for the <italic>i</italic>th stay cable, whereas when <italic>x</italic><sub><italic>i</italic></sub> = 1, the adjustment magnitude &#x0394;<bold><italic>T</italic></bold><sub><italic>i</italic></sub> can vary continuously within the prescribed engineering bound <italic>&#x03B4;</italic>. In this sense, the discrete character of the model lies in the cable-selection decision, while the actual adjustment magnitude remains continuous within an allowable range.</p>
+<p>The parameter <italic>&#x03B4;</italic> controls the allowable local adjustment range and therefore affects both the feasible region and the final optimization decision. A smaller <italic>&#x03B4;</italic> imposes stricter limits on the adjustment magnitude of each selected cable, which may increase the number of required adjusted cables or even lead to infeasibility under tight response constraints. By contrast, a larger <italic>&#x03B4;</italic> enlarges the feasible adjustment space and may reduce the number of selected cables, but it can also increase the risk of excessive local force correction and construction difficulty. Therefore, <italic>&#x03B4;</italic> should be determined by balancing feasibility, construction safety, and adjustment efficiency according to practical engineering requirements. In the present study, <italic>&#x03B4;</italic> is taken as 500 kN in Case II as a practical construction-control limit.</p>
+<p>In efficiency-oriented cable force adjustment, the optimization objective is commonly defined as the minimization of adjustment workload or the number of adjusted cables:
+<disp-formula id="FD12">
+<label>(12)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq15" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">i</mml:mi><mml:mi mathvariant="bold">n</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>x</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:mi>f</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:mi>x</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:msub><mml:mi>x</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq15" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq15.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>This objective directly reflects the engineering demand for construction efficiency and operational simplicity. Unlike accuracy-oriented formulations, structural response deviations are not explicitly minimized in the objective function but are instead controlled through constraints. From a mathematical perspective, this shifts accuracy control from the objective function to the feasible region, allowing the optimization to focus exclusively on efficiency.</p>
+</sec>
+<sec id="S242">
+<label>2.4.2.</label>
+<title>Structural Response and Safety Constraints</title>
+<p>Under efficiency-oriented decision conditions, structural responses can still be represented using a first-order linearization based on the influence matrix:
+<disp-formula>
+<label>(1)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq16" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mo>=</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq16" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq16.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where &#x0394;<bold><italic>T</italic></bold> denotes the vector of cable force adjustment magnitudes. To ensure that the adjusted structural state satisfies engineering requirements, allowable threshold constraints are imposed on the structural response deviation:
+<disp-formula id="FD13">
+<label>(13)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq17" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mrow><mml:mo>|</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>&#x2264;</mml:mo><mml:mi>&#x03B5;</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq17" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq17.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>&#x03B5;</italic> is the allowable structural response deviation vector. This constraint explicitly embeds completed-bridge accuracy and safety requirements into the definition of the feasible region by limiting post-adjustment structural response deviations.</p>
+<p>In addition to response constraints, safety and feasibility constraints on cable force states during adjustment must also be enforced, identical to those defined in Eq.<xref ref-type="disp-formula" rid="FD8">(8)</xref> for the accuracy-oriented model. Under the present formulation, the binary decision variables <italic>x</italic><sub><italic>i</italic></sub> determine which cables are adjusted, while the continuous variables &#x0394;<bold><italic>T</italic></bold><sub><bold><italic>i</italic></bold></sub> give the corresponding adjustment magnitudes. Consequently, with the minimization of the number of adjusted cables as the objective, the efficiencyoriented cable force adjustment model is formulated as a mixed-integer optimization problem. Its optimal solution typically exhibits a sparse pattern in which only a limited number of stay cables are adjusted, offering clear advantages in construction feasibility and operational efficiency.</p>
+</sec>
+</sec>
+<sec id="S25">
+<label>2.5.</label>
+<title>Relationship between the two optimization models</title>
+<p>For clarity, the two formulations considered in this study are hereafter referred to as the accuracy-oriented continuous optimization model and the efficiency-oriented discrete optimization model, respectively. The terms &#x201C;accuracy-oriented&#x201D; and &#x201C;efficiency-oriented&#x201D; describe the dominant engineering objectives, whereas &#x201C;continuous&#x201D; and &#x201C;discrete&#x201D; refer to the mathematical characteristics of the decision variables and formulation structures. Both formulations are built upon the same influence matrix-based physical mapping. Their differences do not arise from the structural model itself but from the distinct ways engineering objectives are expressed at the optimization modeling level.</p>
+<p>The former achieves high-precision control through dense and coordinated adjustments of multiple cables. The latter improves construction efficiency by enforcing sparse decision-making focused on cable selection. These two models differ fundamentally in terms of decision variable attributes, objective function structure, and feasible region topology. Therefore, the choice between the two formulations should be made at the modeling stage according to engineering objectives, rather than compensated for at the solution stage through algorithmic tuning.</p>
+<p>By systematically distinguishing these two classes of optimization problems within a unified influence matrix framework, structural mismatches between optimization models and practical implementation requirements can be avoided under complex engineering conditions. This provides a clear decision-oriented basis for the rational formulation of cable force adjustment optimization models and the selection of appropriate solution strategies.</p>
+</sec>
+</sec>
+<sec id="S3">
+<label>3.</label>
+<title>Case studies and comparative analysis</title>
+<sec id="S31">
+<label>3.1.</label>
+<title>Case setup and analytical framework</title>
+<p>To validate the applicability of the proposed engineering-objective-driven optimization framework for cable force adjustment, two representative bridge engineering projects are selected for comparative analysis. Both cases are typical in their structural configuration and engineering background. However, their engineering objectives during the cable force adjustment stage differ significantly.</p>
+<p>In the first case, the primary goal is to achieve high completed-bridge accuracy. Construction conditions here are relatively unconstrained. In contrast, the second case operates under strict schedule and construction organization limits. Here, adjustment efficiency and practical implementability become the dominant considerations.</p>
+<p>The purpose of these case studies is not to compare the structural performance of different bridge systems. Instead, we aim to investigate how distinct engineering objectives lead to different cable adjustment decisions. This is examined under a unified physical modeling basis, using the two optimization models. Both optimization models are established within the same influence matrix framework. They differ only in the attributes of decision variables and the formulation of their objective functions.</p>
+</sec>
+<sec id="S32">
+<label>3.2.</label>
+<title>Case I: accuracy-oriented cable force adjustment</title>
+<sec id="S321">
+<label>3.2.1.</label>
+<title>Engineering background</title>
+<p>Case I involves a pedestrian bridge whose main span is a half-through steel arch bridge with a span of 196 m and a rise of 56 m, corresponding to a rise-to-span ratio of 1/3.4. The arch ribs are inclined at an angle of 10<sup>&#x2218;</sup>. The approach bridges on both sides consist of two-span continuous steel box girders with a span arrangement of 2 &#x00D7; 40 m. The elevation view and plan view of the bridge are shown in <xref ref-type="fig" rid="F1">Fig. 1</xref> and <xref ref-type="fig" rid="F2">2</xref>. The upper anchorage of each hanger is a fixed anchorage, connected to the arch rib through lug plates and pin shafts, while the lower anchorage serves as the tensioning end and is connected to the girder via an integral anchor head and anchorage plate. The bridge is equipped with a total of 23 hangers, each with a tensile strength of 1860 MPa. The hanger numbering scheme is illustrated in <xref ref-type="fig" rid="F3">Fig. 3</xref>. The corresponding finite element model of the bridge is shown in <xref ref-type="fig" rid="F4">Fig. 4</xref>.</p>
+<fig id="F1" position="float">
+<label>Fig. 1</label>
+<caption><p>General elevation layout of the bridge (Case I).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig1.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig1.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig1_small.jpg"/></alternatives>
+</fig>
+<fig id="F2" position="float">
+<label>Fig. 2</label>
+<caption><p>General plan layout of the bridge (Case I).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig2.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig2.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig2_small.jpg"/></alternatives>
+</fig>
+<fig id="F3" position="float">
+<label>Fig. 3</label>
+<caption><p>Stay cable numbering layout of the bridge (Case I).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig3.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig3.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig3_small.jpg"/></alternatives>
+</fig>
+<fig id="F4" position="float">
+<label>Fig. 4</label>
+<caption><p>Finite element model of the entire bridge (Case I).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig4.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig4.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig4_small.jpg"/></alternatives>
+</fig>
+<p>Following the actual cable tensioning procedure, a significant discrepancy was observed between the calculated and measured cable forces after the first full-stage tensioning. A comparison between the measured cable forces and the theoretical values is presented in <xref ref-type="table" rid="T1">Table 1</xref> and <xref ref-type="fig" rid="F5">Fig. 5</xref>.</p>
+<table-wrap id="T1" position="float">
+<label>Table 1.</label>
+<caption><p>Measured and theoretical cable forces before adjustment (Case I).</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center">Measured cable force (kN)</th>
+<th align="center">Theoretical cable force (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+<th align="center">Deviation (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">273</td>
+<td align="center">587</td>
+<td align="center">314</td>
+<td align="center">53.5</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">263</td>
+<td align="center">608</td>
+<td align="center">345</td>
+<td align="center">56.7</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">263</td>
+<td align="center">556</td>
+<td align="center">293</td>
+<td align="center">52.7</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">349</td>
+<td align="center">514</td>
+<td align="center">165</td>
+<td align="center">32.1</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">323</td>
+<td align="center">480</td>
+<td align="center">157</td>
+<td align="center">32.7</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">314</td>
+<td align="center">441</td>
+<td align="center">127</td>
+<td align="center">28.8</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">427</td>
+<td align="center">525</td>
+<td align="center">98</td>
+<td align="center">18.7</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">535</td>
+<td align="center">543</td>
+<td align="center">8</td>
+<td align="center">1.5</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">537</td>
+<td align="center">561</td>
+<td align="center">24</td>
+<td align="center">4.3</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">553</td>
+<td align="center">571</td>
+<td align="center">18</td>
+<td align="center">3.2</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">586</td>
+<td align="center">577</td>
+<td align="center">&#x2212;9</td>
+<td align="center">&#x2212;1.6</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">585</td>
+<td align="center">588</td>
+<td align="center">3</td>
+<td align="center">0.5</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">604</td>
+<td align="center">577</td>
+<td align="center">&#x2212;27</td>
+<td align="center">&#x2212;4.7</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">547</td>
+<td align="center">569</td>
+<td align="center">22</td>
+<td align="center">3.9</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">535</td>
+<td align="center">556</td>
+<td align="center">21</td>
+<td align="center">3.8</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">532</td>
+<td align="center">539</td>
+<td align="center">7</td>
+<td align="center">1.3</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">397</td>
+<td align="center">519</td>
+<td align="center">122</td>
+<td align="center">23.5</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">266</td>
+<td align="center">433</td>
+<td align="center">167</td>
+<td align="center">38.6</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">239</td>
+<td align="center">466</td>
+<td align="center">227</td>
+<td align="center">48.7</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center">176</td>
+<td align="center">497</td>
+<td align="center">321</td>
+<td align="center">64.6</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center">239</td>
+<td align="center">539</td>
+<td align="center">300</td>
+<td align="center">55.7</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center">115</td>
+<td align="center">596</td>
+<td align="center">481</td>
+<td align="center">80.7</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center">192</td>
+<td align="center">583</td>
+<td align="center">391</td>
+<td align="center">67.1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="F5" position="float">
+<label>Fig. 5</label>
+<caption><p>Comparison between measured and theoretical cable forces before adjustment (Case I).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig5.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig5.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig5_small.jpg"/></alternatives>
+</fig>
+<p>It can be clearly observed that significant discrepancies occur in the measured cable forces near both ends of the main span, with a maximum difference of 481 kN relative to the theoretical values, corresponding to a maximum deviation of 81%. To mitigate the influence of construction-induced errors, ensure that the structural state remains within safe limits, and achieve a rational completedbridge configuration; timely and effective cable force adjustment is therefore required.</p>
+<p>In this project, construction conditions permit multiple rounds of cable adjustment, with sufficient time available and stringent requirements on adjustment accuracy. Accordingly, the engineering objective is defined as maximizing the overall accuracy of the completed-bridge state while satisfying structural safety and construction constraints.</p>
+</sec>
+<sec id="S322">
+<label>3.2.2.</label>
+<title>Accuracy-oriented continuous optimization modeling</title>
+<p>The cable force increment is treated as a continuous decision variable. The objective function is defined to minimize the combined deviation of the girder geometry at key control points and the cable force deviations.</p>
+<sec>
+<label>1.</label>
+<title>Construction of the influence matrix</title>
+<p>In cable force adjustment of cable-stayed bridges, cable forces act both as adjustment variables and as response quantities. When a unit force increment is applied to the <italic>i</italic><sub><italic>th</italic></sub> stay cable and the resulting force variations of all <italic>n</italic> stay cables are computed, the corresponding cable force influence vector for the <italic>i</italic><sub><italic>th</italic></sub> cable can be obtained as:
+<disp-formula id="FD14">
+<label>(14)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq18" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msub><mml:mi>J</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:msup><mml:mrow><mml:mo>[</mml:mo><mml:mtable columnalign="left left left left" rowspacing="4pt" columnspacing="1em"><mml:mtr><mml:mtd><mml:msub><mml:mi>j</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mtd><mml:mtd><mml:msub><mml:mi>j</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mtd><mml:mtd><mml:mo>&#x22EF;</mml:mo></mml:mtd><mml:mtd><mml:msub><mml:mi>j</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mtd></mml:mtr></mml:mtable><mml:mo>]</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq18" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq18.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>By assembling the influence vectors associated with unit force variations of all stay cables, the global cable force influence matrix of the bridge can be constructed as:
+<disp-formula id="FD15">
+<label>(15)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq19" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi mathvariant="bold-italic">J</mml:mi><mml:mo>=</mml:mo><mml:mrow><mml:mo>[</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:msub><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>2</mml:mn></mml:mrow></mml:msub><mml:mo>&#x22EF;</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:msub><mml:mo>]</mml:mo></mml:mrow><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq19" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq19.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>Based on the cable force influence matrix, the cable force adjustment process can be uniformly expressed as:
+<disp-formula id="FD16">
+<label>(16)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq20" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mo>=</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq20" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq20.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where &#x0394;<bold><italic>T</italic></bold> denotes the cable force adjustment vector, <bold><italic>R</italic></bold><sub>0</sub> is the measured cable force vector before adjustment, and <bold><italic>R</italic></bold><sub><italic>t</italic></sub> represents the target cable force vector.</p>
+<p>By directly solving the influence matrix equation, a preliminary cable force adjustment scheme can be obtained, and the corresponding results are presented below.</p>
+<table-wrap id="T2" position="float">
+<label>Table 2.</label>
+<caption><p>Theoretical cable forces at each adjustment stage after applying the influence matrix-based cable force adjustments (Case I).</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center" colspan="12">Theoretical Cable Force at Each Stage(kN)</th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center">Adjust 1&#x0026;23</th>
+<th align="center">Adjust 2&#x0026;22</th>
+<th align="center">Adjust 3&#x0026;21</th>
+<th align="center">Adjust 4&#x0026;20</th>
+<th align="center">Adjust 5&#x0026;19</th>
+<th align="center">Adjust 6&#x0026;18</th>
+<th align="center">Adjust 7&#x0026;17</th>
+<th align="center">Adjust 8&#x0026;16</th>
+<th align="center">Adjust 9&#x0026;15</th>
+<th align="center">Adjust 10&#x0026;14</th>
+<th align="center">Adjust 11&#x0026;13</th>
+<th align="center">Adjust 12</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">1159</td>
+<td align="center">1018</td>
+<td align="center">875</td>
+<td align="center">759</td>
+<td align="center">668</td>
+<td align="center">607</td>
+<td align="center">575</td>
+<td align="center">565</td>
+<td align="center">571</td>
+<td align="center">588</td>
+<td align="center">610</td>
+<td align="center">622</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">176</td>
+<td align="center">1247</td>
+<td align="center">1059</td>
+<td align="center">892</td>
+<td align="center">751</td>
+<td align="center">645</td>
+<td align="center">581</td>
+<td align="center">550</td>
+<td align="center">542</td>
+<td align="center">551</td>
+<td align="center">569</td>
+<td align="center">580</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">201</td>
+<td align="center">70</td>
+<td align="center">1304</td>
+<td align="center">1099</td>
+<td align="center">908</td>
+<td align="center">753</td>
+<td align="center">648</td>
+<td align="center">584</td>
+<td align="center">552</td>
+<td align="center">543</td>
+<td align="center">547</td>
+<td align="center">552</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">308</td>
+<td align="center">214</td>
+<td align="center">48</td>
+<td align="center">1365</td>
+<td align="center">1137</td>
+<td align="center">934</td>
+<td align="center">782</td>
+<td align="center">679</td>
+<td align="center">612</td>
+<td align="center">574</td>
+<td align="center">554</td>
+<td align="center">547</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">298</td>
+<td align="center">234</td>
+<td align="center">111</td>
+<td align="center">&#x2212;72</td>
+<td align="center">1400</td>
+<td align="center">1159</td>
+<td align="center">962</td>
+<td align="center">813</td>
+<td align="center">703</td>
+<td align="center">625</td>
+<td align="center">569</td>
+<td align="center">544</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">300</td>
+<td align="center">259</td>
+<td align="center">174</td>
+<td align="center">36</td>
+<td align="center">&#x2212;169</td>
+<td align="center">1425</td>
+<td align="center">1190</td>
+<td align="center">994</td>
+<td align="center">833</td>
+<td align="center">704</td>
+<td align="center">599</td>
+<td align="center">550</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">420</td>
+<td align="center">397</td>
+<td align="center">342</td>
+<td align="center">245</td>
+<td align="center">87</td>
+<td align="center">&#x2212;135</td>
+<td align="center">1448</td>
+<td align="center">1211</td>
+<td align="center">994</td>
+<td align="center">804</td>
+<td align="center">637</td>
+<td align="center">556</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">533</td>
+<td align="center">523</td>
+<td align="center">491</td>
+<td align="center">428</td>
+<td align="center">313</td>
+<td align="center">134</td>
+<td align="center">&#x2212;97</td>
+<td align="center">1451</td>
+<td align="center">1180</td>
+<td align="center">922</td>
+<td align="center">680</td>
+<td align="center">560</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">539</td>
+<td align="center">537</td>
+<td align="center">522</td>
+<td align="center">484</td>
+<td align="center">405</td>
+<td align="center">266</td>
+<td align="center">70</td>
+<td align="center">&#x2212;184</td>
+<td align="center">1374</td>
+<td align="center">1047</td>
+<td align="center">724</td>
+<td align="center">562</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">557</td>
+<td align="center">561</td>
+<td align="center">557</td>
+<td align="center">537</td>
+<td align="center">482</td>
+<td align="center">375</td>
+<td align="center">208</td>
+<td align="center">&#x2212;28</td>
+<td align="center">&#x2212;344</td>
+<td align="center">1168</td>
+<td align="center">765</td>
+<td align="center">559</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">591</td>
+<td align="center">598</td>
+<td align="center">601</td>
+<td align="center">590</td>
+<td align="center">550</td>
+<td align="center">461</td>
+<td align="center">311</td>
+<td align="center">90</td>
+<td align="center">&#x2212;224</td>
+<td align="center">&#x2212;628</td>
+<td align="center">799</td>
+<td align="center">554</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">590</td>
+<td align="center">598</td>
+<td align="center">602</td>
+<td align="center">594</td>
+<td align="center">557</td>
+<td align="center">472</td>
+<td align="center">326</td>
+<td align="center">108</td>
+<td align="center">&#x2212;206</td>
+<td align="center">&#x2212;615</td>
+<td align="center">&#x2212;1099</td>
+<td align="center">554</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">609</td>
+<td align="center">615</td>
+<td align="center">616</td>
+<td align="center">602</td>
+<td align="center">556</td>
+<td align="center">461</td>
+<td align="center">304</td>
+<td align="center">75</td>
+<td align="center">&#x2212;244</td>
+<td align="center">&#x2212;652</td>
+<td align="center">799</td>
+<td align="center">554</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">550</td>
+<td align="center">553</td>
+<td align="center">546</td>
+<td align="center">517</td>
+<td align="center">452</td>
+<td align="center">331</td>
+<td align="center">148</td>
+<td align="center">&#x2212;101</td>
+<td align="center">&#x2212;428</td>
+<td align="center">1168</td>
+<td align="center">763</td>
+<td align="center">557</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">536</td>
+<td align="center">531</td>
+<td align="center">512</td>
+<td align="center">459</td>
+<td align="center">362</td>
+<td align="center">203</td>
+<td align="center">&#x2212;17</td>
+<td align="center">&#x2212;290</td>
+<td align="center">1381</td>
+<td align="center">1045</td>
+<td align="center">721</td>
+<td align="center">559</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">529</td>
+<td align="center">513</td>
+<td align="center">474</td>
+<td align="center">389</td>
+<td align="center">249</td>
+<td align="center">41</td>
+<td align="center">&#x2212;218</td>
+<td align="center">1473</td>
+<td align="center">1187</td>
+<td align="center">921</td>
+<td align="center">678</td>
+<td align="center">558</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">388</td>
+<td align="center">356</td>
+<td align="center">290</td>
+<td align="center">162</td>
+<td align="center">&#x2212;29</td>
+<td align="center">&#x2212;287</td>
+<td align="center">1489</td>
+<td align="center">1228</td>
+<td align="center">998</td>
+<td align="center">802</td>
+<td align="center">633</td>
+<td align="center">552</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">247</td>
+<td align="center">194</td>
+<td align="center">92</td>
+<td align="center">&#x2212;87</td>
+<td align="center">&#x2212;333</td>
+<td align="center">1489</td>
+<td align="center">1221</td>
+<td align="center">1006</td>
+<td align="center">834</td>
+<td align="center">699</td>
+<td align="center">593</td>
+<td align="center">544</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">207</td>
+<td align="center">123</td>
+<td align="center">&#x2212;23</td>
+<td align="center">&#x2212;257</td>
+<td align="center">1484</td>
+<td align="center">1204</td>
+<td align="center">980</td>
+<td align="center">815</td>
+<td align="center">696</td>
+<td align="center">614</td>
+<td align="center">557</td>
+<td align="center">532</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center">125</td>
+<td align="center">2</td>
+<td align="center">&#x2212;194</td>
+<td align="center">1470</td>
+<td align="center">1197</td>
+<td align="center">961</td>
+<td align="center">788</td>
+<td align="center">672</td>
+<td align="center">599</td>
+<td align="center">558</td>
+<td align="center">538</td>
+<td align="center">531</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center">162</td>
+<td align="center">&#x2212;9</td>
+<td align="center">1439</td>
+<td align="center">1175</td>
+<td align="center">946</td>
+<td align="center">765</td>
+<td align="center">644</td>
+<td align="center">572</td>
+<td align="center">536</td>
+<td align="center">525</td>
+<td align="center">530</td>
+<td align="center">534</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center">6</td>
+<td align="center">1378</td>
+<td align="center">1156</td>
+<td align="center">942</td>
+<td align="center">772</td>
+<td align="center">649</td>
+<td align="center">575</td>
+<td align="center">539</td>
+<td align="center">529</td>
+<td align="center">537</td>
+<td align="center">555</td>
+<td align="center">566</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center">1291</td>
+<td align="center">1108</td>
+<td align="center">939</td>
+<td align="center">789</td>
+<td align="center">680</td>
+<td align="center">608</td>
+<td align="center">571</td>
+<td align="center">559</td>
+<td align="center">564</td>
+<td align="center">580</td>
+<td align="center">602</td>
+<td align="center">614</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>Note:</bold> The shaded cells indicate the hangers tensioned at the corresponding stage and their applied tension forces. The tensioning sequence proceeds from both sides toward the midspan. The red cells denote negative cable forces, which are physically infeasible in practice.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>An examination of the above results indicates that the cable force adjustment scheme obtained directly from the influence matrix method exhibits several critical shortcomings:</p>
+<sec>
+<label>(1)</label>
+<title>Excessive tensioning demand</title>
+<p>For most hangers, the required tensioning forces (corresponding to the shaded cells) exceed the operational capacity of the hydraulic jack (1000 kN), rendering the adjustment infeasible. For example, the required adjustment force for Hanger No. 17 reaches 1489 kN.</p>
+</sec>
+<sec>
+<label>(2)</label>
+<title>Unrealistic force levels during adjustment</title>
+<p>During the adjustment process, cable forces become significantly higher than those in the completed-bridge state, with differences of approximately 900 kN. Such force levels may lead to overstressing of the cables and their anchorage plates, posing potential structural safety risks.</p>
+</sec>
+<sec>
+<label>(3)</label>
+<title>Physically infeasible negative cable forces</title>
+<p>Large negative cable forces appear in some intermediate construction stages. These values are obtained from the stage calculation after applying the influence-matrix-derived adjustment forces in the finite-element model. Although such negative cable forces can appear in the numerical output, they are not physically admissible for hangers in practical construction. Therefore, the red-highlighted values in <xref ref-type="table" rid="T2">Table 2</xref> are retained to indicate that the direct adjustment scheme derived from the influence matrix method, while mathematically computable, may lead to practically infeasible cable-force states. For example, Hanger No. 12 reaches &#x2212;1099 kN in Stage 5. This confirms that the direct influence-matrix solution is not sufficiently constrained by construction feasibility and cannot be directly used as an implementable adjustment strategy.</p>
+<p>Therefore, a continuous optimization approach is introduced to further refine the cable force adjustment vector.</p>
+</sec>
+</sec>
+<sec>
+<label>2.</label>
+<title>Accuracy-oriented optimization formulation</title>
+<p>The cable force adjustment vector is taken as the optimization variable, and the optimized adjustment vector is defined as:
+<disp-formula id="FD17">
+<label>(17)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq21" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msup><mml:mo>=</mml:mo><mml:msup><mml:mrow><mml:mo>[</mml:mo><mml:mtable columnalign="left left left left" rowspacing="4pt" columnspacing="1em"><mml:mtr><mml:mtd><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msubsup><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup></mml:mtd><mml:mtd><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msubsup><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>2</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup></mml:mtd><mml:mtd><mml:mo>&#x22EF;</mml:mo></mml:mtd><mml:mtd><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msubsup><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup></mml:mtd></mml:mtr></mml:mtable><mml:mo>]</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq21" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq21.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <inline-formula id="FI4"><alternatives><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="mml_eq22">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mi>i</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:msubsup></mml:math>
+<inline-graphic id="img_eq22" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq22.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives></inline-formula> denotes the optimized adjustment force of the <italic>i</italic>th stay cable.</p>
+<p>The variation of the target cable force vector before and after optimization is defined as:
+<disp-formula id="FD18">
+<label>(18)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq23" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mi>e</mml:mi><mml:mo>=</mml:mo><mml:msup><mml:mrow><mml:mo>[</mml:mo><mml:mtable columnalign="left left left left" rowspacing="4pt" columnspacing="1em"><mml:mtr><mml:mtd><mml:msub><mml:mi>e</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mtd><mml:mtd><mml:msub><mml:mi>e</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mtd><mml:mtd><mml:mo>&#x22EF;</mml:mo></mml:mtd><mml:mtd><mml:msub><mml:mi>e</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:msub></mml:mtd></mml:mtr></mml:mtable><mml:mo>]</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:mo>=</mml:mo><mml:msup><mml:mrow><mml:mo>[</mml:mo><mml:mtable columnalign="left left left left" rowspacing="4pt" columnspacing="1em"><mml:mtr><mml:mtd><mml:msubsup><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mtd><mml:mtd><mml:msubsup><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mn>2</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mtd><mml:mtd><mml:mo>&#x22EF;</mml:mo></mml:mtd><mml:mtd><mml:msubsup><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mi>n</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mi>n</mml:mi></mml:mrow></mml:msub></mml:mtd></mml:mtr></mml:mtable><mml:mo>]</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>T</mml:mi></mml:mrow></mml:msup><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq23" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq23.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>e</italic><sub><italic>i</italic></sub> represents the change in the target force of the <italic>i</italic>th stay cable due to optimization, <inline-formula id="FI5"><alternatives><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="mml_eq24">
+<mml:msubsup><mml:mi>R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msubsup></mml:math>
+<inline-graphic id="img_eq24" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq24.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives></inline-formula> is the optimized target force, and <italic>R</italic><sub><italic>ti</italic></sub> is the target force before optimization. To control the overall uniformity of the cable force distribution, the variation of target cable forces is introduced as a control indicator, and the objective function is defined as:
+<disp-formula>
+<label>(7)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq25" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">i</mml:mi><mml:mi mathvariant="bold">n</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>3</mml:mn></mml:mrow></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:msqrt><mml:mfrac><mml:mn>1</mml:mn><mml:mi>n</mml:mi></mml:mfrac><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>e</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mover><mml:mi>e</mml:mi><mml:mo stretchy="false">&#x00AF;</mml:mo></mml:mover></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:msqrt><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq25" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq25.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <italic>&#x0113;</italic> denotes the mean value of <italic>e</italic><sub><italic>i</italic></sub>. The optimization is subject to the following constraints:
+<disp-formula id="FD19">
+<label>(19)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq26" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mn>0</mml:mn><mml:mo>&#x2264;</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msup><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi class="MJX-variant" mathvariant="normal">&#x2032;</mml:mi></mml:mrow></mml:msup><mml:mo>&#x2264;</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq26" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq26.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula>
+<disp-formula id="FD20">
+<label>(20)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq27" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:mrow><mml:mo>|</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold-italic">x</mml:mi></mml:mrow></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>&#x2264;</mml:mo><mml:mrow><mml:mo>|</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold-italic">p</mml:mi></mml:mrow></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq27" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq27.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>where <bold><italic>R</italic></bold><sub>0</sub> is the measured cable force vector before adjustment, &#x0394;<bold><italic>T</italic></bold><sup>&#x2032;</sup> is the optimized cable force adjustment vector, <bold><italic>T</italic></bold><sub>0</sub> denotes the allowable upper bound of cable forces, <bold><italic>T</italic></bold><sub><italic>x</italic></sub> represents the cable force difference vector before and after optimization, and <bold><italic>T</italic></bold><sub><italic>p</italic></sub> is the allowable maximum cable force deviation.</p>
+<p>For Case I, the above formulation constitutes a constrained continuous optimization problem with multiple constraints, which is solved using the sequential quadratic programming (SQP) method.</p>
+</sec>
+</sec>
+<sec id="S323">
+<label>3.2.3.</label>
+<title>Optimization results and analysis</title>
+<p>The optimization results are summarized as follows:</p>
+<table-wrap id="T3" position="float">
+<label>Table 3.</label>
+<caption><p>Cable force adjustments determined by the influence matrix and optimization methods, and the resulting cable forces after applying each adjustment scheme (Case I).</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center">Adjusted cable force obtained from the influence matrix (kN)</th>
+<th align="center">Optimized adjusted cable force(kN)</th>
+<th align="center">Cable force after adjustment based on the influence matrix (kN)</th>
+<th align="center">Cable force after optimized adjustment (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">886</td>
+<td align="center">559</td>
+<td align="center">622</td>
+<td align="center">562</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">1070</td>
+<td align="center">614</td>
+<td align="center">580</td>
+<td align="center">520</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">1234</td>
+<td align="center">648</td>
+<td align="center">552</td>
+<td align="center">492</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">1317</td>
+<td align="center">608</td>
+<td align="center">547</td>
+<td align="center">487</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">1472</td>
+<td align="center">649</td>
+<td align="center">544</td>
+<td align="center">484</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">1594</td>
+<td align="center">669</td>
+<td align="center">550</td>
+<td align="center">490</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">1584</td>
+<td align="center">572</td>
+<td align="center">556</td>
+<td align="center">496</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">1547</td>
+<td align="center">470</td>
+<td align="center">560</td>
+<td align="center">500</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">1559</td>
+<td align="center">450</td>
+<td align="center">562</td>
+<td align="center">502</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">1513</td>
+<td align="center">411</td>
+<td align="center">559</td>
+<td align="center">499</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">1426</td>
+<td align="center">366</td>
+<td align="center">554</td>
+<td align="center">494</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">1654</td>
+<td align="center">435</td>
+<td align="center">554</td>
+<td align="center">494</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">1451</td>
+<td align="center">390</td>
+<td align="center">554</td>
+<td align="center">494</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">1596</td>
+<td align="center">494</td>
+<td align="center">557</td>
+<td align="center">497</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">1670</td>
+<td align="center">561</td>
+<td align="center">559</td>
+<td align="center">499</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">1691</td>
+<td align="center">613</td>
+<td align="center">558</td>
+<td align="center">498</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">1776</td>
+<td align="center">763</td>
+<td align="center">552</td>
+<td align="center">492</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">1822</td>
+<td align="center">897</td>
+<td align="center">544</td>
+<td align="center">484</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">1741</td>
+<td align="center">918</td>
+<td align="center">532</td>
+<td align="center">472</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center">1665</td>
+<td align="center">955</td>
+<td align="center">531</td>
+<td align="center">471</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center">1448</td>
+<td align="center">861</td>
+<td align="center">534</td>
+<td align="center">474</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center">1371</td>
+<td align="center">914</td>
+<td align="center">566</td>
+<td align="center">506</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center">1099</td>
+<td align="center">772</td>
+<td align="center">614</td>
+<td align="center">554</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center">Average</td>
+<td align="center">1486</td>
+<td align="center">634</td>
+<td align="center">558</td>
+<td align="center">498</td>
+<td align="center">&#x2212;60</td>
+</tr>
+<tr>
+<td align="center" colspan="5">Standard deviation</td>
+<td align="center">0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The continuous optimization results indicate that all optimized cable force increments are within the operational capacity of the hydraulic jacks. During the adjustment process, cable forces remain positive, and no significant exceedance beyond the completed-bridge force levels is observed, demonstrating good engineering feasibility. Based on the optimized solution, cable force adjustment was subsequently implemented on site in accordance with the computed scheme.</p>
+<p>The uniform difference of &#x2212;60 kN shown in <xref ref-type="table" rid="T3">Table 3</xref> is a direct consequence of the objective-function definition in the continuous optimization model. Since the objective is to minimize the standard deviation of cable-force deviations, the optimum is reached when the deviations of all adjusted cables become identical. For the present case, the optimization result yields a uniform correction of &#x2212;60 kN for all adjusted cables, at which the standard deviation of the deviations is 0. This indicates that the optimized adjustment scheme tends to equalize the final cable-force deviations, thereby reducing dispersion among cables and improving the overall uniformity of the adjusted cable-force state. Such a result helps avoid situations in which some cables are over-corrected while others remain insufficiently adjusted, leading to a more balanced and practically reasonable final force distribution. This result is specific to the present case and the adopted objective-function setting, rather than a universal property of all continuous cable-force optimization problems.</p>
+<table-wrap id="T4" position="float">
+<label>Table 4.</label>
+<caption><p>Comparison of measured and theoretical cable forces after implementing the optimization-based adjustment (Case I),</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center">Measured cable force (kN)</th>
+<th align="center">Theoretical cable force (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+<th align="center">Deviation (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">556</td>
+<td align="center">562</td>
+<td align="center">6</td>
+<td align="center">1.1</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">486</td>
+<td align="center">520</td>
+<td align="center">34</td>
+<td align="center">6.5</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">476</td>
+<td align="center">492</td>
+<td align="center">16</td>
+<td align="center">3.3</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">466</td>
+<td align="center">487</td>
+<td align="center">21</td>
+<td align="center">4.3</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">474</td>
+<td align="center">484</td>
+<td align="center">10</td>
+<td align="center">2.1</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">466</td>
+<td align="center">490</td>
+<td align="center">24</td>
+<td align="center">4.9</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">492</td>
+<td align="center">496</td>
+<td align="center">4</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">500</td>
+<td align="center">500</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">497</td>
+<td align="center">502</td>
+<td align="center">5</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">483</td>
+<td align="center">499</td>
+<td align="center">16</td>
+<td align="center">3.2</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">513</td>
+<td align="center">494</td>
+<td align="center">&#x2212;19</td>
+<td align="center">&#x2212;3.8</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">502</td>
+<td align="center">494</td>
+<td align="center">&#x2212;8</td>
+<td align="center">&#x2212;1.6</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">511</td>
+<td align="center">494</td>
+<td align="center">&#x2212;17</td>
+<td align="center">&#x2212;3.4</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">489</td>
+<td align="center">497</td>
+<td align="center">8</td>
+<td align="center">1.6</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">488</td>
+<td align="center">499</td>
+<td align="center">11</td>
+<td align="center">2.2</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">469</td>
+<td align="center">498</td>
+<td align="center">29</td>
+<td align="center">5.8</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">473</td>
+<td align="center">492</td>
+<td align="center">19</td>
+<td align="center">3.9</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">466</td>
+<td align="center">484</td>
+<td align="center">18</td>
+<td align="center">3.7</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">474</td>
+<td align="center">472</td>
+<td align="center">&#x2212;2</td>
+<td align="center">&#x2212;0.4</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center">472</td>
+<td align="center">471</td>
+<td align="center">&#x2212;1</td>
+<td align="center">&#x2212;0.2</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center">463</td>
+<td align="center">474</td>
+<td align="center">11</td>
+<td align="center">2.3</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center">469</td>
+<td align="center">506</td>
+<td align="center">37</td>
+<td align="center">7.3</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center">518</td>
+<td align="center">554</td>
+<td align="center">36</td>
+<td align="center">6.5</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="F6" position="float">
+<label>Fig. 6</label>
+<caption><p>Measured and theoretical cable forces after optimization-based adjustment (Case I).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig6.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig6.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig6_small.jpg"/></alternatives>
+</fig>
+<p>After construction, we conducted a verification analysis of the completed-bridge structural state. The results indicate that the adjustment forces obtained from the optimization-based scheme effectively correct the cable force deviations: the measured&#x2013;theoretical discrepancies are generally maintained within 5%, and the maximum difference is 37 kN (approximately 7%), meeting the requirements of both construction control and completed-bridge accuracy. Compared with the pre-adjustment condition, both the magnitude and dispersion of cable force deviations are markedly reduced, demonstrating the superiority of the proposed optimization approach in precision control. Moreover, relative to the direct influence-matrix solution, the continuous optimization model incorporates explicit feasibility constraints and objective trade-offs, thereby mitigating impractically large adjustment forces and preventing non-implementable outcomes such as negative cable forces during the adjustment process. Consequently, the optimized solution achieves refined state control while remaining directly applicable for on-site cable adjustment guidance.</p>
+</sec>
+</sec>
+<sec id="S33">
+<label>3.3.</label>
+<title>Case II: efficiency-oriented cable force adjustment</title>
+<sec id="S331">
+<label>3.3.1.</label>
+<title>Engineering background</title>
+<p>Case II involves a long-span tied-arch bridge. The main bridge superstructure is symmetrically arranged along a vertical curve, with a maximum longitudinal gradient of 1.113%. The bridge adopts a continuous multi-span layout with a span arrangement of 50 + 180 + 180 + 180 + 50 m, resulting in a total length of 460 m, and is configured as a deck-type tied-arch bridge.</p>
+<p>The structural system consists of a steel arch&#x2013;steel girder composite structure, in which the arch ribs are rigidly connected to the girders, while the piers are separated from the girder system. A steel tower at the midspan is rigidly connected to the girder, forming an integrated load-resisting system. Tie cables connect the girder and arch ribs, enabling compressive force transfer in the girder and tensile resistance in the arch ribs, thereby enhancing global stiffness and stability. The elevation and plan layout of the bridge are shown in <xref ref-type="fig" rid="F7">Fig. 7</xref> and <xref ref-type="fig" rid="F8">8</xref>. Stay cable numbering layout is presented in <xref ref-type="fig" rid="F9">Fig. 9</xref>, and the finite element simulation model is illustrated in <xref ref-type="fig" rid="F10">Fig. 10</xref>.</p>
+<p>Owing to strict construction schedule constraints and traffic opening requirements, the available time window for cable force adjustment is extremely limited. Moreover, subsequent construction activities are highly sequence-dependent, with secondary deck paving works awaiting execution. Under this context, cable force adjustment directly affects not only the structural force state but also construction organization and engineering risk control.</p>
+<fig id="F7" position="float">
+<label>Fig. 7</label>
+<caption><p>General elevation layout of the bridge (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig7.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig7.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig7_small.jpg"/></alternatives>
+</fig>
+<fig id="F8" position="float">
+<label>Fig. 8</label>
+<caption><p>General plan layout of the bridge (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig8.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig8.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig8_small.jpg"/></alternatives>
+</fig>
+<fig id="F9" position="float">
+<label>Fig. 9</label>
+<caption><p>Stay cable numbering layout of the bridge (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig9.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig9.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig9_small.jpg"/></alternatives>
+</fig>
+<fig id="F10" position="float">
+<label>Fig. 10</label>
+<caption><p>Finite element model of the entire bridge (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig10.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig10.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig10_small.jpg"/></alternatives>
+</fig>
+<table-wrap id="T5" position="float">
+<label>Table 5.</label>
+<caption><p>Measured and theoretical cable forces before adjustment (Case II).</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center">Measured cable force (kN)</th>
+<th align="center">Theoretic al cable force (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+<th align="center">Deviation (%)</th>
+<th align="center">Cable ID</th>
+<th align="center">Measured cable force (kN)</th>
+<th align="center">Theoretic al cable force (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+<th align="center">Deviation (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">HL01</td>
+<td align="center">1767</td>
+<td align="center">1841</td>
+<td align="center">74</td>
+<td align="center">4</td>
+<td align="center">HH01</td>
+<td align="center">1748</td>
+<td align="center">1831</td>
+<td align="center">83</td>
+<td align="center">4.5</td>
+</tr>
+<tr>
+<td align="center">HL02</td>
+<td align="center">1607</td>
+<td align="center">1709</td>
+<td align="center">102</td>
+<td align="center">6</td>
+<td align="center">HH02</td>
+<td align="center">1558</td>
+<td align="center">1702</td>
+<td align="center">144</td>
+<td align="center">8.5</td>
+</tr>
+<tr>
+<td align="center">HL03</td>
+<td align="center">1311</td>
+<td align="center">1432</td>
+<td align="center">121</td>
+<td align="center">8.4</td>
+<td align="center">HH03</td>
+<td align="center">1348</td>
+<td align="center">1437</td>
+<td align="center">89</td>
+<td align="center">6.2</td>
+</tr>
+<tr>
+<td align="center">HL04</td>
+<td align="center">1144</td>
+<td align="center">1138</td>
+<td align="center">&#x2212;6</td>
+<td align="center">&#x2212;0.5</td>
+<td align="center">HH04</td>
+<td align="center">1161</td>
+<td align="center">1169</td>
+<td align="center">8</td>
+<td align="center">0.7</td>
+</tr>
+<tr>
+<td align="center">HL05</td>
+<td align="center">922</td>
+<td align="center">965</td>
+<td align="center">43</td>
+<td align="center">4.5</td>
+<td align="center">HH05</td>
+<td align="center">964</td>
+<td align="center">1016</td>
+<td align="center">52</td>
+<td align="center">5.1</td>
+</tr>
+<tr>
+<td align="center">HL06</td>
+<td align="center">861</td>
+<td align="center">852</td>
+<td align="center">&#x2212;9</td>
+<td align="center">&#x2212;1.1</td>
+<td align="center">HH06</td>
+<td align="center">944</td>
+<td align="center">919</td>
+<td align="center">&#x2212;25</td>
+<td align="center">&#x2212;2.7</td>
+</tr>
+<tr>
+<td align="center">HL07</td>
+<td align="center">806</td>
+<td align="center">870</td>
+<td align="center">64</td>
+<td align="center">7.4</td>
+<td align="center">HH07</td>
+<td align="center">850</td>
+<td align="center">930</td>
+<td align="center">80</td>
+<td align="center">8.6</td>
+</tr>
+<tr>
+<td align="center">HL08</td>
+<td align="center">923</td>
+<td align="center">937</td>
+<td align="center">14</td>
+<td align="center">1.5</td>
+<td align="center">HH08</td>
+<td align="center">967</td>
+<td align="center">991</td>
+<td align="center">24</td>
+<td align="center">2.4</td>
+</tr>
+<tr>
+<td align="center">HL09</td>
+<td align="center">1006</td>
+<td align="center">1037</td>
+<td align="center">31</td>
+<td align="center">3</td>
+<td align="center">HH09</td>
+<td align="center">1049</td>
+<td align="center">1093</td>
+<td align="center">44</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="center">HL10</td>
+<td align="center">1152</td>
+<td align="center">1173</td>
+<td align="center">21</td>
+<td align="center">1.8</td>
+<td align="center">HH10</td>
+<td align="center">1222</td>
+<td align="center">1217</td>
+<td align="center">&#x2212;5</td>
+<td align="center">&#x2212;0.4</td>
+</tr>
+<tr>
+<td align="center">HL11</td>
+<td align="center">1079</td>
+<td align="center">1115</td>
+<td align="center">36</td>
+<td align="center">3.2</td>
+<td align="center">HH11</td>
+<td align="center">1117</td>
+<td align="center">1141</td>
+<td align="center">24</td>
+<td align="center">2.1</td>
+</tr>
+<tr>
+<td align="center">HL12</td>
+<td align="center">1258</td>
+<td align="center">1326</td>
+<td align="center">68</td>
+<td align="center">5.1</td>
+<td align="center">HH12</td>
+<td align="center">1306</td>
+<td align="center">1323</td>
+<td align="center">17</td>
+<td align="center">1.3</td>
+</tr>
+<tr>
+<td align="center">HL13</td>
+<td align="center">1553</td>
+<td align="center">1510</td>
+<td align="center">&#x2212;43</td>
+<td align="center">&#x2212;2.8</td>
+<td align="center">HH13</td>
+<td align="center">1566</td>
+<td align="center">1495</td>
+<td align="center">&#x2212;71</td>
+<td align="center">&#x2212;4.7</td>
+</tr>
+<tr>
+<td align="center">HL14</td>
+<td align="center">1823</td>
+<td align="center">1842</td>
+<td align="center">19</td>
+<td align="center">1</td>
+<td align="center">HH14</td>
+<td align="center">1859</td>
+<td align="center">1848</td>
+<td align="center">&#x2212;11</td>
+<td align="center">&#x2212;0.6</td>
+</tr>
+<tr>
+<td align="center">HL15</td>
+<td align="center">2233</td>
+<td align="center">2183</td>
+<td align="center">&#x2212;50</td>
+<td align="center">&#x2212;2.3</td>
+<td align="center">HH15</td>
+<td align="center">2276</td>
+<td align="center">2221</td>
+<td align="center">&#x2212;55</td>
+<td align="center">&#x2212;2.5</td>
+</tr>
+<tr>
+<td align="center">HL16</td>
+<td align="center">2507</td>
+<td align="center">2464</td>
+<td align="center">&#x2212;43</td>
+<td align="center">&#x2212;1.7</td>
+<td align="center">HH16</td>
+<td align="center">2533</td>
+<td align="center">2520</td>
+<td align="center">&#x2212;13</td>
+<td align="center">&#x2212;0.5</td>
+</tr>
+<tr>
+<td align="center">HL17</td>
+<td align="center">2668</td>
+<td align="center">2660</td>
+<td align="center">&#x2212;8</td>
+<td align="center">&#x2212;0.3</td>
+<td align="center">HH17</td>
+<td align="center">2733</td>
+<td align="center">2712</td>
+<td align="center">&#x2212;21</td>
+<td align="center">&#x2212;0.8</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>Note:</bold> In the table, cable IDs labeled &#x201C;HL&#x201D; refer to cables on the Low-chainage side, while &#x201C;HH&#x201D; denotes cables on the High-chainage side. The deviation percentage is calculated as: Deviation = (Theoretical cable force &#x2013; measured cable force)/Theoretical cable force &#x00D7; 100%</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>A comparison between measured and theoretical cable forces shows that the current force distribution still has noticeable deviations. For some stay cables, the absolute difference reaches 144 kN. This corresponds to a relative deviation of about 8.5%. Certain indicators even exceed the allowable engineering limits. Therefore, targeted adjustment of the existing cable force state is necessary.</p>
+<p>However, unlike Case I, frequent or large-scale cable force adjustments in this project would significantly increase construction risk and extend execution time. This makes the number of adjusted cables a critical decision constraint. Under these conditions, the engineering objective shifts. It moves from pursuing accuracy optimality to minimizing adjustment operations while staying within allowable response deviations.</p>
+<p>Accordingly, both an accuracy-oriented continuous optimization model and an efficiency-oriented discrete optimization model are established for this case. This allows us to compare the decision outcomes produced by different optimization paradigms under identical engineering conditions. In the discrete optimization model, cable selection is treated as a binary decision variable. The objective is to minimize the number of adjusted cables, subject to structural response tolerance and safety constraints.</p>
+</sec>
+<sec id="S332">
+<label>3.3.2.</label>
+<title>Model setup</title>
+<sec>
+<label>1.</label>
+<title>Accuracy-oriented continuous optimization model</title>
+<p>To comprehensively evaluate the theoretical optimal demand for cable force adjustment without considering construction efficiency constraints, an accuracy-oriented cable force adjustment model was first established for this project. Based on the current structural state, a cable force&#x2013;structural response influence matrix is constructed. The cable force increments are treated as continuous decision variables, and the optimization objective is defined as minimizing the overall deviation between the adjusted cable forces and the target cable forces. Meanwhile, constraints on allowable cable force deviation, adjustment magnitude, and structural safety are incorporated.</p>
+<p>For the minimum-deviation-based cable adjustment model, the objective function is defined as the sum of deviations between the adjusted cable forces and the target values, expressed as follows:
+<disp-formula>
+<label>(4)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq28" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">i</mml:mi><mml:mi mathvariant="bold">n</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi>T</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo stretchy="false">|</mml:mo></mml:mrow><mml:msub><mml:mi>e</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo stretchy="false">|</mml:mo></mml:mrow><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq28" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq28.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>The optimization is subject to the following constraints:</p>
+<sec>
+<label>(1)</label>
+<title>Allowable target cable force deviation range</title>
+<p><disp-formula>
+<label>(8)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq29" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow></mml:msubsup><mml:mo>&#x2264;</mml:mo><mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msub><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2264;</mml:mo><mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:msubsup><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>2</mml:mn><mml:mo>,</mml:mo><mml:mo>&#x22EF;</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi></mml:math>
+<inline-graphic id="img_eq29" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq29.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>To prevent excessive structural responses after adjustment, upper and lower bounds are imposed on the target cable forces after adjustment.</p>
+</sec>
+<sec>
+<label>(2)</label>
+<title>Construction error control</title>
+<p><disp-formula id="FD21">
+<label>(21)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq30" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">a</mml:mi><mml:mi mathvariant="bold">x</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:mrow><mml:mo>|</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>u</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mfrac><mml:mo>|</mml:mo></mml:mrow><mml:mo>&#x2264;</mml:mo><mml:msub><mml:mi>&#x03B5;</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>r</mml:mi></mml:mrow></mml:msub></mml:math>
+<inline-graphic id="img_eq30" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq30.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>To ensure that post-adjustment cable force deviations comply with code requirements, a nonlinear constraint is introduced to control the relative deviation. Here, <bold><italic>T</italic></bold><sub><bold><italic>u</italic></bold></sub> denotes the theoretical cable force at the current stage, and <italic>&#x03B5;</italic><sub><bold><italic>r</italic></bold></sub> is the allowable upper bound of relative deviation for a single cable. In this project, the nominal upper limit of cable force deviation is set to 5%. However, since the present formulation aims at minimum deviation and considering the characteristics of the SQP algorithm, <italic>&#x03B5;</italic><sub><italic>r</italic></sub> is set to 2% to avoid convergence to local optima.</p>
+</sec>
+<sec>
+<label>(3)</label>
+<title>Adjustment magnitude limit</title>
+<p><disp-formula id="FD22">
+<label>(22)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq31" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">a</mml:mi><mml:mi mathvariant="bold">x</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:mrow><mml:mo>|</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>&#x2264;</mml:mo><mml:mn>500</mml:mn><mml:mrow><mml:mi mathvariant="bold-italic">k</mml:mi><mml:mi mathvariant="bold-italic">N</mml:mi></mml:mrow></mml:math>
+<inline-graphic id="img_eq31" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq31.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>To reduce construction risk associated with excessive local adjustments, the maximum adjustment magnitude of each hanger is explicitly limited.</p>
+<p>The objective function and constraint conditions are continuous and differentiable, and the relationship between cable force adjustments and structural responses can be linearized in the vicinity of the current equilibrium state. Therefore, the accuracy-oriented continuous optimization model is solved using the SQP method to obtain a high-accuracy cable-force adjustment scheme that satisfies all safety constraints.</p>
+</sec>
+</sec>
+<sec>
+<label>2.</label>
+<title>Efficiency-oriented discrete optimization model</title>
+<p>With construction schedule constraints identified as the dominant decision factor, an efficiency-oriented cable force adjustment model is further established. The adjustment scheme is solved using an integer linear programming (ILP) approach.</p>
+<p>The objective function is defined as:
+<disp-formula>
+<label>(12)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq32" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">i</mml:mi><mml:mi mathvariant="bold">n</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>x</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:mi>f</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:mi>x</mml:mi><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:msub><mml:mi>x</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq32" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq32.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>Cable force deviation constraints are imposed to control post-adjustment force errors. This ensures that the optimization achieves two goals: it minimizes the number of adjusted cables while keeping all cable forces within the prescribed allowable deviation range. The constraints on cable force adjustment magnitude remain consistent with those in the accuracy-oriented model. These include interval control of adjusted cable forces and relative deviation limits.</p>
+<p>An additional constraint is introduced to explicitly limit the maximum number of adjustable cables. If the prescribed upper bound is smaller than the minimum required adjustment set, the model reports infeasibility. This constraint is expressed as:
+<disp-formula id="FD23">
+<label>(23)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq33" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:msub><mml:mi>x</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2264;</mml:mo><mml:msub><mml:mi>k</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:msub><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq33" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq33.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>The remaining constraints are given by:
+<disp-formula>
+<label>(8)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq34" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow></mml:msubsup><mml:mo>&#x2264;</mml:mo><mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msubsup><mml:mo>+</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msub><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2264;</mml:mo><mml:msubsup><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow></mml:msubsup><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>2</mml:mn><mml:mo>,</mml:mo><mml:mo>&#x22EF;</mml:mo><mml:mo>,</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq34" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq34.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula>
+<disp-formula>
+<label>(21)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq35" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="bold">m</mml:mi><mml:mi mathvariant="bold">a</mml:mi><mml:mi mathvariant="bold">x</mml:mi></mml:mrow></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:mrow><mml:mo>|</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mi mathvariant="bold-italic">J</mml:mi><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">R</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold-italic">T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>u</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mfrac><mml:mo>|</mml:mo></mml:mrow><mml:mo>&#x2264;</mml:mo><mml:msub><mml:mi>&#x03B5;</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>r</mml:mi></mml:mrow></mml:msub><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq35" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq35.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula>
+<disp-formula>
+<label>(22)</label>
+<alternatives>
+<mml:math display="block" id="mml_eq36" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<mml:munder><mml:mrow class="MJX-TeXAtom-OP"><mml:mi>m</mml:mi><mml:mi>a</mml:mi><mml:mi>x</mml:mi></mml:mrow><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:munder><mml:mo>&#x2061;</mml:mo><mml:mrow><mml:mo>|</mml:mo><mml:mi mathvariant="normal">&#x0394;</mml:mi><mml:msub><mml:mi>T</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>|</mml:mo></mml:mrow><mml:mo>&#x2264;</mml:mo><mml:mn>500</mml:mn><mml:mtext>&#xA0;</mml:mtext><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">k</mml:mi><mml:mi mathvariant="normal">N</mml:mi></mml:mrow></mml:math>
+<inline-graphic id="img_eq36" mime-subtype="png" mimetype="image" xlink:href="smdo260009-eq36.png" xmlns:xlink="http://www.w3.org/1999/xlink"/></alternatives>
+</disp-formula></p>
+<p>Since the decision variables are binary and both the objective function and constraint conditions can be formulated in linear forms, the model is mathematically classified as an ILP problem. Accordingly, the ILP method is employed to obtain an implementable cable force adjustment scheme that minimizes the number of adjusted cables while satisfying structural safety and allowable error constraints.</p>
+</sec>
+</sec>
+<sec id="S333">
+<label>3.3.3.</label>
+<title>Optimization results and analysis</title>
+<sec>
+<label>1.</label>
+<title>Continuous optimization results (SQP-derived solution)</title>
+<p><table-wrap id="T6" position="float">
+<label>Table 6.</label>
+<caption><p>Cable force results after continuous optimization-based adjustment (Case II).</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center">Measured cable force (kN)</th>
+<th align="center">Theoretical cable force (kN)</th>
+<th align="center">Optimized adjusted cable force (kN)</th>
+<th align="center">Cable force after optimized adjustment (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+<th align="center">Deviation (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">HL01</td>
+<td align="center">1767</td>
+<td align="center">1841</td>
+<td align="center">122</td>
+<td align="center">1842</td>
+<td align="center">1</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HL02</td>
+<td align="center">1607</td>
+<td align="center">1709</td>
+<td align="center">195</td>
+<td align="center">1707</td>
+<td align="center">&#x2212;2</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HL03</td>
+<td align="center">1311</td>
+<td align="center">1432</td>
+<td align="center">263</td>
+<td align="center">1429</td>
+<td align="center">&#x2212;3</td>
+<td align="center">0.2</td>
+</tr>
+<tr>
+<td align="center">HL04</td>
+<td align="center">1144</td>
+<td align="center">1138</td>
+<td align="center">206</td>
+<td align="center">1138</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HL05</td>
+<td align="center">922</td>
+<td align="center">965</td>
+<td align="center">280</td>
+<td align="center">965</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HL06</td>
+<td align="center">861</td>
+<td align="center">852</td>
+<td align="center">275</td>
+<td align="center">853</td>
+<td align="center">1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HL07</td>
+<td align="center">806</td>
+<td align="center">870</td>
+<td align="center">333</td>
+<td align="center">869</td>
+<td align="center">&#x2212;1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HL08</td>
+<td align="center">923</td>
+<td align="center">937</td>
+<td align="center">272</td>
+<td align="center">931</td>
+<td align="center">&#x2212;6</td>
+<td align="center">0.6</td>
+</tr>
+<tr>
+<td align="center">HL09</td>
+<td align="center">1006</td>
+<td align="center">1037</td>
+<td align="center">262</td>
+<td align="center">1032</td>
+<td align="center">&#x2212;5</td>
+<td align="center">0.5</td>
+</tr>
+<tr>
+<td align="center">HL10</td>
+<td align="center">1152</td>
+<td align="center">1173</td>
+<td align="center">228</td>
+<td align="center">1174</td>
+<td align="center">1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HL11</td>
+<td align="center">1079</td>
+<td align="center">1115</td>
+<td align="center">246</td>
+<td align="center">1123</td>
+<td align="center">8</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="center">HL12</td>
+<td align="center">1258</td>
+<td align="center">1326</td>
+<td align="center">219</td>
+<td align="center">1322</td>
+<td align="center">&#x2212;4</td>
+<td align="center">0.3</td>
+</tr>
+<tr>
+<td align="center">HL13</td>
+<td align="center">1553</td>
+<td align="center">1510</td>
+<td align="center">88</td>
+<td align="center">1508</td>
+<td align="center">&#x2212;2</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HL14</td>
+<td align="center">1823</td>
+<td align="center">1842</td>
+<td align="center">117</td>
+<td align="center">1852</td>
+<td align="center">10</td>
+<td align="center">0.6</td>
+</tr>
+<tr>
+<td align="center">HL15</td>
+<td align="center">2233</td>
+<td align="center">2183</td>
+<td align="center">15</td>
+<td align="center">2182</td>
+<td align="center">&#x2212;1</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HL16</td>
+<td align="center">2507</td>
+<td align="center">2464</td>
+<td align="center">&#x2212;4</td>
+<td align="center">2464</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HL17</td>
+<td align="center">2668</td>
+<td align="center">2660</td>
+<td align="center">12</td>
+<td align="center">2660</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HH01</td>
+<td align="center">1748</td>
+<td align="center">1831</td>
+<td align="center">126</td>
+<td align="center">1832</td>
+<td align="center">1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HH02</td>
+<td align="center">1558</td>
+<td align="center">1702</td>
+<td align="center">222</td>
+<td align="center">1702</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HH03</td>
+<td align="center">1348</td>
+<td align="center">1437</td>
+<td align="center">212</td>
+<td align="center">1435</td>
+<td align="center">&#x2212;2</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HH04</td>
+<td align="center">1161</td>
+<td align="center">1169</td>
+<td align="center">186</td>
+<td align="center">1179</td>
+<td align="center">10</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="center">HH05</td>
+<td align="center">964</td>
+<td align="center">1016</td>
+<td align="center">239</td>
+<td align="center">1024</td>
+<td align="center">8</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="center">HH06</td>
+<td align="center">944</td>
+<td align="center">919</td>
+<td align="center">187</td>
+<td align="center">920</td>
+<td align="center">1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HH07</td>
+<td align="center">850</td>
+<td align="center">930</td>
+<td align="center">257</td>
+<td align="center">926</td>
+<td align="center">&#x2212;4</td>
+<td align="center">0.5</td>
+</tr>
+<tr>
+<td align="center">HH08</td>
+<td align="center">967</td>
+<td align="center">991</td>
+<td align="center">189</td>
+<td align="center">988</td>
+<td align="center">&#x2212;3</td>
+<td align="center">0.3</td>
+</tr>
+<tr>
+<td align="center">HH09</td>
+<td align="center">1049</td>
+<td align="center">1093</td>
+<td align="center">169</td>
+<td align="center">1080</td>
+<td align="center">&#x2212;13</td>
+<td align="center">1.2</td>
+</tr>
+<tr>
+<td align="center">HH10</td>
+<td align="center">1222</td>
+<td align="center">1217</td>
+<td align="center">90</td>
+<td align="center">1196</td>
+<td align="center">&#x2212;21</td>
+<td align="center">1.7</td>
+</tr>
+<tr>
+<td align="center">HH11</td>
+<td align="center">1117</td>
+<td align="center">1141</td>
+<td align="center">114</td>
+<td align="center">1134</td>
+<td align="center">&#x2212;7</td>
+<td align="center">0.6</td>
+</tr>
+<tr>
+<td align="center">HH12</td>
+<td align="center">1306</td>
+<td align="center">1323</td>
+<td align="center">80</td>
+<td align="center">1320</td>
+<td align="center">&#x2212;3</td>
+<td align="center">0.3</td>
+</tr>
+<tr>
+<td align="center">HH13</td>
+<td align="center">1566</td>
+<td align="center">1495</td>
+<td align="center">&#x2212;21</td>
+<td align="center">1491</td>
+<td align="center">&#x2212;4</td>
+<td align="center">0.3</td>
+</tr>
+<tr>
+<td align="center">HH14</td>
+<td align="center">1859</td>
+<td align="center">1848</td>
+<td align="center">14</td>
+<td align="center">1847</td>
+<td align="center">&#x2212;1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HH15</td>
+<td align="center">2276</td>
+<td align="center">2221</td>
+<td align="center">&#x2212;38</td>
+<td align="center">2221</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HH16</td>
+<td align="center">2533</td>
+<td align="center">2520</td>
+<td align="center">&#x2212;9</td>
+<td align="center">2519</td>
+<td align="center">&#x2212;1</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="center">HH17</td>
+<td align="center">2733</td>
+<td align="center">2712</td>
+<td align="center">&#x2212;20</td>
+<td align="center">2712</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>Note:</bold> Deviation = &#x007C;Cable force after optimized adjustment &#x2013; Theoretical cable force&#x007C;/Theoretical cable force &#x00D7; 100%. &#x201C;Theoretical cable force&#x201D; refers to the design target cable force in the completed-bridge state. &#x201C;Measured cable force&#x201D; refers to the cable force measured before any cable force adjustment is applied.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<fig id="F11" position="float">
+<label>Fig. 11</label>
+<caption><p>Comparison of pre-adjustment cable forces, design target cable forces (completed-bridge state) and SQP-optimized cable forces (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig11.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig11.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig11_small.jpg"/></alternatives>
+</fig>
+<fig id="F12" position="float">
+<label>Fig. 12</label>
+<caption><p>Comparison of deviations between measured cable forces and the design target cable forces (completed-bridge state) before and after SQP-based adjustment (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig12.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig12.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig12_small.jpg"/></alternatives>
+</fig></p>
+<p>As shown in <xref ref-type="table" rid="T6">Table 6</xref> and <xref ref-type="fig" rid="F11">Fig. 11</xref> and <xref ref-type="fig" rid="F12">12</xref>, the continuous optimization model solved using the SQP method effectively controls cable force deviations. After adjustment, the maximum relative deviation is about 1.7%. Most stay cables show deviations below 1%. This indicates high-precision cable force control from a mathematical perspective. Meanwhile, the adjustment magnitudes remain within reasonable ranges. No adjustments exceed the available construction capacity.</p>
+<p>From an optimization perspective, the continuous model distributes overall error through small, coordinated adjustments of multiple cables. It fully utilizes the continuous mapping between cable forces and structural responses. Although this approach offers clear advantages in accuracy control, it leads to a relatively large number of nonzero adjustment components. As a result, adjustments are required for a large number of cables. Under schedule-constrained conditions, this characteristic may increase construction complexity and operational risk.</p>
+<p>These results indicate that while the accuracy-oriented continuous optimization model achieves high-precision cable force control, its optimal solution does not necessarily provide advantages in construction efficiency or implementability, thereby motivating the introduction of an efficiency-oriented cable force adjustment model.</p>
+</sec>
+<sec>
+<label>2.</label>
+<title>Discrete optimization results (ILP-derived solution)</title>
+<p><table-wrap id="T7" position="float">
+<label>Table 7.</label>
+<caption><p>Cable force results after discrete optimization-based adjustment (Case II).</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Cable ID</th>
+<th align="center">Measured cable force (kN)</th>
+<th align="center">Theoretical cable force (kN)</th>
+<th align="center">Optimized adjusted cable force (kN)</th>
+<th align="center">Cable force after optimized adjustment (kN)</th>
+<th align="center">Cable force difference (kN)</th>
+<th align="center">Deviation (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">HL01</td>
+<td align="center">1767</td>
+<td align="center">1841</td>
+<td align="center">0</td>
+<td align="center">1763</td>
+<td align="center">&#x2212;78</td>
+<td align="center">4.2</td>
+</tr>
+<tr>
+<td align="center">HL02</td>
+<td align="center">1607</td>
+<td align="center">1709</td>
+<td align="center">23</td>
+<td align="center">1623</td>
+<td align="center">&#x2212;86</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">HL03</td>
+<td align="center">1311</td>
+<td align="center">1432</td>
+<td align="center">54</td>
+<td align="center">1361</td>
+<td align="center">&#x2212;71</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">HL04</td>
+<td align="center">1144</td>
+<td align="center">1138</td>
+<td align="center">0</td>
+<td align="center">1131</td>
+<td align="center">&#x2212;7</td>
+<td align="center">0.6</td>
+</tr>
+<tr>
+<td align="center">HL05</td>
+<td align="center">922</td>
+<td align="center">965</td>
+<td align="center">6</td>
+<td align="center">917</td>
+<td align="center">&#x2212;48</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">HL06</td>
+<td align="center">861</td>
+<td align="center">852</td>
+<td align="center">0</td>
+<td align="center">850</td>
+<td align="center">&#x2212;3</td>
+<td align="center">0.3</td>
+</tr>
+<tr>
+<td align="center">HL07</td>
+<td align="center">806</td>
+<td align="center">870</td>
+<td align="center">25</td>
+<td align="center">827</td>
+<td align="center">&#x2212;43</td>
+<td align="center">4.9</td>
+</tr>
+<tr>
+<td align="center">HL08</td>
+<td align="center">923</td>
+<td align="center">937</td>
+<td align="center">0</td>
+<td align="center">917</td>
+<td align="center">&#x2212;21</td>
+<td align="center">2.2</td>
+</tr>
+<tr>
+<td align="center">HL09</td>
+<td align="center">1006</td>
+<td align="center">1037</td>
+<td align="center">0</td>
+<td align="center">1002</td>
+<td align="center">&#x2212;36</td>
+<td align="center">3.4</td>
+</tr>
+<tr>
+<td align="center">HL10</td>
+<td align="center">1152</td>
+<td align="center">1173</td>
+<td align="center">0</td>
+<td align="center">1150</td>
+<td align="center">&#x2212;24</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="center">HL11</td>
+<td align="center">1079</td>
+<td align="center">1115</td>
+<td align="center">0</td>
+<td align="center">1076</td>
+<td align="center">&#x2212;38</td>
+<td align="center">3.4</td>
+</tr>
+<tr>
+<td align="center">HL12</td>
+<td align="center">1258</td>
+<td align="center">1326</td>
+<td align="center">3</td>
+<td align="center">1260</td>
+<td align="center">&#x2212;66</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">HL13</td>
+<td align="center">1553</td>
+<td align="center">1510</td>
+<td align="center">0</td>
+<td align="center">1552</td>
+<td align="center">42</td>
+<td align="center">2.8</td>
+</tr>
+<tr>
+<td align="center">HL14</td>
+<td align="center">1823</td>
+<td align="center">1842</td>
+<td align="center">0</td>
+<td align="center">1823</td>
+<td align="center">&#x2212;19</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">HL15</td>
+<td align="center">2233</td>
+<td align="center">2183</td>
+<td align="center">0</td>
+<td align="center">2233</td>
+<td align="center">50</td>
+<td align="center">2.3</td>
+</tr>
+<tr>
+<td align="center">HL16</td>
+<td align="center">2507</td>
+<td align="center">2464</td>
+<td align="center">0</td>
+<td align="center">2507</td>
+<td align="center">43</td>
+<td align="center">1.8</td>
+</tr>
+<tr>
+<td align="center">HL17</td>
+<td align="center">2668</td>
+<td align="center">2660</td>
+<td align="center">0</td>
+<td align="center">2668</td>
+<td align="center">8</td>
+<td align="center">0.3</td>
+</tr>
+<tr>
+<td align="center">HH01</td>
+<td align="center">1748</td>
+<td align="center">1831</td>
+<td align="center">0</td>
+<td align="center">1743</td>
+<td align="center">&#x2212;89</td>
+<td align="center">4.8</td>
+</tr>
+<tr>
+<td align="center">HH02</td>
+<td align="center">1558</td>
+<td align="center">1702</td>
+<td align="center">63</td>
+<td align="center">1616</td>
+<td align="center">&#x2212;86</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">HH03</td>
+<td align="center">1348</td>
+<td align="center">1437</td>
+<td align="center">28</td>
+<td align="center">1365</td>
+<td align="center">&#x2212;72</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">HH04</td>
+<td align="center">1161</td>
+<td align="center">1169</td>
+<td align="center">0</td>
+<td align="center">1145</td>
+<td align="center">&#x2212;24</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="center">HH05</td>
+<td align="center">964</td>
+<td align="center">1016</td>
+<td align="center">15</td>
+<td align="center">966</td>
+<td align="center">&#x2212;50</td>
+<td align="center">4.9</td>
+</tr>
+<tr>
+<td align="center">HH06</td>
+<td align="center">944</td>
+<td align="center">919</td>
+<td align="center">0</td>
+<td align="center">929</td>
+<td align="center">10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">HH07</td>
+<td align="center">850</td>
+<td align="center">930</td>
+<td align="center">39</td>
+<td align="center">884</td>
+<td align="center">&#x2212;46</td>
+<td align="center">4.9</td>
+</tr>
+<tr>
+<td align="center">HH08</td>
+<td align="center">967</td>
+<td align="center">991</td>
+<td align="center">0</td>
+<td align="center">957</td>
+<td align="center">&#x2212;34</td>
+<td align="center">3.4</td>
+</tr>
+<tr>
+<td align="center">HH09</td>
+<td align="center">1049</td>
+<td align="center">1093</td>
+<td align="center">0</td>
+<td align="center">1042</td>
+<td align="center">&#x2212;50</td>
+<td align="center">4.6</td>
+</tr>
+<tr>
+<td align="center">HH10</td>
+<td align="center">1222</td>
+<td align="center">1217</td>
+<td align="center">0</td>
+<td align="center">1218</td>
+<td align="center">1</td>
+<td align="center">0.1</td>
+</tr>
+<tr>
+<td align="center">HH11</td>
+<td align="center">1117</td>
+<td align="center">1141</td>
+<td align="center">0</td>
+<td align="center">1114</td>
+<td align="center">&#x2212;27</td>
+<td align="center">2.3</td>
+</tr>
+<tr>
+<td align="center">HH12</td>
+<td align="center">1306</td>
+<td align="center">1323</td>
+<td align="center">0</td>
+<td align="center">1304</td>
+<td align="center">&#x2212;18</td>
+<td align="center">1.4</td>
+</tr>
+<tr>
+<td align="center">HH13</td>
+<td align="center">1566</td>
+<td align="center">1495</td>
+<td align="center">0</td>
+<td align="center">1565</td>
+<td align="center">71</td>
+<td align="center">4.7</td>
+</tr>
+<tr>
+<td align="center">HH14</td>
+<td align="center">1859</td>
+<td align="center">1848</td>
+<td align="center">0</td>
+<td align="center">1859</td>
+<td align="center">11</td>
+<td align="center">0.6</td>
+</tr>
+<tr>
+<td align="center">HH15</td>
+<td align="center">2276</td>
+<td align="center">2221</td>
+<td align="center">0</td>
+<td align="center">2276</td>
+<td align="center">55</td>
+<td align="center">2.5</td>
+</tr>
+<tr>
+<td align="center">HH16</td>
+<td align="center">2533</td>
+<td align="center">2520</td>
+<td align="center">0</td>
+<td align="center">2533</td>
+<td align="center">13</td>
+<td align="center">0.5</td>
+</tr>
+<tr>
+<td align="center">HH17</td>
+<td align="center">2733</td>
+<td align="center">2712</td>
+<td align="center">0</td>
+<td align="center">2733</td>
+<td align="center">21</td>
+<td align="center">0.8</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>Note:</bold> Deviation = &#x007C;Cable force after optimized adjustment &#x2013; Theoretical cable force&#x007C;/Theoretical cable force &#x00D7; 100%. &#x201C;Theoretical cable force&#x201D; refers to the design target cable force in the completed-bridge state.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<fig id="F13" position="float">
+<label>Fig. 13</label>
+<caption><p>Comparison of pre-adjustment cable forces, design target cable forces (completed-bridge state), and ILP-optimized cable forces (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig13.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig13.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig13_small.jpg"/></alternatives>
+</fig>
+<fig id="F14" position="float">
+<label>Fig. 14</label>
+<caption><p>Comparison of deviations between measured cable forces and the design target cable forces (completed-bridge state) before and after ILP-based adjustment (Case II).</p></caption>
+<alternatives>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="tiff" mimetype="image" xlink:href="smdo260009-fig14.tif"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" xlink:href="smdo260009-fig14.jpg"/>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="jpeg" mimetype="image" specific-use="thumbnail" xlink:href="smdo260009-fig14_small.jpg"/></alternatives>
+</fig></p>
+<p>As shown in <xref ref-type="table" rid="T7">Table 7</xref> and <xref ref-type="fig" rid="F13">Fig. 13</xref> and <xref ref-type="fig" rid="F14">14</xref>, the efficiency-oriented model was solved using ILP. This approach requires adjustments to only nine stay cables. All cable force deviations stay within the allowable 5% range. Compared to the accuracy-oriented solution, this scheme relaxes control precision. However, all structural responses remain within safe and acceptable limits. This satisfies both engineering service and safety requirements.</p>
+<p>From the perspective of solution characteristics, the resulting adjustment scheme shows pronounced sparsity. Only a limited number of stay cables require adjustments. These adjustments are clearly targeted. This feature simplifies on-site implementation. It also reduces operational coupling and construction risk.</p>
+<p>From an engineering standpoint, the efficiency-oriented scheme is easier to organize and execute. This is especially true under conditions of limited construction windows or tight schedules. It significantly reduces construction complexity and adjustment risk. All this is achieved within an acceptable accuracy range. These results further demonstrate how engineering objectives play a dominant role. They shape both the structure of optimization problems and the form of their optimal solutions.</p>
+</sec>
+</sec>
+</sec>
+</sec>
+<sec id="S4">
+<label>4.</label>
+<title>Discussion</title>
+<p>In this study, we systematically examine optimization modeling strategies for cable force adjustment. Our approach is driven by engineering objectives. The results show that a unified physical mapping based on the influence matrix can lead to fundamentally different optimization problems. These differences arise solely from how we formulate engineering objectives. They appear in decision variable attributes, objective function structures, and feasible region characteristics. This suggests that the essential distinctions in cable force adjustment originate not from the structural model itself. Instead, they come from how we define engineering objectives at the modeling level.</p>
+<p>From an optimization theory perspective, accuracy-oriented cable force adjustment corresponds to a continuous optimization problem. Its optimal solutions typically involve dense, coordinated adjustments across multiple variables. While mathematically effective in minimizing global errors, such solutions may increase construction complexity in practice. In contrast, efficiency-oriented models explicitly discretize adjustment decisions. The optimization objective shifts from error minimization to decision cardinality minimization. This formulation naturally produces sparse optimal solutions within the feasible region. Importantly, this difference is not due to algorithmic performance. It arises from the distinct topological structures of the underlying decision spaces.</p>
+<p>Our case studies further confirm that continuous and discrete optimization are not different solution stages of the same problem. They are two classes of optimization problems that diverge at the modeling stage. Using a single optimization paradigm without considering engineering objectives can cause structural mismatches at the implementation level. For example, under schedule-constrained conditions, a purely accuracy-oriented continuous solution may not be the optimal engineering decision. An efficiency-oriented discrete formulation often aligns better with practical requirements.</p>
+<p>The influence matrix used in this study provides a unified physical basis for cable force adjustment under different engineering objectives. It allows us to clearly attribute structural differences to modeling choices. However, our proposed framework relies on an assumption of relatively small cable force adjustments. Linearization remains valid under this condition. For cases involving large adjustments or strong nonlinear effects, we can extend the framework. This can be done by updating the influence matrix stage-wise or by incorporating nonlinear response models.</p>
+<p>In practical applications, cable force adjustment typically involves competing requirements on accuracy and efficiency. The engineering-objective-driven modeling concept we propose can be extended naturally. It fits well into multi-objective optimization or mixed-integer programming frameworks. In such frameworks, continuous and discrete decision variables can be jointly represented. This is done on a unified physical mapping basis. It provides a more comprehensive way to describe complex engineering decision-making problems.</p>
+</sec>
+<sec id="S5">
+<label>5.</label>
+<title>Conclusions</title>
+<p>This study examines optimization modeling strategies for cable force adjustment in cable-stayed bridges from the perspective of engineering objectives. A unified influence matrix is adopted to describe the relationship between cable force adjustments and structural responses. On this basis, the adjustment problem is formulated in two distinct ways: an accuracy-oriented continuous optimization model and an efficiency-oriented discrete optimization model. The differences between these formulations arise from their optimization structures, rather than from the underlying structural representation.</p>
+<p>The results show that engineering objectives specified at the modeling stage play a decisive role in shaping optimization behavior. They directly affect the definition of decision variables, the construction of objective functions, and the geometry of feasible regions. As a result, the characteristics of the optimal solutions differ significantly. Continuous optimization models provide strong accuracy control but typically require coordinated adjustments across many cables. Discrete optimization models, in contrast, limit the number of adjusted cables while maintaining structural responses within allowable error bounds, which makes them more suitable for construction scenarios where efficiency and operability are critical. Neither formulation is inherently superior. Each represents a reasonable optimization outcome under its corresponding engineering conditions.</p>
+<p>From an engineering standpoint, cable force adjustment should therefore be understood as a decision-making problem constrained by both objectives and construction conditions, rather than as a purely structural analysis task. The objective-driven optimization framework proposed in this study offers a clear modeling basis for selecting appropriate optimization formulations under complex constraints. It also provides a foundation for future extensions toward mixed-integer or multi-objective optimization, which is often required in practical engineering decision-making problems.</p>
+</sec>
+</body>
+<back>
+<sec sec-type="funding-statement">
+<title>Funding</title>
+<p>This research received no external funding.</p>
+</sec>
+<sec sec-type="coi-statement">
+<title>Conflicts of interest</title>
+<p>The authors declare that they have no conflicts of interest.</p>
+</sec>
+<sec sec-type="data-availability">
+<title>Data availability</title>
+<p>Data can be shared upon request.</p>
+</sec>
+<sec sec-type="author-contribution">
+<title>Author contribution statement</title>
+<p>Conceptualization, Y.X., A.L., and Q.W.; Methodology, Y.X., A.L., Q.W., and A.C.; Software, Q.W. and A.L.; Validation, Y.X., A.L., and Q.W.; Formal analysis, A.L., Q.W., and A.C.; Investigation, A.L. and A.C.; Resources, Y.X.; Data curation, A.L.; Writing-original draft preparation, A.L. and Q.W.; Writing-review and editing, Y.X. and A.L.; Visualization, Q.W.; Supervision, Y.X. and A.C.; Project administration, Y.X. and A.C.; Funding acquisition, Y.X.</p>
+</sec>
+<ref-list>
+<title>References</title>
+<ref id="R1"><label>[1]</label><mixed-citation publication-type="journal"><string-name><given-names>J.R.R.A.</given-names> <surname>Martins</surname></string-name>, <string-name><given-names>A.T.</given-names> <surname>Lambe</surname></string-name>, <article-title>Multidisciplinary design optimization: a survey of architectures</article-title>, <source>AIAA J</source>. <volume>51</volume>, <fpage>2049</fpage>&#x2013;<lpage>2075</lpage> (<year>2013</year>).</mixed-citation></ref>
+<ref id="R2"><label>[2]</label><mixed-citation publication-type="journal"><string-name><given-names>N.V.</given-names> <surname>Queipo</surname></string-name>, <string-name><given-names>R.T.</given-names> <surname>Haftka</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Shyy</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Goel</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Vaidyanathan</surname></string-name>, <string-name><given-names>P.K.</given-names> <surname>Tucker</surname></string-name>, <article-title>Surrogate-based analysis and optimization</article-title>, <source>Prog. Aerosp. Sci.</source> <volume>41</volume>, <fpage>1</fpage>&#x2013;<lpage>28</lpage> (<year>2005</year>).</mixed-citation></ref>
+<ref id="R3"><label>[3]</label><mixed-citation publication-type="journal"><string-name><given-names>J.A.</given-names> <surname>Diaz-Manriquez</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Toscano</surname></string-name>, <string-name><given-names>H.B.</given-names> <surname>Barron-Zambrano</surname></string-name>, <string-name><given-names>E.</given-names> <surname>Tello-Leal</surname></string-name>, <article-title>A review of surrogate assisted multiobjective evolutionary algorithms</article-title>, <source>Comput. Intell. Neurosci</source>. <year>2016</year>, <fpage>9420460</fpage>(2016).</mixed-citation></ref>
+<ref id="R4"><label>[4]</label><mixed-citation publication-type="journal"><string-name><given-names>J.D.</given-names> <surname>Deaton</surname></string-name>, <string-name><given-names>R.V.</given-names> <surname>Grandhi</surname></string-name>, <article-title>A survey of structural and multidisciplinary continuum topology optimization: post 2000</article-title>, <source>Struct. Multidiscip. Optim.</source> <volume>49</volume>, <fpage>1</fpage>&#x2013;<lpage>38</lpage> (<year>2014</year>).</mixed-citation></ref>
+<ref id="R5"><label>[5]</label><mixed-citation publication-type="journal"><string-name><given-names>J.</given-names> <surname>Wu</surname></string-name>, <string-name><given-names>O.</given-names> <surname>Sigmund</surname></string-name>, <string-name><given-names>J.P.</given-names> <surname>Groen</surname></string-name>, <article-title>Topology optimization of multi-scale structures: a review</article-title>, <source>Struct. Multidiscip. Optim.</source> <volume>63</volume>, <fpage>1455</fpage>&#x2013;<lpage>1480</lpage> (<year>2021</year>).</mixed-citation></ref>
+<ref id="R6"><label>[6]</label><mixed-citation publication-type="journal"><string-name><given-names>V.</given-names> <surname>Penades-Pla</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Garcia-Segura</surname></string-name>, <string-name><given-names>J.V.</given-names> <surname>Marti</surname></string-name>, <string-name><given-names>V.</given-names> <surname>Yepes</surname></string-name>, <article-title>A review of multi-criteria decision-making methods applied to the sustainable bridge design</article-title>, <source>Sustainability</source> <volume>8</volume>, <fpage>1295</fpage> (<year>2016</year>).</mixed-citation></ref>
+<ref id="R7"><label>[7]</label><mixed-citation publication-type="journal"><string-name><given-names>J.P.</given-names> <surname>Martins</surname></string-name>, <string-name><given-names>L.M.C.</given-names> <surname>Simoes</surname></string-name>, <string-name><given-names>J.H.O.</given-names> <surname>Negrao</surname></string-name>, <article-title>Optimization of cable-stayed bridges: a literature survey</article-title>, <source>Adv. Eng. Softw.</source> <volume>149</volume>, <fpage>102829</fpage> (<year>2020</year>).</mixed-citation></ref>
+<ref id="R8"><label>[8]</label><mixed-citation publication-type="journal"><string-name><given-names>J.</given-names> <surname>Cid</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Baldomir</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Hernandez</surname></string-name>, <article-title>Optimum crossing cable system in multi-span cable-stayed bridges</article-title>, <source>Eng. Struct.</source> <volume>160</volume>, <fpage>342</fpage>&#x2013;<lpage>355</lpage> (<year>2018</year>).</mixed-citation></ref>
+<ref id="R9"><label>[9]</label><mixed-citation publication-type="journal"><string-name><given-names>J.</given-names> <surname>Zhang</surname></string-name>, <string-name><given-names>F.T.K.</given-names> <surname>Au</surname></string-name>, <article-title>Calibration of initial cable forces in cable-stayed bridge based on kriging approach</article-title>, <source>Finite Elem. Anal. Des.</source> <volume>92</volume>, <fpage>80</fpage>&#x2013;<lpage>92</lpage> (<year>2014</year>).</mixed-citation></ref>
+<ref id="R10"><label>[10]</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Teng</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Cheng</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Bassir</surname></string-name>, <article-title>Structural damage detection based on convolutional neural networks and population of bridges</article-title>, <source>Measurement</source> <volume>202</volume>, <fpage>111747</fpage> (<year>2022</year>).</mixed-citation></ref>
+<ref id="R11"><label>[11]</label><mixed-citation publication-type="journal"><string-name><given-names>S.</given-names> <surname>Teng</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>X.</given-names> <surname>Yan</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Cheng</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Bassir</surname></string-name>, <article-title>Vibration-based structural damage detection using 1-D convolutional neural network and transfer learning</article-title>, <source>Struct. Health Monit. Int. J.</source> <volume>22</volume>, <fpage>2888</fpage>&#x2013;<lpage>2909</lpage> (<year>2023</year>).</mixed-citation></ref>
+<ref id="R12"><label>[12]</label><mixed-citation publication-type="journal"><string-name><given-names>Y.</given-names> <surname>Song</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Xiao</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Sun</surname></string-name>, <string-name><given-names>X.</given-names> <surname>Wang</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Zhang</surname></string-name>, <article-title>Cable force optimization of cable-stayed bridges: a surrogate modelassisted differential evolution method combined with B-spline interpolation curves</article-title>, <source>Eng. Struct.</source> <volume>283</volume>, <fpage>115856</fpage> (<year>2023</year>).</mixed-citation></ref>
+<ref id="R13"><label>[13]</label><mixed-citation publication-type="journal"><string-name><given-names>M.M.</given-names> <surname>Hassan</surname></string-name>, <article-title>Optimization of stay cables in cable-stayed bridges using finite element, genetic algorithm, and B-spline combined technique</article-title>, <source>Eng. Struct.</source> <volume>49</volume>, <fpage>643</fpage>&#x2013;<lpage>654</lpage> (<year>2013</year>).</mixed-citation></ref>
+<ref id="R14"><label>[14]</label><mixed-citation publication-type="journal"><string-name><given-names>J.P.</given-names> <surname>Martins</surname></string-name>, <string-name><given-names>L.M.C.</given-names> <surname>Simoes</surname></string-name>, <string-name><given-names>J.H.O.</given-names> <surname>Negrao</surname></string-name>, <article-title>Optimization of cable forces on concrete cable-stayed bridges including geometrical nonlinearities</article-title>, <source>Comput. Struct.</source> <volume>155</volume>, <fpage>18</fpage>&#x2013;<lpage>27</lpage> (<year>2015</year>).</mixed-citation></ref>
+<ref id="R15"><label>[15]</label><mixed-citation publication-type="journal"><string-name><given-names>J.P.</given-names> <surname>Martins</surname></string-name>, <string-name><given-names>L.M.C.</given-names> <surname>Simoes</surname></string-name>, <string-name><given-names>J.H.O.</given-names> <surname>Negrao</surname></string-name>, <article-title>Cable stretching force optimization of concrete cable-stayed bridges including construction stages and time-dependent effects</article-title>, <source>Struct. Multidiscip. Optim.</source> <volume>51</volume>, <fpage>757</fpage>&#x2013;<lpage>772</lpage> (<year>2015</year>).</mixed-citation></ref>
+<ref id="R16"><label>[16]</label><mixed-citation publication-type="journal"><string-name><given-names>J.P.</given-names> <surname>Martins</surname></string-name>, <string-name><given-names>L.M.C.</given-names> <surname>Simoes</surname></string-name>, <string-name><given-names>J.H.O.</given-names> <surname>Negrao</surname></string-name>, <article-title>Optimum design of concrete cable-stayed bridges</article-title>, <source>Eng. Optim.</source> <volume>48</volume>, <fpage>772</fpage>&#x2013;<lpage>791</lpage> (<year>2016</year>).</mixed-citation></ref>
+<ref id="R17"><label>[17]</label><mixed-citation publication-type="journal"><string-name><given-names>Y.</given-names> <surname>Cai</surname></string-name>, <string-name><given-names>A.J.</given-names> <surname>Aref</surname></string-name>, <article-title>A genetic algorithm-based multi-objective optimization for hybrid fiber reinforced polymeric deck and cable system of cable-stayed bridges</article-title>, <source>Struct. Multidiscip. Optim.</source> <volume>52</volume>, <fpage>583</fpage>&#x2013;<lpage>594</lpage> (<year>2015</year>).</mixed-citation></ref>
+<ref id="R18"><label>[18]</label><mixed-citation publication-type="journal"><string-name><given-names>T.</given-names> <surname>Guo</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Yuan</surname></string-name>, <string-name><given-names>X.</given-names> <surname>Dang</surname></string-name>, <string-name><given-names>M.S.</given-names> <surname>Alam</surname></string-name>, <article-title>Cable force optimization of a curved cable-stayed bridge with combined simulated annealing method and cubic B-spline interpolation curves</article-title>, <source>Eng. Struct.</source> <volume>201</volume>, <fpage>109813</fpage> (<year>2019</year>).</mixed-citation></ref>
+<ref id="R19"><label>[19]</label><mixed-citation publication-type="journal"><string-name><given-names>Y.</given-names> <surname>Song</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Xiao</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Sun</surname></string-name>, <article-title>Optimization of cable pre-tension forces in long-span cable-stayed bridges considering the counterweight</article-title>, <source>Eng. Struct.</source> <volume>172</volume>, <fpage>919</fpage>&#x2013;<lpage>928</lpage> (<year>2018</year>).</mixed-citation></ref>
+<ref id="R20"><label>[20]</label><mixed-citation publication-type="journal"><string-name><given-names>F.</given-names> <surname>Fabbrocino</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Modano</surname></string-name>, <string-name><given-names>I.</given-names> <surname>Farina</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Carpentieri</surname></string-name>, <string-name><given-names>F.</given-names> <surname>Fraternali</surname></string-name>, <article-title>Optimal prestress design of composite cable-stayed bridges</article-title>, <source>Compos. Struct.</source> <volume>169</volume>, <fpage>167</fpage>&#x2013;<lpage>172</lpage> (<year>2017</year>).</mixed-citation></ref>
+<ref id="R21"><label>[21]</label><mixed-citation publication-type="journal"><string-name><given-names>D.</given-names> <surname>Feng</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Lan</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Briseghella</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Fenu</surname></string-name>, <string-name><given-names>T.</given-names> <surname>Zordan</surname></string-name>, <article-title>Cable optimization of a cable-stayed bridge based on genetic algorithms and the influence matrix method</article-title>, <source>Eng. Optim.</source> <volume>54</volume>, <fpage>20</fpage>&#x2013;<lpage>39</lpage> (<year>2022</year>).</mixed-citation></ref>
+<ref id="R22"><label>[22]</label><mixed-citation publication-type="journal"><string-name><given-names>Y.</given-names> <surname>Gao</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Wang</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Bassir</surname></string-name>, <string-name><given-names>Z.</given-names> <surname>Zhang</surname></string-name>, <article-title>High-precision cable force identification in bridges: a data-driven approach integrating digital twins and transfer learning, Discov</article-title>. <source>Mech. Eng.</source> <volume>4</volume>, <fpage>26</fpage> (<year>2025</year>).</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,635 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//EDP//DTD EDP Publishing JATS v1.0 20130606//EN" "JATS-edppublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" article-type="research-article" dtd-version="1.0" xml:lang="en">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">radiopro</journal-id>
+<journal-title-group>
+<journal-title>Radioprotection</journal-title>
+<abbrev-journal-title abbrev-type="publisher">Radioprotection</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="ppub">0033-8451</issn>
+<issn pub-type="epub">1769-700X</issn>
+<publisher><publisher-name>EDP Sciences</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1051/radiopro/2026010</article-id>
+<article-id pub-id-type="publisher-id">radiopro20260017</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Article</subject>
+</subj-group></article-categories>
+<title-group>
+<article-title xml:lang="en">Preliminary assessment of radiation dose levels and potential health risks in thermal spa environments</article-title>
+</title-group>
+<contrib-group content-type="authors">
+<contrib contrib-type="author" corresp="yes">
+<name><surname>Bellil</surname><given-names>W.</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+<xref rid="AFF2" ref-type="aff">2<!--<query id="Q1">AU: Kindly check the edits made to the author byline and amend if required.</query>--></xref>
+<xref ref-type="corresp" rid="FN1">&#x002A;</xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Boukhenfouf</surname><given-names>W.</given-names></name>
+<xref rid="AFF1" ref-type="aff">1</xref>
+</contrib>
+</contrib-group>
+<aff id="AFF1"><label>1</label><addr-line><institution>LDAC-hr Laboratory, Physics Department, Faculty of Sciences, Ferhat Abbas University</institution>, 
+<named-content content-type="city">S&#x00E9;tif 1</named-content>, <country>Algeria</country></addr-line></aff>
+<aff id="AFF2"><label>2</label><addr-line><institution>LPTHIRM, FS</institution>, 
+<named-content content-type="street">BP: 270 Route de soumaa</named-content>, <named-content content-type="city">Blida</named-content>, <country>Algeria</country></addr-line></aff>
+<author-notes>
+<corresp id="FN1"><label>&#x002A;</label>Corresponding author: <email>bellil.wafa@gmail.com</email></corresp>
+</author-notes>
+<pub-date date-type="pub" publication-format="print"><year>2026</year></pub-date><volume>0</volume><issue>0</issue><fpage></fpage>
+<history>
+<date date-type="received">
+<day>*</day>
+<month>*</month>
+<year>*</year>
+</date>
+<date date-type="accepted">
+<day>*</day>
+<month>*</month>
+<year>*</year>
+</date>
+</history>
+<permissions><copyright-statement>&#x00A9; The Authors, Published by EDP Sciences 2026</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>EDP Sciences</copyright-holder><license license-type="open-access"><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0">https://creativecommons.org/licenses/by/4.0</ext-link>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>
+<abstract xml:lang="en">
+<p>This preliminary study evaluates beta and gamma radiation levels and related health risks in two Algerian thermal spas, H1 and H2. We focused on doses received by workers and visitors, especially near thermal pools and confined treatment rooms. Dose rates were measured using a LUDLUM 2403 radiometer with a Geiger-M&#x00FC;ller detector under different conditions: ventilated versus unventilated rooms and empty versus water-filled pools. Absorbed dose rates ranged from 1.2 &#x00D7; 10<sup>&#x2212;4</sup> to 3.18 &#x00D7; 10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup> for H1 and from 1.7 &#x00D7; 10<sup>&#x2212;4</sup> to 3.55 &#x00D7; 10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup> for H2, higher in humid, unventilated areas.</p>
+<p>Annual effective doses for workers varied between 0.15 and 0.27 mSv yr<sup>&#x2212;1</sup> in H1 and 0.19 and 0.40 mSv yr<sup>&#x2212;1</sup> in H2, while visitor doses remained very low (&#x2264;0.01 mSv yr<sup>&#x2212;1</sup>). Excess lifetime cancer risk, the annual inhalation equivalent dose to the lung (E<sub><italic>Inh</italic></sub>), and estimated lung cancer per million people per year cases were all well below internationally recommended reference levels, showing negligible long-term risk. Benchmarking against international studies shows that our measured values are consistent with reported data. These results highlight the importance of ventilation to limit radon accumulation and provide a baseline for further studies in Algerian thermal facilities.</p>
+</abstract>
+<kwd-group xml:lang="en">
+<title>Key words</title>
+<kwd>radon</kwd>
+<kwd>LUDLUM detector</kwd>
+<kwd>thermal spa</kwd>
+<kwd>absorbed dose</kwd>
+<kwd>health risk.</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="5"/>
+<equation-count count="4"/>
+<ref-count count="40"/>
+<page-count count="10"/>
+</counts>
+<custom-meta-group>
+<custom-meta>
+<meta-name>idline</meta-name>
+<meta-value>Radioprotection 2026, 0(0), </meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>cover_date</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>first_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+<custom-meta>
+<meta-name>last_year</meta-name>
+<meta-value>2026</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="S1" sec-type="intro">
+<label>1.</label>
+<title>Introduction</title>
+<p>Algeria hosts more than 200 thermal springs distributed across its territory (<xref ref-type="bibr" rid="R27">Polv&#x00EA;che, 1960</xref>; <xref ref-type="bibr" rid="R8">Chenaker <italic>et al.</italic>, 2017</xref>), most of which are located in the eastern region, with water temperatures ranging from 19<sup>&#x2218;</sup>C to 98<sup>&#x2218;</sup>C. These thermal waters attract visitors seeking wellness treatments as well as patients undergoing therapeutic cures, owing to their scientifically recognized mineral properties. However, the geological formations responsible for these resources may also contain naturally occurring radioelements, particularly radon (<sup>222</sup>Rn), which represents a major source of natural radiation exposure (<xref ref-type="bibr" rid="R7">Boukhenfouf and Boucenna, 2019</xref>).</p>
+<p>Radon is recognized by the World Health Organization as a leading cause of lung cancer and constitutes the second most important risk factor after smoking (<xref ref-type="bibr" rid="R40">WHO, 2009</xref>; <xref ref-type="bibr" rid="R31">Robertson <italic>et al.</italic>, 2013</xref>). According to <xref ref-type="bibr" rid="R36">UNSCEAR (2000a)</xref>, radon and its short-lived progeny account for a significant fraction of the global average annual exposure to natural radiation, estimated at about 3 mSv. Indoor radon levels are strongly influenced by ventilation conditions and spatial confinement, leading to pronounced temporal and spatial variability (<xref ref-type="bibr" rid="R26">Panatto <italic>et al.</italic>, 2006</xref>; <xref ref-type="bibr" rid="R28">Pugliese <italic>et al.</italic>, 2014</xref>).</p>
+<p>Thermal spa facilities represent a specific exposure environment, where radon released from geothermal waters may accumulate in partially confined indoor spaces (<xref ref-type="bibr" rid="R17">Marley <italic>et al.</italic>, 2000</xref>; <xref ref-type="bibr" rid="R3">Bahtijari <italic>et al.</italic>, 2022</xref>). Human exposure occurs mainly through inhalation of radon progeny, while ingestion of radioactive thermal water generally plays a minor role (<xref ref-type="bibr" rid="R10">&#x0106;uji&#x0107; <italic>et al.</italic>, 2021</xref>). In this context, spa workers may experience chronic occupational exposure, whereas visitors are typically exposed intermittently (<xref ref-type="bibr" rid="R18">Marley, 1999</xref>).</p>
+<p>Despite the large number of geothermal facilities in Algeria, radiological studies remain limited and are mostly focused on alpha radiation from radon. External exposure due to beta and gamma radiation is still poorly documented (Silva and Dinis, 2022). Direct dose rate measurements are therefore required to assess overall radiation exposure associated with radon progeny and naturally occurring radioactive materials in thermal spa environments.</p>
+<p>The present study aims to measure beta and gamma absorbed dose rates using a LUDLUM 2403 radiometer and to estimate the associated effective doses and radiological health risks for workers and visitors. Two representative thermal spas, Hammam H1 and H2, were selected based on their continuous operation, accessibility, and typical hydrothermal characteristics. This work constitutes a first step toward a broader assessment of radiological exposure in Algerian thermal facilities.</p>
+</sec>
+<sec id="S2">
+<label>2.</label>
+<title>Materials and methods</title>
+<sec>
+<title>Study area</title>
+<p>Radiation dose measurements were performed in two thermal spas in the Hammam Sokhna region, S&#x00E9;tif Province, northeastern Algeria: Hammam H1 and H2. Both use naturally heated groundwater rich in minerals and gases, with pool temperatures of 42&#x2212;43<sup>&#x2218;</sup>C. Pools operate for several hours in partially confined indoor areas, where limited ventilation can result in high humidity and accumulation of naturally emitted radioactive gases.</p>
+<p>The area lies on the southern margin of the Algerian High Plateaus, within a Mio-Plio-Quaternary basin over Jurassic&#x2013;Cretaceous carbonates (<xref ref-type="bibr" rid="R6">Boudoukha <italic>et al.</italic>, 2015</xref>). Horsts and grabens, with active faults, allow deep groundwater circulation and upward migration of thermal fluids (<xref ref-type="bibr" rid="R5">Benmoussa <italic>et al.</italic>, 2018</xref>). Hydrochemical analyses indicate a sulfate&#x2013;chloride&#x2013;sodium composition and temperatures of 42&#x2212;43<sup>&#x2218;</sup>C (<xref ref-type="bibr" rid="R32">Samir &#x0026; Khemissi, 2022</xref>), reflecting strong water-rock interactions involving gypsum, carbonates, and silicates. The hydrothermal reservoir is tectonically controlled, influenced by lithology and fractures (<xref ref-type="bibr" rid="R9">Chenaker <italic>et al.</italic>, 2018</xref>). These characteristics make Hammam Sokhna a representative site to study natural radiation in Algerian thermal spas (<xref ref-type="bibr" rid="R4">Benmarce <italic>et al.</italic>, 2021</xref>).</p>
+</sec>
+<sec>
+<title>Measurement instrumentation</title>
+<p>Dose rates were measured using a LUDLUM Model 2403 radiometer with a Geiger-M&#x00FC;ller detector (Model 44-38), sensitive to beta and gamma radiation with &#x00B1;5% uncertainty. The device provides realtime readings with an 8 s integration time, suitable for the low to moderate radiation levels expected in spas.</p>
+<p>During all measurements, the detector was positioned at a height of 1.2 m above floor level, corresponding to the human breathing zone. This standardized height was selected to ensure representative assessment of inhalation exposure and to minimize potential influence from naturally occurring radionuclides present in building materials that may affect measurements when detectors are placed too close to the ground or walls.</p>
+<p>Measurements were conducted at two thermal spa facilities (H1 and H2) in swimming pool rooms, peripheral control areas (corridors), and the main swimming pool hall over a 10-h daily exposure period (08:00&#x2013;18:00) during peak occupancy. Visitors were present either in the treatment rooms where measurements were performed or in the swimming pool areas, whereas staff were distributed among three main work locations: treatment rooms after visitor use, swimming pool areas, and connecting corridors. The experimental design accounted for water presence (filled versus empty basins) and ventilation conditions (ventilated versus unventilated). Measurements at each location were repeated three times, and mean values were retained.</p>
+<p>Facility H1 comprises large, well-ventilated spaces, while H2 consists of smaller, confined rooms with limited air exchange. Occupancy patterns influenced air renewal and consequently the measured radiation levels.</p>
+<p>Average daily absorbed dose rates were calculated for each configuration, and statistical comparisons were performed to evaluate the effects of ventilation, water presence, and occupancy on indoor radiation exposure.</p>
+</sec>
+</sec>
+<sec id="S3">
+<label>3.</label>
+<title>Results and discussion</title>
+<sec>
+<title>Indoor radon dose rate measurements</title>
+<p>The swimming pool areas of both thermal spas were investigated for indoor radon dose rates. These spaces presented challenging conditions due to high temperatures and humidity from steam in confined environments. Nevertheless, the LUDLUM 2403 radiometer provided reliable and reproducible measurements.</p>
+<p><xref ref-type="table" rid="T1">Tables 1</xref> and <xref ref-type="table" rid="T2">2</xref> present the average daily absorbed dose rates measured in three rooms at H1 and H2. Measurements were performed under ventilated and unventilated conditions, with rooms both empty and filled with thermal water.</p>
+<table-wrap id="T1" position="float">
+<label>Table 1.</label>
+<caption><p>Average daily absorbed dose rates (10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup>) in the swimming pool area of H1.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="left" colspan="2"></th>
+<th align="center" colspan="2">Room 1</th>
+<th align="center" colspan="2">Room 2</th>
+<th align="left" colspan="2">Room 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Ventilated</td>
+<td align="center">Unventilated</td>
+<td align="center">Ventilated</td>
+<td align="center">Unventilated</td>
+<td align="center">Ventilated</td>
+<td align="center">Unventilated</td>
+</tr>
+<tr>
+<td align="left">Day 1</td>
+<td align="center" rowspan="3">empty</td>
+<td align="center">1.70 &#x00B1; 0.09</td>
+<td align="center">2.33 &#x00B1; 0.12</td>
+<td align="center">1.50 &#x00B1; 0.08</td>
+<td align="center">2.10 &#x00B1; 0.11</td>
+<td align="center">1.40 &#x00B1; 0.07</td>
+<td align="center">2.20 &#x00B1; 0.11</td>
+</tr>
+<tr>
+<td align="left">Day 2</td>
+<td align="center">1.2 &#x00B1; 0.06</td>
+<td align="center">1.90 &#x00B1; 0.09</td>
+<td align="center">1.60 &#x00B1; 0.08</td>
+<td align="center">1.80 &#x00B1; 0.09</td>
+<td align="center">1.30 &#x00B1; 0.07</td>
+<td align="center">1.75 &#x00B1; 0.09</td>
+</tr>
+<tr>
+<td align="left">Day 3</td>
+<td align="center">1.60 &#x00B1; 0.08</td>
+<td align="center">1.80 &#x00B1; 0.09</td>
+<td align="center">1.45 &#x00B1; 0.07</td>
+<td align="center">2.25 &#x00B1; 0.12</td>
+<td align="center">1.20 &#x00B1; 0.06</td>
+<td align="center">2.28 &#x00B1; 0.12</td>
+</tr>
+<tr>
+<td align="left">Day 1</td>
+<td align="center" rowspan="3">Filled</td>
+<td align="center">1.85 &#x00B1; 0.09</td>
+<td align="center">2.40 &#x00B1; 0.12</td>
+<td align="center">1.65 &#x00B1; 0.08</td>
+<td align="center">2.13 &#x00B1; 0.11</td>
+<td align="center">1.50 &#x00B1; 0.08</td>
+<td align="center">2.40 &#x00B1; 0.12</td>
+</tr>
+<tr>
+<td align="left">Day 2</td>
+<td align="center">1.93 &#x00B1; 0.09</td>
+<td align="center">3.18 &#x00B1; 0.16</td>
+<td align="center">2.20 &#x00B1; 0.11</td>
+<td align="center">2.35 &#x00B1; 0.12</td>
+<td align="center">2.05 &#x00B1; 0.11</td>
+<td align="center">2.65 &#x00B1; 0.14</td>
+</tr>
+<tr>
+<td align="left">Day 3</td>
+<td align="center">2.22 &#x00B1; 0.11</td>
+<td align="center">3.10 &#x00B1; 0.15</td>
+<td align="center">1.95 &#x00B1; 0.09</td>
+<td align="center">2.30 &#x00B1; 0.12</td>
+<td align="center">2.20 &#x00B1; 0.11</td>
+<td align="center">2.60 &#x00B1; 0.13</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="T2" position="float">
+<label>Table 2.</label>
+<caption><p>Average daily absorbed dose rates (10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup>) in the swimming pool area of H2.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="left" colspan="2"></th>
+<th align="center" colspan="2">Room 1</th>
+<th align="center" colspan="2">Room 2</th>
+<th align="center" colspan="2">Room 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Ventilated</td>
+<td align="center">Unventilated</td>
+<td align="center">Ventilated</td>
+<td align="center">Unventilated</td>
+<td align="center">Ventilated</td>
+<td align="center">Unventilated</td>
+</tr>
+<tr>
+<td align="left">Day 1</td>
+<td align="center" rowspan="3">empty</td>
+<td align="center">2.00 &#x00B1; 0.10</td>
+<td align="center">2.60 &#x00B1; 0.13</td>
+<td align="center">1.90 &#x00B1; 0.10</td>
+<td align="center">2.75 &#x00B1; 0.14</td>
+<td align="center">2.10 &#x00B1; 0.11</td>
+<td align="center">2.80 &#x00B1; 0.14</td>
+</tr>
+<tr>
+<td align="left">Day 2</td>
+<td align="center">1.70 &#x00B1; 0.09</td>
+<td align="center">2.10 &#x00B1; 0.11</td>
+<td align="center">1.80 &#x00B1; 0.09</td>
+<td align="center">2.25 &#x00B1; 0.12</td>
+<td align="center">2.10 &#x00B1; 0.11</td>
+<td align="center">2.30 &#x00B1; 0.12</td>
+</tr>
+<tr>
+<td align="left">Day 3</td>
+<td align="center">2.22 &#x00B1; 0.11</td>
+<td align="center">2.80 &#x00B1; 0.14</td>
+<td align="center">2.16 &#x00B1; 0.11</td>
+<td align="center">2.65 &#x00B1; 0.14</td>
+<td align="center">2.10 &#x00B1; 0.11</td>
+<td align="center">2.70 &#x00B1; 0.14</td>
+</tr>
+<tr>
+<td align="left">Day 1</td>
+<td align="center" rowspan="3">Filled</td>
+<td align="center">2.20 &#x00B1; 0.11</td>
+<td align="center">2.95 &#x00B1; 0.15</td>
+<td align="center">1.95 &#x00B1; 0.10</td>
+<td align="center">3.20 &#x00B1; 0.16</td>
+<td align="center">2.26 &#x00B1; 0.11</td>
+<td align="center">3.14 &#x00B1; 0.16</td>
+</tr>
+<tr>
+<td align="left">Day 2</td>
+<td align="center">2.15 &#x00B1; 0.11</td>
+<td align="center">3.30 &#x00B1; 0.17</td>
+<td align="center">2.40 &#x00B1; 0.12</td>
+<td align="center">3.15 &#x00B1; 0.16</td>
+<td align="center">2.50 &#x00B1; 0.13</td>
+<td align="center">3.24 &#x00B1; 0.17</td>
+</tr>
+<tr>
+<td align="left">Day 3</td>
+<td align="center">2.90 &#x00B1; 0.14</td>
+<td align="center">3.45 &#x00B1; 0.17</td>
+<td align="center">2.98 &#x00B1; 0.15</td>
+<td align="center">3.20 &#x00B1; 0.16</td>
+<td align="center">2.90 &#x00B1; 0.15</td>
+<td align="center">3.55 &#x00B1; 0.18</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><xref ref-type="table" rid="T1">Tables 1</xref> and <xref ref-type="table" rid="T2">2</xref> report the average daily absorbed dose rates measured in three swimming pool rooms at the H1 and H2 thermal spas under different ventilation conditions and room states (empty or filled with thermal water).</p>
+<p>For both sites, absorbed dose rates are consistently higher under unventilated conditions and increase further when rooms are filled with thermal water, indicating the combined effect of reduced air renewal and water presence. Moderate day-to-day variability is observed, with maximum values generally recorded on Day 3, corresponding to a public holiday with higher visitor attendance, suggesting that increased occupancy may contribute to slightly elevated radiation levels.</p>
+<p>This phenomenon is driven by operational and micro-environmental conditions during high-attendance periods. The repeated reuse of a limited number of rooms with minimal intervals between occupancies, combined with confined conditions, reduced air exchange rates, and limited ventilation, promotes radon accumulation. Continuous steam production and high humidity enhance aerosol formation and facilitate radon progeny attachment to airborne particles, increasing the effective inhalation dose.</p>
+<p>The short intervals between successive uses are insufficient for radioactive decay, natural ventilation, or atmospheric renewal, preventing the dissipation of volumetric radon activity and leading to a progressive cumulative increase in indoor radon concentration and absorbed dose rates throughout the day.</p>
+<p>Consequently, increased occupancy contributes indirectly to elevated radiation levels through cumulative confinement effects and repeated operational cycling of spaces, rather than through any direct radiological contribution from human presence.</p>
+<p>At H1, absorbed dose rates ranged from 1.2 &#x00D7; 10<sup>&#x2212;4</sup> to 2.22 &#x00D7; 10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup> in ventilated empty rooms and from 1.75 &#x00D7; 10<sup>&#x2212;4</sup> to 3.18 &#x00D7; 10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup> in unventilated water-filled rooms. The absence of ventilation resulted, on average, in an increase of approximately 40%&#x2013;45% in empty rooms and 18&#x2013;20% in waterfilled rooms. Slight spatial differences were observed between rooms, with Room 1 showing marginally higher values.</p>
+<p>Similar to H1, the absorbed dose rates measured in the swimming pool area of H2 show the same general behavior. The absence of ventilation leads to an average increase in absorbed dose rates of approximately 30%&#x2013;40% compared with ventilated conditions.</p>
+<p>Under ventilated conditions, the presence of thermal water results in absorbed dose rates that are on average 10%&#x2013;20% higher than those measured in empty rooms. When ventilation is absent, the additional contribution of thermal water becomes more pronounced, leading to a further increase of approximately 15%&#x2013;25%.</p>
+<p>Under comparable conditions, absorbed dose rates at H2 are systematically higher than those measured at H1 by approximately 20%&#x2013;30%.</p>
+<p>These results demonstrate that, beyond ventilation and water presence, room size and spatial confinement are key parameters governing indoor radiation exposure in thermal spa facilities.</p>
+<p>The aggregated dose rates for staff indicate a clear influence of both location and facility design on occupational exposure. Staff working in the swimming pool halls consistently experienced higher dose rates than those in bathrooms or corridors, reflecting the combined effects of thermal water, elevated humidity, and limited air circulation, despite the larger volume of H1&#x2019;s hall.</p>
+<p>Comparing the two spas, H2 generally shows higher doses across all locations, which can be attributed to smaller, more confined rooms and less efficient air renewal, increasing the accumulation of radon and its decay products. Corridors consistently exhibit the lowest dose rates, confirming that distance from the primary sources and better ventilation pathways reduce exposure.</p>
+<p>These results highlight that occupational dose is strongly dependent on both spatial factors (room size and confinement) and environmental conditions (water presence, ventilation, and occupancy). While the measured dose rates remain low, the patterns emphasize the importance of targeted ventilation and room management strategies to minimize staff exposure in high-humidity, water-filled areas of thermal spa facilities.</p>
+</sec>
+<sec>
+<title>Assessment of radiological risk indices</title>
+<sec>
+<label>(a)</label>
+<title>Effective dose</title>
+<p>The annual effective dose (<italic>D</italic><sub>eff</sub>) represents the total radiation dose received by an individual over one year, taking into account both the type of radiation and the specific exposure conditions. For indoor environments such as thermal spas, the calculation of <italic>D</italic><sub>eff</sub> requires consideration of the absorbed dose <italic>D</italic><sub>abs</sub>, the exposure duration per year <italic>T</italic>, the occupancy factor <italic>&#x0191;</italic>, and a suitable conversion coefficient <italic>&#x0187;</italic>. According to UNSCEAR (<xref ref-type="bibr" rid="R36">UNSCEAR, 2000a</xref>), a conversion coefficient <italic>&#x0187;</italic> of 0.7 is recommended to convert the absorbed dose in air into an effective dose, reflecting the biological effectiveness of gamma radiation. <italic>D</italic><sub>eff</sub> was therefore calculated from <italic>D</italic><sub>abs</sub> using the following relationship (<xref ref-type="bibr" rid="R37">UNSCEAR, 2000b</xref>):
+<disp-formula>
+<alternatives>
+<tex-math id="tex_eq1"><![CDATA[$D_{eff}(\text{mSv}\ \text{yr}^{-1})=D_{abs} \times T \times f \times \unicode{x0187}.$]]></tex-math>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq1">
+<mml:msub><mml:mi>log</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mn>10</mml:mn></mml:mrow></mml:msub><mml:mo>&#x2061;</mml:mo><mml:mo stretchy="false">(</mml:mo><mml:mtext>eDNA concentration</mml:mtext><mml:mo>+</mml:mo><mml:mn>1</mml:mn><mml:mo stretchy="false">)</mml:mo><mml:mo>&#x223C;</mml:mo><mml:mtext>Site location</mml:mtext><mml:mo>&#x00D7;</mml:mo><mml:mtext>Sampling period</mml:mtext><mml:mo>+</mml:mo><mml:mo stretchy="false">(</mml:mo><mml:mn>1</mml:mn><mml:mtext>&#xA0;</mml:mtext><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo stretchy="false">|</mml:mo></mml:mrow><mml:mtext>&#xA0;</mml:mtext><mml:mtext>WWTP</mml:mtext><mml:mo stretchy="false">)</mml:mo><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq1" mime-subtype="png" mimetype="image" xlink:href="radiopro20260017-eq1.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p><italic>D</italic><sub>eff</sub> values obtained in this study were compared with those reported in similar investigations conducted worldwide, as summarized in <xref ref-type="table" rid="T4">Table 4</xref>.</p>
+<table-wrap id="T3" position="float">
+<label>Table 3.</label>
+<caption><p>Average absorbed dose rates (10<sup>&#x2212;4</sup> mSv h<sup>&#x2212;1</sup>) for visitors and workers in key areas of H1 and H2.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center" colspan="4">Workers</th>
+<th align="center" colspan="2">Visitors</th>
+</tr>
+<tr>
+<th align="left">Spa</th>
+<th align="center">Bathroom</th>
+<th align="center">Corridor of rooms</th>
+<th align="center">Swimming pool hall</th>
+<th align="center">Min</th>
+<th align="center">Max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>H1</bold></td>
+<td align="center">1.43 &#x00B1; 0.07</td>
+<td align="center">1.2 &#x00B1; 0.06</td>
+<td align="center">2.3 &#x00B1; 0.12</td>
+<td align="center">1.79 &#x00B1; 0.09</td>
+<td align="center">2.26 &#x00B1; 0.12</td>
+</tr>
+<tr>
+<td align="left"><bold>H2</bold></td>
+<td align="center">2.00 &#x00B1; 0.10</td>
+<td align="center">1.5 &#x00B1; 0.08</td>
+<td align="center">3.4 &#x00B1; 0.17</td>
+<td align="center">2.28 &#x00B1; 0.12</td>
+<td align="center">2.86 &#x00B1; 0.15</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="T4" position="float">
+<label>Table 4.</label>
+<caption><p>Annual effective doses (mSv) for workers and visitors in thermal spas across different countries</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center">Country/spa</th>
+<th align="center">Workers</th>
+<th align="center">Visitors</th>
+<th align="center">Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Algeria (H1)</td>
+<td align="center">[0.15 &#x00B1; 0.007&#x2212;0.27 &#x00B1; 0.02]</td>
+<td align="center">0.008 &#x00B1; 0.0004</td>
+<td align="center">Present work</td>
+</tr>
+<tr>
+<td align="left">Algeria (H2)</td>
+<td align="center">[0.19 &#x00B1; 0.01&#x2212;0.40 &#x00B1; 0.015]</td>
+<td align="center">0.01 &#x00B1; 0.0005</td>
+<td align="center">Present work</td>
+</tr>
+<tr>
+<td align="left">The Polish Carpathians</td>
+<td align="center">[2.69 &#x00B1; 0.55-0.022 &#x00B1; 0.006]</td>
+<td align="center">[0.0485&#x2013;0.0004]</td>
+<td align="center">(<xref ref-type="bibr" rid="R23">Nowak and Nguyen Dinh, 2017</xref>)</td>
+</tr>
+<tr>
+<td align="left">The Sudetes</td>
+<td align="center">[10.8 &#x00B1; 2.2-0.25 &#x00B1; 0.05]</td>
+<td align="center">[0.194&#x2013;0.0045]</td>
+<td align="center">(<xref ref-type="bibr" rid="R23">Nowak and Nguyen Dinh, 2017</xref>)</td>
+</tr>
+<tr>
+<td align="left">The Central Lowlands</td>
+<td align="center">[0.38 &#x00B1; 0.08&#x2013;0.16 &#x00B1; 0.03]</td>
+<td align="center">[0.0068&#x2013;0.0028]</td>
+<td align="center">(<xref ref-type="bibr" rid="R23">Nowak and Nguyen Dinh, 2017</xref>)</td>
+</tr>
+<tr>
+<td align="left">Tunisia (Bourguiba)</td>
+<td align="center">0.45</td>
+<td align="center">3.7 &#x00D7; 10<sup>&#x2212;3</sup></td>
+<td align="center">(<xref ref-type="bibr" rid="R15">Labidi <italic>et al.</italic>, 2012</xref>)</td>
+</tr>
+<tr>
+<td align="left">Tunisia (Korbous)</td>
+<td align="center">0.53</td>
+<td align="center">4.4 &#x00D7; 10<sup>&#x2212;3</sup></td>
+<td align="center">(<xref ref-type="bibr" rid="R15">Labidi <italic>et al.</italic>, 2012</xref>)</td>
+</tr>
+<tr>
+<td align="left">Tunisia (Jebel ouest)</td>
+<td align="center">0.87</td>
+<td align="center">7.2 &#x00D7; 10<sup>&#x2212;3</sup></td>
+<td align="center">(<xref ref-type="bibr" rid="R15">Labidi <italic>et al.</italic>, 2012</xref>)</td>
+</tr>
+<tr>
+<td align="left">Tunisia (Ain El Bey)</td>
+<td align="center">1.5</td>
+<td align="center">1.2 &#x00D7; 10<sup>&#x2212;2</sup></td>
+<td align="center">(<xref ref-type="bibr" rid="R15">Labidi <italic>et al.</italic>, 2012</xref>)</td>
+</tr>
+<tr>
+<td align="left">Portugal (SC1)</td>
+<td align="center">[1.21&#x2212;31.21]</td>
+<td align="center">&#x2013;</td>
+<td align="center">(<xref ref-type="bibr" rid="R33">Silva, Dinis, and Pereira, 2016</xref>)</td>
+</tr>
+<tr>
+<td align="left">Portugal (SC2)</td>
+<td align="center">[0.56&#x2212;15.61]</td>
+<td align="center">&#x2013;</td>
+<td align="center">(<xref ref-type="bibr" rid="R33">Silva, Dinis, and Pereira, 2016</xref>)</td>
+</tr>
+<tr>
+<td align="left">Portugal</td>
+<td align="center">[1.37&#x2212;22.97]</td>
+<td align="center">&#x2013;</td>
+<td align="center">(Silva and Dinis, 2022)</td>
+</tr>
+<tr>
+<td align="left">Spain</td>
+<td align="center">[1&#x2013;44]</td>
+<td align="center">&#x2013;</td>
+<td align="center">(<xref ref-type="bibr" rid="R35">Soto and G&#x00F3;mez, 1999</xref>)</td>
+</tr>
+<tr>
+<td align="left">Morocco</td>
+<td align="center">5.16</td>
+<td align="center">&#x2013;</td>
+<td align="center">(<xref ref-type="bibr" rid="R20">Misdaq and Ouguidi, 2022</xref>)</td>
+</tr>
+<tr>
+<td align="left">Hungary</td>
+<td align="center">0.5</td>
+<td align="center">&#x2013;</td>
+<td align="center">(<xref ref-type="bibr" rid="R16">Kavasi <italic>et al.</italic>, 2019</xref>)</td>
+</tr>
+<tr>
+<td align="left">Ischia Island</td>
+<td align="center">3</td>
+<td align="center">&#x2013;</td>
+<td align="center">(<xref ref-type="bibr" rid="R28">Pugliese, Quarto, and Roca, 2014</xref>)</td>
+</tr>
+<tr>
+<td align="left">Admissible values*</td>
+<td align="center">20</td>
+<td align="center">1</td>
+<td align="center">(<xref ref-type="bibr" rid="R36">UNSCEAR, 2000a</xref>)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="TFN1"><p>* Recommended by the IAEA.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Annual effective doses (mSv yr<sup>&#x2212;1</sup>) for workers and visitors at the Algerian thermal spas H1 and H2 were estimated from measured indoor absorbed dose rates combined with site-specific occupancy factors. In the present study, an annual exposure time of 1680 h yr<sup>&#x2212;1</sup> was assumed for workers (7 h per 5 days per 48 weeks per year), with 80% of this time spent in corridors and 20% in treatment rooms. In addition, a separate category of workers was considered whose occupational time is mainly spent in swimming pool areas. For visitors, a reference exposure duration of 52 h yr<sup>&#x2212;1</sup> (1 h per week) was adopted, with the resulting doses scalable for longer individual stays. These assumptions were selected to allow meaningful comparison with international studies.</p>
+<p>For both exposure groups, H2 consistently shows higher annual effective doses than H1, reflecting higher indoor dose rates associated with more confined spaces and less efficient ventilation. Workers in swimming pool areas constitute the most exposed category, receiving average doses of 0.27 mSv yr<sup>&#x2212;1</sup> at H1 and 0.4 mSv yr<sup>&#x2212;1</sup> at H2, nearly twice those estimated for workers in bathrooms (0.15 mSv yr<sup>&#x2212;1</sup> at H1 and 0.19 mSv yr<sup>&#x2212;1</sup> at H2). Visitor doses remain very low, with values of 0.008 and 0.001 mSv yr<sup>&#x2212;1</sup> for H1 and H2, respectively.</p>
+<p>When comparing exposure assumptions, slight differences in annual occupancy times are observed among studies. <xref ref-type="bibr" rid="R23">Nowak <italic>et al.</italic> (2017)</xref> assumed 2000 h yr<sup>&#x2212;1</sup> for workers and 36 h yr<sup>&#x2212;1</sup> for visitors, while <xref ref-type="bibr" rid="R33">Silva <italic>et al.</italic> (2016)</xref> defined two scenarios: 2000 h yr<sup>&#x2212;1</sup> for a conservative case (SC1) and 1000 h yr<sup>&#x2212;1</sup> for a more realistic scenario (SC2). <xref ref-type="bibr" rid="R20">Misdaq <italic>et al.</italic> (2022)</xref> reported an annual exposure time of 2080 h yr<sup>&#x2212;1</sup> for female workers. Despite these variations, Algerian worker and visitor doses remain among the lowest reported.</p>
+<p>The doses obtained in H1 and H2 are comparable to those reported for Tunisian thermal spas, likely because these sites are located in eastern Algeria, close to Tunisia, and therefore share similar geological formations. In contrast, significantly higher occupational doses have been reported in Moroccan thermal spas (5.16 mSv yr<sup>&#x2212;1</sup>), despite their North African location. This difference may be attributed to distinct geological characteristics between the eastern and western parts of the region, which influence the natural radioactivity of thermal waters and surrounding materials.</p>
+<p>At the international level, significantly higher worker doses have been reported in the Polish Carpathians, the Sudetes, Portugal, and Spain, where annual effective doses may reach several mSv yr<sup>&#x2212;1</sup> or exceed 10 mSv yr<sup>&#x2212;1</sup>. These elevated values are generally associated with granitic or volcanic geological settings, reduced ventilation, and longer effective exposure times.</p>
+<p>Finally, all annual effective doses estimated in the present work, for both workers and visitors, remain well below the recommended limits of 20 mSv yr<sup>&#x2212;1</sup> for occupational exposure and 1 mSv y<sup>&#x2212;1</sup> for public exposure (<xref ref-type="bibr" rid="R36">UNSCEAR, 2000a</xref>). This confirms that Algerian thermal spas operate within a low-radiological-risk framework under current conditions.</p>
+</sec>
+<sec>
+<label>(b)</label>
+<title>Health risk assessment due radon&#x2019;s exposure</title>
+<p>Excess lifetime cancer risk (ELCR) was used to quantify lifetime radiological cancer risk (<xref ref-type="bibr" rid="R30">Rao, 2016</xref>). It quantifies the expected number of radiation-induced cancer cases in a population exposed to a given effective dose over a defined period (<xref ref-type="bibr" rid="R13">Ezekiel, 2017</xref>). The ELCR is a dimensionless quantity (<xref ref-type="bibr" rid="R1">Sawe, 2025</xref>) calculated using the following relationship:
+<disp-formula>
+<alternatives>
+<tex-math id="tex_eq2"><![CDATA[$\text{ELCR}=D_{\text{eff}} \times RF \times DL,$]]></tex-math>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq2">
+<mml:mtext>ELCR</mml:mtext><mml:mo>=</mml:mo><mml:msub><mml:mi>D</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mtext>eff</mml:mtext></mml:mrow></mml:msub><mml:mo>&#x00D7;</mml:mo><mml:mi>R</mml:mi><mml:mi>F</mml:mi><mml:mo>&#x00D7;</mml:mo><mml:mi>D</mml:mi><mml:mi>L</mml:mi><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq2" mime-subtype="png" mimetype="image" xlink:href="radiopro20260017-eq2.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where RF is the fatal cancer risk factor per unit dose, taken as 0.05 Sv<sup>&#x2212;1</sup> according to the International Commission on Radiological Protection (ICRP 103), and DL is the duration of life or exposure period in years, equal to 32 yr for Algerian workers, 77.2 yr for male visitors, and 78.5 yr for female visitors, based on disease-free life expectancy estimates for Algeria (<xref ref-type="bibr" rid="R14">Flici and Chinoune, 2022</xref>).</p>
+<p>Using these values, the ELCR for workers and visitors at the two investigated thermal spas (H1 and H2) is presented in <xref ref-type="table" rid="T5">Table 5</xref>. To further evaluate inhalation exposure, the annual equivalent dose to the lung <italic>E</italic><sub>Inh</sub> (mSv yr<sup>&#x2212;1</sup>) was calculated using
+<disp-formula>
+<alternatives>
+<tex-math id="tex_eq3"><![CDATA[$E_{\text{Inh}}=\text{D}_{{eff}} \times w_{\mathrm{R}} \times w_{\mathrm{T}},$]]></tex-math>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq3">
+<mml:msub><mml:mi>E</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mtext>Inh</mml:mtext></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:msub><mml:mtext>D</mml:mtext><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi>e</mml:mi><mml:mi>f</mml:mi><mml:mi>f</mml:mi></mml:mrow></mml:mrow></mml:msub><mml:mo>&#x00D7;</mml:mo><mml:msub><mml:mi>w</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">R</mml:mi></mml:mrow></mml:mrow></mml:msub><mml:mo>&#x00D7;</mml:mo><mml:msub><mml:mi>w</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mrow class="MJX-TeXAtom-ORD"><mml:mi mathvariant="normal">T</mml:mi></mml:mrow></mml:mrow></mml:msub><mml:mo>,</mml:mo></mml:math>
+<inline-graphic id="img_eq3" mime-subtype="png" mimetype="image" xlink:href="radiopro20260017-eq3.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>where <italic>w</italic><sub>R</sub> was radiation weighting factor 1 for gamma and beta particles and <italic>w</italic><sub>T</sub> was tissue weighing factor 0.12 for lung (<xref ref-type="bibr" rid="R2">Abd Ulshaheed and Hady, 2024</xref>). The resulting <italic>E</italic><sub>Inh</sub> values are also presented in <xref ref-type="table" rid="T5">Table 5</xref>. Based on these results, the lung cancer cases per million people per year (LCC) were estimated using the following relationship, where 18 &#x00D7; 10<sup>&#x2212;6</sup> represents the lung cancer induction risk factor per unit dose:
+<disp-formula>
+<alternatives>
+<tex-math id="tex_eq4"><![CDATA[$\text{LCC}=18 \times 10^{-6} \times E_{\text{Inh}}.$]]></tex-math>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="block" id="mml_eq4">
+<mml:mtext>LCC</mml:mtext><mml:mo>=</mml:mo><mml:mn>18</mml:mn><mml:mo>&#x00D7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow class="MJX-TeXAtom-ORD"><mml:mo>&#x2212;</mml:mo><mml:mn>6</mml:mn></mml:mrow></mml:msup><mml:mo>&#x00D7;</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mrow class="MJX-TeXAtom-ORD"><mml:mtext>Inh</mml:mtext></mml:mrow></mml:msub><mml:mo>.</mml:mo></mml:math>
+<inline-graphic id="img_eq4" mime-subtype="png" mimetype="image" xlink:href="radiopro20260017-eq4.png" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+</alternatives>
+</disp-formula></p>
+<p>The calculated ELCR values for all visitors and workers remain well below the IAEA recommended reference levels of 0.29, 1.16, and 1.45, respectively (<xref ref-type="bibr" rid="R2">Abd Ulshaheed and Hady, 2024</xref>), indicating that the associated radiological health risk is minimal.</p>
+<table-wrap id="T5" position="float">
+<label>Table 5:</label>
+<caption><p>ELCR and E<sub>Inh</sub> for workers and visitors.</p></caption>
+<table rules="groups" frame="hsides">
+<thead>
+<tr>
+<th align="center" rowspan="2">Spa</th>
+<th align="center" colspan="4">ELCR</th>
+<th align="center" colspan="2">E<sub><italic>Inh</italic></sub> (10<sup>&#x2212;3</sup>)</th>
+</tr>
+<tr>
+<th align="center" colspan="2">Visitors</th>
+<th align="center" colspan="2">Workers</th>
+<th align="center" rowspan="2">Visitor</th>
+<th align="center">Works</th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center">Men</th>
+<th align="center">Women</th>
+<th align="center">Swimming pool</th>
+<th align="center">Bathroom/corridor</th>
+<th align="center">min/max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">H1</td>
+<td align="center">0.046</td>
+<td align="center">0.047</td>
+<td align="center">0.5</td>
+<td align="center">0.3/0.25</td>
+<td align="center">1.44</td>
+<td align="center">19.3/37</td>
+</tr>
+<tr>
+<td align="center">H2</td>
+<td align="center">0.058</td>
+<td align="center">0.059</td>
+<td align="center">0.74</td>
+<td align="center">0.43/0.32</td>
+<td align="center">7.08</td>
+<td align="center">24.12/54.7</td>
+</tr>
+<tr>
+<td align="center">Recommended value</td>
+<td align="center" colspan="2"><bold>0.29</bold></td>
+<td align="center"><bold>1.16</bold></td>
+<td align="center"><bold>1.45</bold></td>
+<td align="center">&#x2013;</td>
+<td align="center">&#x2013;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>For occupational exposure, ELCR values for workers operating in swimming pool areas are approximately twice those observed in bathroom and corridor locations, reflecting longer occupancy times and enhanced radon accumulation in these environments. This spatial variability underlines the importance of worker rotation and exposure management as precautionary radioprotection measures.</p>
+<p>For visitors, both men and women at spas H1 and H2 exhibit substantially lower ELCR values, corresponding to a negligible radiological risk when compared with international safety criteria.</p>
+<p>The calculated LCC values are low for both visitors and workers, including areas with higher inhalation exposure, confirming the absence of significant long-term radiological health effects.</p>
+<p>Overall, the combined assessment of ELCR, <italic>E</italic><sub>Inh</sub>, and LCC demonstrates that both occupational and public exposures in the investigated thermal spa environments are well within accepted radiological protection limits and that natural radioactivity levels do not constitute a significant health hazard.</p>
+</sec>
+</sec>
+</sec>
+<sec>
+<title>Conclusion</title>
+<p>This preliminary study assessed beta and gamma radiation dose rates in two thermal spa facilities in the Hammam Soukhna region (S&#x00E9;tif Province, Algeria), providing an initial evaluation of occupational and public exposure. Spatial variations were observed, with slightly higher dose rates in unventilated and humid areas, emphasizing the critical role of air circulation in limiting indoor radon (<sup>222</sup>Rn) accumulation. Estimated annual effective doses ranged from 0.243 to 0.465 mSv yr<sup>&#x2212;1</sup> for workers and 0.009 to 0.011 mSv yr<sup>&#x2212;1</sup> for visitors, both well below IAEA limits, with corresponding ELCR values indicating negligible long-term risk. Comparison with regions in North Africa, Southern Europe, and more distant parts of the world shows that the measured doses are comparable or lower, positioning Algerian thermal spas among areas with low natural radioactivity. These results confirm that radiation exposure in the studied facilities poses no significant health risk, while highlighting the importance of continuous monitoring and effective ventilation to maintain low exposure levels. The findings provide a baseline for further studies to enhance radiological safety, inform health risk evaluations, and optimize safety protocols in similar thermal environments.</p>
+</sec>
+</body>
+<back>
+<ref-list>
+<title>References</title>
+<ref id="R1"><mixed-citation publication-type="journal"><string-name><surname>Sawe</surname> <given-names>SF</given-names></string-name>. <year>2025</year>. <article-title>Preliminary assessment of excess life time cancer risk due to radon exposure in small scale Tanzanite mines in Tanzania</article-title>. <source>Radiat Med Prot</source> <volume>6</volume>(<issue>05</issue>): <fpage>297</fpage>&#x2013;<lpage>300</lpage>. <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.radmp.2025.09.007">https://doi.org/10.1016/j.radmp.2025.09.007</ext-link></mixed-citation></ref>
+<ref id="R2"><mixed-citation publication-type="journal"><string-name><surname>Abd Ulshaheed</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Hady</surname> <given-names>HN</given-names></string-name>. <year>2024</year>. <article-title>Calculating the excess lifetime cancer risk ELCR for selected soil samples from the city of Kufa, Iraq</article-title>. <source>Libr Prog-Libr Sci Inf Technol Comput</source> <fpage>44</fpage><!--<query id="Q2">AU: Please provide page range for this reference.</query>-->.</mixed-citation></ref>
+<ref id="R3"><mixed-citation publication-type="journal"><string-name><surname>Bahtijari</surname> <given-names>M</given-names></string-name>, <italic>et al.</italic> <year>2022</year>. <article-title>Radon activity assessment of thermal water in spas of Kosovo by using different methods</article-title>. <source>Int J Radiat Res</source> <volume>20</volume>(<issue>1</issue>): <fpage>229</fpage>&#x2013;<lpage>233</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.52547/ijrr.20.1.35">10.52547/ijrr.20.1.35</ext-link></mixed-citation></ref>
+<ref id="R4"><mixed-citation publication-type="journal"><string-name><surname>Benmarce</surname> <given-names>K</given-names></string-name>, <italic>et al.</italic> <year>2021</year>. <article-title>Hydrochemical and geothermometry characterization for a geothermal system in semiarid dry climate: the case study of Hamma Spring (Northeast Algeria)</article-title>. <source>J Afr Earth Sci</source> <volume>182</volume>: <fpage>104285</fpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.jafrearsci.2021.104285">https://doi.org/10.1016/j.jafrearsci.2021.104285</ext-link></mixed-citation></ref>
+<ref id="R5"><mixed-citation publication-type="journal"><string-name><surname>Benmoussa</surname> <given-names>A</given-names></string-name>, <italic>et al.</italic> <year>2018</year>. <article-title>Chemical and isotopic characterization of the thermal waters of Hammam Skhouna, Algeria</article-title>. <source>J New Technol Mater</source> <volume>8</volume>(<issue>2</issue>): <fpage>94</fpage>&#x2013;<lpage>99</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.12816/0053511">10.12816/0053511</ext-link></mixed-citation></ref>
+<ref id="R6"><mixed-citation publication-type="journal"><string-name><surname>Boudoukha</surname> <given-names>A</given-names></string-name>, <string-name><surname>Athamna</surname> <given-names>A</given-names></string-name>, <string-name><surname>Benaabidat</surname> <given-names>L</given-names></string-name>. <year>2015</year>. <article-title>&#x00C9;tude du potentiel hydrothermal de Hammam Sokhna, Est alg&#x00E9;rien</article-title>. <source>LARHYSS J</source> <volume>24</volume>: <fpage>161</fpage>&#x2013;<lpage>174</lpage>.</mixed-citation></ref>
+<ref id="R7"><mixed-citation publication-type="journal"><string-name><surname>Boukhenfouf</surname> <given-names>W</given-names></string-name>, <string-name><surname>Boucenna</surname> <given-names>A</given-names></string-name>. <year>2019</year>. <article-title>Comparison of the radio-isotopic composition between hot spring water of Hammam Debagh and its associated deposits</article-title>. <source>Radiat Prot Dosim</source> <volume>187</volume>(<issue>3</issue>): <fpage>369</fpage>&#x2013;<lpage>377</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1093/rpd/ncz177">https://doi.org/10.1093/rpd/ncz177</ext-link></mixed-citation></ref>
+<ref id="R8"><mixed-citation publication-type="journal"><string-name><surname>Chenaker</surname> <given-names>H</given-names></string-name>, <string-name><surname>Houha</surname> <given-names>B</given-names></string-name>, <string-name><surname>Valles</surname> <given-names>V</given-names></string-name>. <year>2017</year>. <article-title>Isotope studies and chemical investigations of hot springs from North-Eastern Algeria</article-title>. <source>J Mater Environ Sci</source> <volume>8</volume>(<issue>12</issue>): <fpage>4253</fpage>&#x2013;<lpage>4263</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.26872/jmes.2017.8.12.448">10.26872/jmes.2017.8.12.448</ext-link></mixed-citation></ref>
+<ref id="R9"><mixed-citation publication-type="journal"><string-name><surname>Chenaker</surname> <given-names>H</given-names></string-name>, <string-name><surname>Houha</surname> <given-names>B</given-names></string-name>, <string-name><surname>Valles</surname> <given-names>V</given-names></string-name>. <year>2018</year>. <article-title>Hydrogeochemistry and geothermometry of thermal water from north-eastern Algeria</article-title>. <source>Geothermics</source> <volume>75</volume>: <fpage>137</fpage>&#x2013;<lpage>145</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.geothermics.2018.04.009">10.1016/j.geothermics.2018.04.009</ext-link></mixed-citation></ref>
+<ref id="R10"><mixed-citation publication-type="journal"><string-name><surname>&#x0106;uji&#x0107;</surname> <given-names>M</given-names></string-name>, <italic>et al.</italic> <year>2021</year>. <article-title>Radon-222: Environmental behavior and impact to (human and non-human) biota</article-title>. <source>Int J Biometeorol</source> <volume>65</volume>(<issue>1</issue>): <fpage>69</fpage>&#x2013;<lpage>83</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1007/s00484-020-01860-w">10.1007/s00484-020-01860-w</ext-link></mixed-citation></ref>
+<ref id="R11"><mixed-citation publication-type="journal"><string-name><surname>Degu Belete</surname> <given-names>G</given-names></string-name>, <string-name><surname>Alemu Anteneh</surname> <given-names>Y</given-names></string-name>. <year>2021</year>. <article-title>General overview of radon studies in health hazard perspectives</article-title>. <source>J Oncol</source> <volume>2021</volume>(<issue>1</issue>): <fpage>6659795</fpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1155/2021/6659795">10.1155/2021/6659795</ext-link></mixed-citation></ref>
+<ref id="R12"><mixed-citation publication-type="journal"><string-name><surname>Elzain</surname> <given-names>A-EA</given-names></string-name>. <year>2023</year>. <article-title>Assessment of environmental health risks due to indoor radon levels inside workplaces in Sudan</article-title>. <source>Int J Environ Anal Chem</source> <volume>103</volume>(<issue>6</issue>): <fpage>1394</fpage>&#x2013;<lpage>1410</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1080/03067319.2021.1873317">https://doi.org/10.1080/03067319.2021.1873317</ext-link></mixed-citation></ref>
+<ref id="R13"><mixed-citation publication-type="journal"><string-name><surname>Ezekiel</surname> <given-names>AO</given-names></string-name>. <year>2017</year>. <article-title>Assessment of excess lifetime cancer risk from gamma radiation levels in Effurun and Warri city of Delta state, Nigeria</article-title>. <source>J Taibah Univ Sci</source> <volume>11</volume>(<issue>3</issue>): <fpage>367</fpage>&#x2013;<lpage>380</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.jtusci.2016.03.007">https://doi.org/10.1016/j.jtusci.2016.03.007</ext-link></mixed-citation></ref>
+<ref id="R14"><mixed-citation publication-type="journal"><string-name><surname>Flici</surname> <given-names>F</given-names></string-name>, <string-name><surname>Chinoune</surname> <given-names>M</given-names></string-name>. <year>2022</year>. <article-title>Analysis of recent changes in chronic disease-free life expectancy in Algeria</article-title>. <source>East Mediterr Health J</source> <volume>28</volume>(<issue>12</issue>): <fpage>872</fpage>&#x2013;<lpage>878</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.26719/emhj.22.091">https://doi.org/10.26719/emhj.22.091</ext-link></mixed-citation></ref>
+<ref id="R15"><mixed-citation publication-type="journal"><string-name><surname>Labidi</surname> <given-names>S</given-names></string-name>, <string-name><surname>Al-Azmi</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ben Salah</surname> <given-names>R</given-names></string-name>. <year>2012</year>. <article-title>Indoor radon in Tunisian spas</article-title>. <source>Radioprotection</source> <volume>47</volume>(<issue>3</issue>): <fpage>361</fpage>&#x2013;<lpage>373</lpage>.</mixed-citation></ref>
+<ref id="R16"><mixed-citation publication-type="journal"><string-name><surname>Kavasi</surname> <given-names>N</given-names></string-name>, <italic>et al.</italic> <year>2019</year>. <article-title>Occupational exposure assessment at a therapeutic radon spa facility in Hungary</article-title>. <source>Radiat Prot Dosim</source> <volume>184</volume>(<italic>3&#x2013;4</italic>): <fpage>470</fpage>&#x2013;<lpage>473</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1051/radiopro/2012002">10.1051/radiopro/2012002</ext-link></mixed-citation></ref>
+<ref id="R17"><mixed-citation publication-type="journal"><string-name><surname>Marley</surname> <given-names>F</given-names></string-name>, <string-name><surname>Denman</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Phillips</surname> <given-names>PS</given-names></string-name>. <year>2000</year>. <article-title>Examination of the influence of water-heated central heating systems on the levels of radon and radon progeny in the workplace</article-title>. <source>Radiat Meas</source> <volume>32</volume>(<issue>1</issue>): <fpage>15</fpage>&#x2013;<lpage>25</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/S1350-4487(99)00248-6">https://doi.org/10.1016/S1350-4487(99)00248-6</ext-link></mixed-citation></ref>
+<ref id="R18"><mixed-citation publication-type="journal"><string-name><surname>Marley</surname> <given-names>F</given-names></string-name>. <year>1999</year>. <article-title>Investigation of atmospheric, mechanical and other pressure effects influencing the levels of radon and radon progeny in buildings</article-title>. <source>Health Phys</source> <volume>77</volume>(<issue>5</issue>): <fpage>556</fpage>&#x2013;<lpage>570</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1097/00004032-199911000-00010">10.1097/00004032-199911000-00010</ext-link></mixed-citation></ref>
+<ref id="R19"><mixed-citation publication-type="journal"><string-name><surname>McLaughlin</surname> <given-names>J</given-names></string-name>. <year>2022</year>. <article-title>Some aspects of the natural radiation environment</article-title>. <source>Radiat Environ Med</source> <volume>11</volume>(<issue>1</issue>): <fpage>1</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="R20"><mixed-citation publication-type="journal"><string-name><surname>Misdaq</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Ouguidi</surname> <given-names>J</given-names></string-name>. <year>2022</year>. <article-title>Assessment of alpha doses received by spa workers due to the inhalation of <sup>214</sup>Po and <sup>218</sup>Po radon progeny</article-title>. <source>Health Phys</source> <volume>123</volume>(<issue>5</issue>): <fpage>402</fpage>&#x2013;<lpage>410</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1097/HP.0000000000001605">10.1097/HP.0000000000001605</ext-link></mixed-citation></ref>
+<ref id="R21"><mixed-citation publication-type="journal"><string-name><surname>Mohammed</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Ahmed</surname>, <given-names>RS</given-names></string-name>. <year>2017</year>. <article-title>Estimation of excess lifetime cancer risk and radiation hazard indices in southern Iraq</article-title>. <source>Environ Earth Sci</source> <volume>76</volume>(<issue>7</issue>): <fpage>303</fpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1007/s12665-017-6616-7">10.1007/s12665-017-6616-7</ext-link></mixed-citation></ref>
+<ref id="R22"><mixed-citation publication-type="journal"><string-name><surname>Nikolov</surname> <given-names>J</given-names></string-name>, <italic>et al.</italic> <year>2012</year>. <article-title>Exposure to radon in the radon spa Ni&#x0161;ka Banja, Serbia</article-title>. <source>Radiat Meas</source> <volume>47</volume>(<issue>6</issue>): <fpage>443</fpage>&#x2013;<lpage>450</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.radmeas.2012.04.006">https://doi.org/10.1016/j.radmeas.2012.04.006</ext-link></mixed-citation></ref>
+<ref id="R23"><mixed-citation publication-type="journal"><string-name><surname>Nowak</surname> <given-names>J</given-names></string-name>, <string-name><surname>Nguyen Dinh</surname> <given-names>C</given-names></string-name>. <year>2017</year>. <article-title>Radon as a potential health hazard for clients and workers of selected thermal spas in Poland</article-title>. <source>Radiat Prot Dosim</source> <volume>175</volume>(<issue>3</issue>): <fpage>373</fpage>&#x2013;<lpage>377</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1093/rpd/ncw359"></ext-link></mixed-citation></ref>
+<ref id="R24"><mixed-citation publication-type="journal"><string-name><surname>Nunes</surname> <given-names>LJR</given-names></string-name>, <string-name><surname>Curado</surname> <given-names>A</given-names></string-name>, <string-name><surname>Lopes</surname> <given-names>SI</given-names></string-name>. <year>2023</year>. <article-title>The relationship between radon and geology: sources, transport and indoor accumulation</article-title>. <source>Appl Sci</source> <volume>13</volume>(<issue>13</issue>): <fpage>7460</fpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.3390/app13137460">https://doi.org/10.3390/app13137460</ext-link></mixed-citation></ref>
+<ref id="R25"><mixed-citation publication-type="journal"><string-name><surname>Nunes</surname> <given-names>LJR</given-names></string-name>, <italic>et al.</italic> (<year>2022</year>). <article-title>Impacts of indoor radon on health: a comprehensive review on causes, assessment and remediation strategies</article-title>. <source>Int J Environ Res Public Health</source> <volume>19</volume>(<issue>7</issue>): <fpage>3929</fpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.3390/ijerph19073929">https://doi.org/10.3390/ijerph19073929</ext-link></mixed-citation></ref>
+<ref id="R26"><mixed-citation publication-type="journal"><string-name><surname>Panatto</surname> <given-names>D</given-names></string-name>, <italic>et al.</italic> (<year>2006</year>). <article-title>Relevance of air conditioning for <sup>222</sup>Radon concentration in shops of the Savona Province, Italy</article-title>. <source>Sci Total Environ</source> <volume>355</volume>(<italic>1&#x2013;3</italic>): <fpage>25</fpage>&#x2013;<lpage>30</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.scitotenv.2005.03.005">10.1016/j.scitotenv.2005.03.005</ext-link></mixed-citation></ref>
+<ref id="R27"><mixed-citation publication-type="journal"><string-name><surname>Polv&#x00EA;che</surname> <given-names>J</given-names></string-name>. <year>1960</year>. <source>Publications du service de la carte g&#x00E9;ologique de l&#x2019;Alg&#x00E9;rie</source>, <fpage>24</fpage>.</mixed-citation></ref>
+<ref id="R28"><mixed-citation publication-type="journal"><string-name><surname>Pugliese</surname> <given-names>M</given-names></string-name>, <string-name><surname>Quarto</surname> <given-names>M</given-names></string-name>, <string-name><surname>Roca</surname> <given-names>V</given-names></string-name>. <year>2014</year>. <article-title>Radon concentrations in air and water in the thermal spas of Ischia Island</article-title>. <source>Indoor Built Environ</source> <volume>23</volume>(<issue>6</issue>): <fpage>823</fpage>&#x2013;<lpage>827</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1177/1420326X13480053">https://doi.org/10.1177/1420326X13480053</ext-link></mixed-citation></ref>
+<ref id="R29"><mixed-citation publication-type="journal"><string-name><surname>Publ</surname> <given-names>ICRP</given-names></string-name>. <year>1991</year>. <article-title>1990 Recommendations for the International Commission on Radiological Protection</article-title>. <source>Ann ICRP</source> <volume>21</volume>: <fpage>1</fpage>&#x2013;<lpage>3</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/0146-6453(91)90066-P">https://doi.org/10.1016/0146-6453(91)90066-P</ext-link></mixed-citation></ref>
+<ref id="R30"><mixed-citation publication-type="journal"><string-name><surname>Rao</surname> <given-names>DD</given-names></string-name>. <year>2016</year>. <article-title>Computation of excess lifetime cancer risk for environmental exposures: is it needed? An opinion</article-title>. <source>Radiat Prot Environ</source> <volume>39</volume>(<issue>1</issue>): <fpage>1</fpage>&#x2013;<lpage>2</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.4103/0972-0464.185136">10.4103/0972-0464.185136</ext-link></mixed-citation></ref>
+<ref id="R31"><mixed-citation publication-type="journal"><string-name><surname>Robertson</surname> <given-names>A</given-names></string-name>, <italic>et al.</italic> <year>2013</year>. <article-title>The cellular and molecular carcinogenic effects of radon exposure: a review</article-title>. <source>Int J Mol Sci</source> <volume>14</volume>(<issue>7</issue>): <fpage>14024</fpage>&#x2013;<lpage>14063</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.3390/ijms140714024">https://doi.org/10.3390/ijms140714024</ext-link></mixed-citation></ref>
+<ref id="R32"><mixed-citation publication-type="journal"><string-name><surname>Samir</surname> <given-names>D</given-names></string-name>, <string-name><surname>Khemissi</surname> <given-names>C</given-names></string-name>. <year>2022</year>. <article-title>Application of geothermometric and hydrochemical methods to the investigation of thermal water of sources in the Northeastern of Algeria: case of Setif city</article-title>. <source>J Umm Al-Qura Univ Appl Sci</source> <volume>8</volume>(<issue>1</issue>): <fpage>69</fpage>&#x2013;<lpage>78</lpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1007/s43994-022-00005-6">https://doi.org/10.1007/s43994-022-00005-6</ext-link></mixed-citation></ref>
+<ref id="R33"><mixed-citation publication-type="journal"><string-name><surname>Silva</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Dinis</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Pereira</surname> <given-names>AJSC</given-names></string-name>. <year>2016</year>. <article-title>Assessment of indoor radon levels in Portuguese thermal spas</article-title>. <source>Radioprotection</source> <volume>51</volume>(<issue>4</issue>): <fpage>249</fpage>&#x2013;<lpage>254</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1051/radiopro/2016077">10.1051/radiopro/2016077</ext-link></mixed-citation></ref>
+<ref id="R34"><mixed-citation publication-type="journal"><string-name><surname>Silva</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Dinis</surname> <given-names>ML</given-names></string-name>. <year>2022a</year>. <article-title>Assessment of indoor radon concentration and time-series analysis of gamma dose rate in three thermal spas from Portugal</article-title>. <source>Environ Monit Assess</source> <volume>194</volume>(<issue>9</issue>): <fpage>611</fpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1007/s10661-022-10157-x">10.1007/s10661-022-10157-x</ext-link></mixed-citation></ref>
+<ref id="R35"><mixed-citation publication-type="journal"><string-name><surname>Soto</surname> <given-names>J</given-names></string-name>, <string-name><surname>G&#x00F3;mez</surname> <given-names>J</given-names></string-name>. <year>1999</year>. <article-title>Occupational doses from radon in Spanish spas</article-title>. <source>Health Phys</source> <volume>76</volume>(<issue>4</issue>): <fpage>398</fpage>&#x2013;<lpage>401</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1097/00004032-199904000-00008">10.1097/00004032-199904000-00008</ext-link></mixed-citation></ref>
+<ref id="R36"><mixed-citation publication-type="journal"><collab>UNSCEAR</collab>. <year>2000a</year>. <article-title>Report to the General Assembly, with Scientific Annexes</article-title>. <source>United Nations</source>.</mixed-citation></ref>
+<ref id="R37"><mixed-citation publication-type="journal"><collab>UNSCEAR</collab>. <year>2000b</year>. <article-title>Effects and risks of ionizing radiation</article-title>. <source>United Nations, New York</source>.</mixed-citation></ref>
+<ref id="R38"><mixed-citation publication-type="journal"><string-name><surname>Vukotic</surname> <given-names>P</given-names></string-name>, <italic>et al.</italic> <year>2019</year>. <article-title>Radon survey in Montenegro &#x2013; a base to set national radon reference and &#x201C;urgent action&#x201D; level</article-title>. <source>J Environ Radioact</source> <volume>196</volume>: <fpage>232</fpage>&#x2013;<lpage>239</lpage>. DOI: <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.jenvrad.2018.02.009">10.1016/j.jenvrad.2018.02.009</ext-link></mixed-citation></ref>
+<ref id="R39"><mixed-citation publication-type="journal"><string-name><surname>Wang</surname> <given-names>B</given-names></string-name>, <italic>et al.</italic> <year>2022</year>. <article-title>Design on intermittent ventilation strategy for radon removal in underground space</article-title>. <source>Journal of Environ Radioact</source> <volume>253</volume>: <fpage>107007</fpage>. <ext-link ext-link-type="doi" xlink:href="https://doi.org/10.1016/j.jenvrad.2022.107007">https://doi.org/10.1016/j.jenvrad.2022.107007</ext-link></mixed-citation></ref>
+<ref id="R40"><mixed-citation publication-type="journal"><collab>World Health Organization</collab>. <year>2009</year>. <article-title>WHO handbook on indoor radon: a public health perspective</article-title>. <source>World Health Organization</source>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>
